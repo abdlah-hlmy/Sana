@@ -61,7 +61,7 @@ export function Logo({
       : 'full-color';
 
   // Spacing between mark and wordmark = about half the mark's height
-  const gapPx = Math.round(size * 0.48);
+  const gapPx = Math.round(size * 0.25);
 
   return (
     <span

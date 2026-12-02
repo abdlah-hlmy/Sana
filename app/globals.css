@@ -188,6 +188,51 @@ body {
   animation: sana-status-pulse 2.2s ease-out infinite;
 }
 
+@keyframes sana-loading-shimmer {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  100% {
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+.sana-skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: #E7EFF4;
+}
+
+.sana-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translate3d(-100%, 0, 0);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.65) 50%,
+    transparent 100%
+  );
+  animation: sana-loading-shimmer 1.55s ease-in-out infinite;
+}
+
+@keyframes sana-loading-progress {
+  0% {
+    transform: translate3d(-65%, 0, 0) scaleX(0.45);
+  }
+  50% {
+    transform: translate3d(15%, 0, 0) scaleX(0.75);
+  }
+  100% {
+    transform: translate3d(115%, 0, 0) scaleX(0.45);
+  }
+}
+
+.sana-loading-progress {
+  animation: sana-loading-progress 1.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
 /* Respect reduced motion globally */
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -204,7 +249,9 @@ body {
   .sana-shine-sweep,
   .sana-panel-enter,
   .sana-mint-breathe,
-  .sana-status-pulse::before {
+  .sana-status-pulse::before,
+  .sana-skeleton::after,
+  .sana-loading-progress {
     animation: none !important;
   }
 }

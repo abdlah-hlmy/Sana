@@ -108,15 +108,21 @@ export function HeroSection() {
       <div
         ref={sparkLayerRef}
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 end-[-6%] h-[480px] w-[480px] sm:h-[620px] sm:w-[620px] opacity-70"
+        className="pointer-events-none absolute -top-24 end-[-6%] h-[480px] w-[480px] sm:h-[620px] sm:w-[620px] opacity-75 transform-gpu"
       >
         <div className="relative h-full w-full">
-          {/* Gentle warm aqua and daylight glow */}
-          <div className="absolute inset-0 rounded-full bg-gradient-to-br from-[#2EC4D6]/14 via-[#DFF4F1]/35 to-transparent blur-3xl" />
+          {/* Gentle warm aqua and daylight glow (radial gradient avoids heavy mobile GPU blur) */}
+          <div
+            className="absolute inset-0 rounded-full"
+            style={{
+              background:
+                'radial-gradient(circle at 42% 42%, rgba(46, 196, 214, 0.16) 0%, rgba(223, 244, 241, 0.36) 42%, transparent 72%)',
+            }}
+          />
           <svg
             viewBox="0 0 500 500"
             fill="none"
-            className="h-full w-full sana-spark-drift opacity-35"
+            className="h-full w-full sana-spark-drift opacity-35 will-change-transform"
           >
             {/* Concentric gentle wellness arcs suggesting radiance and smile curves */}
             <circle

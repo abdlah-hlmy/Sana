@@ -1792,15 +1792,20 @@
   },
   "about": {
     "kicker": "About Sana Medical Complex · Riyadh",
-    "headline": "Named for radiance, designed for clarity",
+    "headline": "Medical care built on trust, clarity, and human calm",
     "etymologyWord": "SANA · سَنا",
-    "etymologyMeaning": "Luminous radiance & quiet elevation",
-    "intro": "We chose this name because we believe medical excellence begins with complete transparency and mental peace, free from the rush of traditional clinics.",
-    "bookCta": "Book a calm consultation",
+    "etymologyMeaning": "Luminous clarity & quiet excellence",
+    "intro": "We founded Sana in Riyadh to unite specialized dentistry and clinical dermatology under one roof — led by board-certified consultants, precision digital diagnostics, and a serene experience that respects your time and privacy.",
+    "heroHighlights": {
+      "0": "Board-certified specialists",
+      "1": "Precision 3D digital diagnostics",
+      "2": "Private suites & punctual care"
+    },
+    "bookCta": "Book your consultation",
     "standardsCta": "Explore our four standards",
-    "visualCoordinate": "24.71° N · RIYADH",
-    "imageAlt": "Architectural study of morning sunbeams across travertine stone fins, olive leaf shadows, and tranquil frosted crystal refraction",
-    "architectureCaption": "Quiet balance between natural daylight and serene precision — the essence of Sana",
+    "visualCoordinate": "SANA COMPLEX · RIYADH",
+    "imageAlt": "The serene, sunlit clinical sanctuary of Sana Medical Complex in Riyadh",
+    "architectureCaption": "A serene clinical sanctuary designed for peace of mind from your very first visit",
     "pillarsTitle": "The Sana Integrated Complex",
     "pillarsSubtitle": "Why we brought specialized dentistry and medical dermatology together",
     "pillarsDental": {
