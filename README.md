@@ -75,25 +75,6 @@ i18n/              Routing and request config
 public/images/     Photography and illustrations
 ```
 
-## Getting started
-
-Requires Node.js 20 or newer.
-
-```bash
-git clone https://github.com/abdlah-hlmy/sana.git
-cd sana
-npm install
-npm run dev
-```
-
-Open `http://localhost:3000`. Other scripts:
-
-```bash
-npm run build   # production build
-npm run start   # serve the build
-npm run lint    # type check
-```
-
 ## Notes
 
 This is a design and front-end concept. Phone numbers, WhatsApp number, doctor names and testimonials are placeholders and must be replaced before real use.
