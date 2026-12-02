@@ -1811,12 +1811,14 @@
     "pillarsDental": {
       "tag": "Specialized Dental Suite",
       "title": "Comprehensive care for smile health & balance",
-      "desc": "From preventive restoration and orthodontics to 3D guided implantology, we apply advanced imaging to make every procedure unhurried and measured."
+      "desc": "From preventive restoration and orthodontics to 3D guided implantology, we apply advanced imaging to make every procedure unhurried and measured.",
+      "cta": "Explore dental clinics"
     },
     "pillarsDerma": {
       "tag": "Dermatology & Skin Suite",
       "title": "Scientifically grounded aesthetic & clinical care",
-      "desc": "Specialist dermatological consultations, medical hair therapies, and laser technologies equipped with gentle cooling systems for supreme comfort."
+      "desc": "Specialist dermatological consultations, medical hair therapies, and laser technologies equipped with gentle cooling systems for supreme comfort.",
+      "cta": "Explore dermatology clinics"
     },
     "standardsTitle": "The Four Sana Standards",
     "standardsSubtitle": "Our clinical and ethical commitments upheld on every patient visit",
@@ -2301,4 +2303,4 @@
       "viewClinic": "Explore Clinic"
     }
   }
-}
+    }
