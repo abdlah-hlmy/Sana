@@ -33,10 +33,10 @@ interface SpecialtyMeta {
 
 const SPECIALTY_META: Record<string, SpecialtyMeta> = {
   dentistry: {
-    doctorNameAr: 'د. سارة العتيبي',
-    doctorNameEn: 'Dr. Sarah Al-Otaibi',
-    doctorRoleAr: 'استشارية طب وجراحة الأسنان',
-    doctorRoleEn: 'Consultant Dental Surgeon',
+    doctorNameAr: 'د. فهد العتيبي',
+    doctorNameEn: 'Dr. Fahad Al-Otaibi',
+    doctorRoleAr: 'استشاري طب الأسنان العام والترميمي',
+    doctorRoleEn: 'Consultant, Restorative & General Dentistry',
     doctorAvatar: '/images/doctor-dentistry.jpg',
     featurePillAr: 'فحص رقمي وتجميل الأسنان',
     featurePillEn: 'Digital & Cosmetic Dentistry',
