@@ -150,7 +150,7 @@ export default async function AboutPage({
                   href="/#departments"
                   className="group inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#0A2540] transition-colors hover:text-[#158C9B]"
                 >
-                  <span>استكشف عيادات الأسنان</span>
+                  <span>{t('pillarsDental.cta')}</span>
                   <ArrowIcon className="h-3.5 w-3.5 text-[#2EC4D6] transition-transform duration-150 group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
                 </Link>
               </div>
@@ -181,7 +181,7 @@ export default async function AboutPage({
                   href="/#departments"
                   className="group inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#0A2540] transition-colors hover:text-[#B34B41]"
                 >
-                  <span>استكشف عيادات الجلدية</span>
+                  <span>{t('pillarsDerma.cta')}</span>
                   <ArrowIcon className="h-3.5 w-3.5 text-[#F2A7A0] transition-transform duration-150 group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
                 </Link>
               </div>
