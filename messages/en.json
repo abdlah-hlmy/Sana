@@ -1,0 +1,2299 @@
+{
+  "brand": {
+    "name": "SANA",
+    "latinName": "SANA",
+    "fullTitle": "Sana Medical Complex",
+    "tagline": "Calm, specialized clinical care"
+  },
+  "seo": {
+    "homeTitle": "Sana Medical Complex | Dental & Dermatology Clinics Under One Roof",
+    "homeDescription": "Sana (سَنا) is a multi-specialty medical clinics complex uniting dentistry, implants, orthodontics, and dermatology in one calm architectural setting.",
+    "aboutTitle": "About Sana | Multi-Specialty Medical Complex",
+    "aboutDescription": "Learn about Sana Medical Complex, our philosophy of calm clarity, and how our departments work together.",
+    "contactTitle": "Book & Contact | Sana Medical Complex",
+    "contactDescription": "Request an appointment across our dental and dermatology clinics, view working hours, or reach reception directly.",
+    "privacyTitle": "Privacy Policy | Sana Medical Complex",
+    "privacyDescription": "Learn what information the Sana website handles, how the demo booking form works, and what choices you have.",
+    "clinicPreviewTitle": "{clinic} | Sana Medical Complex",
+    "clinicPreviewDescription": "Explore {clinic} inside {department} at Sana Medical Complex."
+  },
+  "nav": {
+    "home": "Home",
+    "clinics": "Clinics",
+    "about": "About",
+    "contact": "Contact",
+    "book": "Book Now",
+    "whatsapp": "WhatsApp",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "clinicsDirectoryLabel": "Specialized Clinics",
+    "exploreAllClinics": "Explore all departments",
+    "switchLanguage": "Ar",
+    "switchLanguageAria": "Switch language to Arabic"
+  },
+  "hero": {
+    "kicker": "Sana Medical Complex · Riyadh",
+    "headline": "Thoughtful medical care, in a calmer space",
+    "subheadline": "Your smile and skin deserve unhurried precision. Sana brings specialized dental and dermatology clinics together under one roof—so every visit feels clear and restorative.",
+    "primaryCta": "Book Appointment",
+    "secondaryCta": "Explore Clinics",
+    "visualAriaLabel": "Interactive Sana architectural compass linking General Dentistry, Dental Implants, Orthodontics, and Dermatology under one roof",
+    "visualTabsLabel": "Select a specialty clinic to preview",
+    "trustLine": "Multi-specialty care · Punctual scheduling · Complete privacy"
+  },
+  "underOneRoof": {
+    "kicker": "Everything under one roof",
+    "headline": "One calm address for connected care",
+    "lead": "Instead of coordinating visits across separate centers, Sana connects specialized clinics within a single cohesive standard.",
+    "pillars": {
+      "0": {
+        "index": "01",
+        "title": "Coordinated records",
+        "text": "Your care notes stay aligned across departments so you never repeat the same consultation twice."
+      },
+      "1": {
+        "index": "02",
+        "title": "Unrushed appointments",
+        "text": "Schedules are paced intentionally to keep waiting rooms quiet and consultations focused."
+      },
+      "2": {
+        "index": "03",
+        "title": "Clear treatment paths",
+        "text": "Every option, timeline, and fee is explained plainly before any procedure begins."
+      }
+    }
+  },
+  "departmentsSection": {
+    "kicker": "Our Departments",
+    "headline": "Distinct clinics, unified by clinical clarity",
+    "subtitle": "Browse our specialized departments below. Each clinic opens into a dedicated experience tailored to its craft.",
+    "comingSoonLabel": "Clinic page coming soon",
+    "liveLabel": "Clinic page live",
+    "exploreClinic": "Explore Clinic",
+    "bookClinic": "Book Consultation"
+  },
+  "departments": {
+    "dental": {
+      "eyebrow": "Department 01 · Three Specialized Clinics",
+      "title": "Dental Department",
+      "description": "From preventive dentistry and restorative aesthetics to guided implants and orthodontics, each unit has dedicated specialists and equipment.",
+      "imageAlt": "Sana dental treatment suite with soft daylight and minimalist clinical architecture"
+    },
+    "dermatology": {
+      "eyebrow": "Department 02 · Integrated Care",
+      "title": "Dermatology Department",
+      "description": "A single serene clinic covering medical and aesthetic care for Skin, Body, and Hair in private, calm treatment rooms.",
+      "imageAlt": "Sana dermatology consultation suite with warm travertine and rose-gold accents"
+    },
+    "cosmetic": {
+      "eyebrow": "Department 03 · Future Expansion",
+      "title": "Cosmetic Department (Upcoming)",
+      "description": "Our complex architecture is built to welcome a dedicated Cosmetic Department as the next chapter of Sana."
+    }
+  },
+  "clinics": {
+    "generalDentistry": {
+      "title": "General & Aesthetic Dentistry",
+      "shortTitle": "General Dentistry",
+      "tagline": "Everyday care with lasting precision",
+      "description": "Comprehensive checkups, gentle hygiene, natural-shade restorations, and conservative whitening designed around comfort.",
+      "phasePreview": "Interactive restoration journey walking through cavity care, chipped-tooth bonding, cosmetic shade guide, and calm preventive treatments.",
+      "imageAlt": "General Dentistry suite at Sana Medical Complex",
+      "highlights": {
+        "0": "Low-discomfort digital diagnostics",
+        "1": "Natural shade-matched restorations",
+        "2": "Preventive care and gentle hygiene"
+      }
+    },
+    "dentistry": {
+      "seo": {
+        "title": "General & Cosmetic Dentistry | Sana Medical Complex",
+        "description": "Restoring, protecting, and refreshing your smile. Explore check-ups, tooth-colored fillings, cosmetic shade guidance, and restorative dentistry at Sana."
+      },
+      "subNav": {
+        "overview": "Overview",
+        "journey": "Journey",
+        "treatments": "Treatments",
+        "cosmetic": "Cosmetic",
+        "results": "Results",
+        "faq": "FAQ",
+        "book": "Book"
+      },
+      "hero": {
+        "kicker": "Dental Department · General & Cosmetic Dentistry",
+        "headline": "Care that restores, protects, and lets your smile breathe",
+        "subheadline": "From everyday check-ups and natural-shade fillings to thoughtful cosmetic touches, we walk beside you calmly—explaining every layer before we begin.",
+        "primaryCta": "Book a check-up",
+        "whatsappCta": "WhatsApp",
+        "chips": {
+          "0": "Digital check-ups",
+          "1": "Shade-matched restorations",
+          "2": "Calm, unhurried visits"
+        },
+        "scrollCue": "Scroll to see the journey"
+      },
+      "journey": {
+        "kicker": "The Restoration Journey",
+        "headline": "See how a tooth is cared for, layer by layer",
+        "subtitle": "Switch between restoring a cavity or rebuilding a chipped front tooth, then scroll gently through each stage.",
+        "beforeLabel": "Initial state",
+        "afterLabel": "Restored finish",
+        "branches": {
+          "cavity": "Cavity",
+          "chipped": "Chipped tooth"
+        },
+        "cavity": {
+          "stages": {
+            "0": {
+              "title": "Check-up",
+              "caption": "We examine enamel surfaces carefully using gentle visual checks and imaging."
+            },
+            "1": {
+              "title": "Finding the problem",
+              "caption": "Any early softening or decay beneath the surface is spotted and shown clearly."
+            },
+            "2": {
+              "title": "Cleaning",
+              "caption": "Only the affected tissue is removed cleanly while preserving healthy tooth structure."
+            },
+            "3": {
+              "title": "Restoration",
+              "caption": "Tooth-colored composite material is placed in thin layers matched to your natural shade."
+            },
+            "4": {
+              "title": "Final result",
+              "caption": "The contour is shaped and polished to blend smoothly with your bite and enamel sheen."
+            }
+          }
+        },
+        "chipped": {
+          "stages": {
+            "0": {
+              "title": "Check-up",
+              "caption": "We assess the chipped edge, bite contact, and surrounding enamel stability."
+            },
+            "1": {
+              "title": "Finding the fracture",
+              "caption": "The exact angle and depth of the corner chip are mapped against the neighboring tooth."
+            },
+            "2": {
+              "title": "Surface preparation",
+              "caption": "A gentle enamel bevel is conditioned so the bonding material integrates smoothly."
+            },
+            "3": {
+              "title": "Layering bonding",
+              "caption": "Body and translucent edge composite layers rebuild natural contour and depth."
+            },
+            "4": {
+              "title": "Final result",
+              "caption": "Fine polishing restores an even incisal edge and natural light reflection."
+            }
+          }
+        }
+      },
+      "concerns": {
+        "kicker": "What’s bothering you?",
+        "headline": "Start with what you feel or notice",
+        "subtitle": "Select a common concern below for a plain-language overview and what we typically examine during a visit.",
+        "lookAtTitle": "What we usually look at",
+        "softCtaPrompt": "Not sure which one applies to you?",
+        "softCtaButton": "Not sure? Book a quick check.",
+        "items": {
+          "cavity": {
+            "label": "Cavity / decay",
+            "title": "Dark spots, food trapping, or early decay",
+            "description": "Surface softening or deeper decay often starts quietly in molar grooves or between teeth. Early assessment helps keep restorations conservative.",
+            "lookAt": {
+              "0": "Depth of enamel or dentin involvement on visual exam and X-ray",
+              "1": "Whether neighboring surfaces or grooves are affected",
+              "2": "Best shade-matched filling or inlay option to preserve structure"
+            }
+          },
+          "chipped": {
+            "label": "Broken or chipped tooth",
+            "title": "Chipped corner or small edge fracture",
+            "description": "Biting something hard or minor knocks can chip an enamel edge. Depending on depth, smoothing, bonding, or protective coverage may be considered.",
+            "lookAt": {
+              "0": "How close the chip sits to the inner nerve layer",
+              "1": "Bite pressure on that corner when you close or chew",
+              "2": "Whether composite bonding or a stronger restoration is appropriate"
+            }
+          },
+          "sensitivity": {
+            "label": "Sensitivity",
+            "title": "Brief twinges to cold, sweets, or air",
+            "description": "Sensitivity can stem from worn enamel, exposed root collars near the gum, or a tiny gap around a tooth. Pinpointing the trigger guides gentle care.",
+            "lookAt": {
+              "0": "Gumline recession or thin enamel near the tooth neck",
+              "1": "Micro-cracks, clenching wear, or existing fillings",
+              "2": "Targeted desensitizing care or protective sealing"
+            }
+          },
+          "stains": {
+            "label": "Stains / yellowing",
+            "title": "Surface staining or duller enamel tone",
+            "description": "Coffee, tea, and everyday diet naturally tint enamel over time. Sometimes gentle polishing is enough; deeper shade shifts are discussed openly.",
+            "lookAt": {
+              "0": "Whether discoloration is external stain or deeper tooth shade",
+              "1": "Existing fillings or crowns on front teeth that do not lighten",
+              "2": "Gum health and sensitivity history before whitening"
+            }
+          },
+          "gaps": {
+            "label": "Gaps or uneven shape",
+            "title": "Small spaces or worn uneven edges",
+            "description": "Minor gaps or asymmetrical edges between front teeth can often be refined conservatively with additive bonding or planned alongside alignment.",
+            "lookAt": {
+              "0": "Tooth proportions, midline balance, and lip harmony",
+              "1": "Bite clearance so added edges do not chip under force",
+              "2": "Whether conservative bonding or orthodontics fits better"
+            }
+          },
+          "lostFilling": {
+            "label": "Old filling that came off",
+            "title": "Loose, worn, or missing restoration",
+            "description": "Older fillings can loosen or wear down over years of chewing, leaving an open space that traps food. Timely checking protects the tooth underneath.",
+            "lookAt": {
+              "0": "Condition of the remaining tooth walls around the space",
+              "1": "Whether decay has formed beneath the old restoration",
+              "2": "Suitability of a fresh composite filling, inlay, or crown"
+            }
+          }
+        }
+      },
+      "treatments": {
+        "kicker": "General & Restorative Treatments",
+        "headline": "Steady, thoughtful care for everyday tooth health",
+        "subtitle": "Browse our core general dentistry services. Fees depend on clinical findings—contact us for a quote after your exam.",
+        "whatItIsLabel": "What it is",
+        "whoItSuitsLabel": "Who it suits",
+        "considerLabel": "Things to consider",
+        "quoteCta": "Contact us for a quote",
+        "items": {
+          "0": {
+            "title": "Dental check-up & cleaning",
+            "subtitle": "Routine exam, digital imaging when needed, and gentle plaque removal",
+            "whatItIs": "A calm look at every tooth, existing restorations, and gum health, paired with ultrasonic scaling and polishing to lift plaque and tartar.",
+            "whoItSuits": "Recommended as a regular baseline for adults and children—even when everything feels completely fine.",
+            "consider": "Check-up intervals vary by gum and cavity risk; mild gum tenderness can occur briefly after deep tartar removal.",
+            "quoteNote": "Check-up fees depend on imaging needed—contact us for a quote."
+          },
+          "1": {
+            "title": "Fillings (composite & ceramic inlay/onlay)",
+            "subtitle": "Natural-shade repairs tailored to cavity size",
+            "whatItIs": "Tooth-colored composite resin bonded directly to small or moderate cavities, or custom ceramic inlays/onlays crafted for larger chewing surfaces.",
+            "whoItSuits": "Teeth with new decay, worn restorations, or minor structural gaps where conserving natural enamel is a priority.",
+            "consider": "Larger restorations may require lab-crafted ceramic for added strength; composite shades may subtly mellow over years with staining drinks.",
+            "quoteNote": "Restorations vary by surface count and material—contact us for a quote."
+          },
+          "2": {
+            "title": "Root canal treatment",
+            "subtitle": "Calm care to save a tooth when the inner nerve is inflamed",
+            "whatItIs": "Careful cleaning, disinfection, and sealing of the internal root canals when decay or trauma reaches the pulp tissue.",
+            "whoItSuits": "Teeth experiencing lingering ache, deep decay, or infection where preserving the natural root is preferable to extraction.",
+            "consider": "Back teeth treated with root canal often need a protective crown afterward to reduce fracture risk during chewing.",
+            "quoteNote": "Fees depend on tooth root anatomy (front vs. molar)—contact us for a quote."
+          },
+          "3": {
+            "title": "Crowns & bridges",
+            "subtitle": "Full-coverage reinforcement and fixed tooth replacement",
+            "whatItIs": "Custom ceramic or zirconia caps that encase weakened teeth, or linked crowns that bridge a missing tooth gap using adjacent supports.",
+            "whoItSuits": "Heavily restored, cracked, or root-canal-treated teeth needing strength, or patients seeking a non-surgical fixed bridge.",
+            "consider": "Preparing a tooth for a crown or bridge involves shaping outer enamel; daily flossing under bridge spans is essential.",
+            "quoteNote": "Material and unit count determine the quote—contact us after assessment."
+          },
+          "4": {
+            "title": "Treating broken or fractured teeth",
+            "subtitle": "Focused repair from minor enamel chips to deeper cracks",
+            "whatItIs": "Tailored stabilization ranging from smooth contouring and composite bonding to protective onlays or crowns depending on crack depth.",
+            "whoItSuits": "Anyone with a sudden chip, sports knock, or chewing fracture—whether sensitive or simply rough on the tongue.",
+            "consider": "Deep vertical root fractures may carry limited prognosis; X-rays help confirm whether the tooth can be reliably restored.",
+            "quoteNote": "Repair options depend on fracture extent—contact us for a quote."
+          },
+          "5": {
+            "title": "Gum care",
+            "subtitle": "Supporting the foundation around every tooth",
+            "whatItIs": "Measured assessment of gum pockets, bleeding, and tartar buildup below the gumline, with targeted deep cleaning and home-care guidance.",
+            "whoItSuits": "Anyone noticing bleeding when brushing, persistent bad breath, swollen gums, or early gum recession.",
+            "consider": "Healthy gums require consistent home hygiene and scheduled maintenance visits; severe bone loss may involve periodontal referral.",
+            "quoteNote": "Care scope depends on gum assessment—contact us for a quote."
+          },
+          "6": {
+            "title": "Preventive care (fluoride & sealants)",
+            "subtitle": "Quiet protection before decay gets a foothold",
+            "whatItIs": "Topical mineral fluoride varnish to strengthen enamel and thin protective resin sealants brushed into deep molar grooves.",
+            "whoItSuits": "Children and teens with newly erupted molars, as well as adults prone to sensitivity or pit cavities.",
+            "consider": "Sealants are checked at routine visits and can be topped up if they wear down over time; they complement brushing rather than replacing it.",
+            "quoteNote": "Preventive applications vary by tooth count—contact us for a quote."
+          },
+          "7": {
+            "title": "Extractions (when needed)",
+            "subtitle": "Gentle removal only when a tooth cannot be saved",
+            "whatItIs": "Careful removal of severely decayed, fractured, or impacted teeth using local numbing and clear post-visit healing instructions.",
+            "whoItSuits": "Cases where restoration is no longer predictable or a wisdom tooth is causing crowding or repeated gum inflammation.",
+            "consider": "Your dentist will discuss replacement paths (such as an implant or bridge) beforehand if the tooth is in a functional area.",
+            "quoteNote": "Simple vs. surgical extraction varies by root position—contact us for a quote."
+          }
+        }
+      },
+      "cosmetic": {
+        "kicker": "Cosmetic Smile Care",
+        "headline": "Refined brightness and natural proportions",
+        "subtitle": "Aesthetic touches grounded in healthy enamel—never artificial or overdone.",
+        "goodToKnowTitle": "Good to know",
+        "treatmentsTitle": "Cosmetic Pathways",
+        "shadeGuide": {
+          "title": "Interactive Tooth Shade Guide",
+          "subtitle": "Slide or tap across six natural enamel tones to preview how subtle shade shifts appear.",
+          "disclaimer": "Illustrative only — real shade is chosen in clinic under natural lighting alongside your teeth.",
+          "sliderAria": "Illustrative tooth shade selector",
+          "steps": {
+            "0": "Warm Natural (S1)",
+            "1": "Soft Ivory (S2)",
+            "2": "Balanced Natural (S3)",
+            "3": "Fresh Bright (S4)",
+            "4": "Luminous Pearl (S5)",
+            "5": "Radiant Bright (S6)"
+          }
+        },
+        "items": {
+          "whitening": {
+            "title": "Whitening",
+            "summary": "Controlled in-clinic or custom-tray brightening designed around your enamel sensitivity.",
+            "notes": {
+              "0": "Temporary sensitivity to cold can occur for 24–48 hours; existing fillings and crowns do not change color.",
+              "1": "Longevity depends on coffee, tea, and daily habits—touch-ups may be discussed periodically."
+            }
+          },
+          "veneers": {
+            "title": "Porcelain Veneers",
+            "summary": "Ultra-thin custom ceramic shells crafted to refine tooth shape, alignment cues, and tone.",
+            "notes": {
+              "0": "Usually requires minimal enamel shaping, making it an irreversible commitment that needs long-term care.",
+              "1": "Bite habits such as nighttime clenching are assessed first to protect ceramic edges."
+            }
+          },
+          "bonding": {
+            "title": "Composite Bonding",
+            "summary": "Conservative, additive resin sculpting to close small gaps or smooth worn edges in a visit.",
+            "notes": {
+              "0": "Preserves almost all natural enamel and can be repaired or refreshed easily if an edge chips.",
+              "1": "Composite resin is slightly less stain-resistant than glazed porcelain over many years."
+            }
+          },
+          "smileDesign": {
+            "title": "Digital Smile Design",
+            "summary": "Collaborative proportion planning using photos and scans before touching any tooth.",
+            "notes": {
+              "0": "Lets you preview balanced length, symmetry, and lip line harmony calmly before committing.",
+              "1": "Helps coordinate whitening, bonding, or braces in the right clinical order."
+            }
+          },
+          "gumContouring": {
+            "title": "Gum Contouring",
+            "summary": "Subtle reshaping of uneven gumlines to bring balanced tooth height into view.",
+            "notes": {
+              "0": "Suitability depends on underlying bone levels and healthy gum tissue free of active inflammation.",
+              "1": "Healing time varies by case; final aesthetic work waits until the gum margin settles."
+            }
+          }
+        }
+      },
+      "steps": {
+        "kicker": "Your Care Journey",
+        "headline": "Clear milestones from first hello to follow-up",
+        "subtitle": "Every step moves at your pace. Timeframes shown are indicative ranges and depend on each case.",
+        "items": {
+          "0": {
+            "title": "Consultation",
+            "duration": "15–25 min · depends on each case",
+            "description": "We listen to what is bothering you or what you hope to refresh, reviewing your medical and dental history calmly."
+          },
+          "1": {
+            "title": "Exam & X-ray",
+            "duration": "15–20 min · depends on each case",
+            "description": "A gentle tooth-by-tooth check, gum assessment, and digital X-rays where helpful so nothing is guessed."
+          },
+          "2": {
+            "title": "Treatment plan",
+            "duration": "Same visit · depends on each case",
+            "description": "We show you visual findings in plain language, share options with pros and considerations, and outline a clear quote."
+          },
+          "3": {
+            "title": "Treatment",
+            "duration": "Single or staged visits · depends on each case",
+            "description": "Unhurried clinical care—whether a simple cleaning, shade-matched filling, or staged cosmetic work—with comfort checks throughout."
+          },
+          "4": {
+            "title": "Follow-up & prevention",
+            "duration": "Routine check-ins · depends on each case",
+            "description": "Practical guidance for home brushing, flossing, and tailored check-up intervals to help keep restorations steady."
+          }
+        }
+      },
+      "results": {
+        "kicker": "Illustrative Results",
+        "headline": "Explore restorative & cosmetic comparisons",
+        "subtitle": "Switch between treatment cases and drag the slider or use arrow keys to compare before and after.",
+        "placeholderNotice": "Visual clinical comparisons illustrating each step of conservative tooth restoration.",
+        "disclaimer": "Results vary by case, natural tooth anatomy, enamel condition, and post-visit care.",
+        "sliderInstruction": "Drag or use Left/Right arrows to compare Before and After",
+        "beforeLabel": "Before",
+        "afterLabel": "After",
+        "cases": {
+          "0": {
+            "label": "Case 01: Composite Filling",
+            "caption": "Molar cavity cleaned and restored seamlessly with shade-matched composite."
+          },
+          "1": {
+            "label": "Case 02: Edge Bonding",
+            "caption": "Chipped front incisor corner rebuilt naturally with layered composite bonding."
+          },
+          "2": {
+            "label": "Case 03: Whitening / Veneers",
+            "caption": "Balanced brightening and harmonious upper arch tooth shade."
+          }
+        }
+      },
+      "urgent": {
+        "kicker": "Immediate Comfort Guidance",
+        "headline": "Broken tooth? Lost filling? Sudden discomfort?",
+        "subtitle": "Stay calm—reach out to our team so we can arrange an assessment. While you head in, here are three careful steps:",
+        "tips": {
+          "0": {
+            "title": "Keep any fragment safely",
+            "body": "If a piece of tooth came off, place it in a clean container with milk or saline and bring it along."
+          },
+          "1": {
+            "title": "Rinse gently",
+            "body": "Use lukewarm water to keep the area clean. Avoid scrubbing the exposed edge or applying aspirin directly to gums."
+          },
+          "2": {
+            "title": "Avoid chewing on that side",
+            "body": "Stick to soft, room-temperature foods and keep pressure off the tooth until it is examined."
+          }
+        },
+        "callCta": "Call Clinic",
+        "whatsappCta": "WhatsApp Us",
+        "disclaimer": "General guidance only—this information is not a substitute for an in-clinic dental examination."
+      },
+      "doctor": {
+        "kicker": "Meet the Dentist",
+        "headline": "Steady hands and plain-spoken care",
+        "placeholderTag": "SCFHS-Licensed Consultant",
+        "name": "Dr. Fahad Al-Otaibi",
+        "role": "Consultant, General & Restorative Dentistry · Sana Medical Complex",
+        "quote": "“Good dentistry feels quiet: we explain what we see on screen, conserve natural enamel wherever possible, and never rush a procedure.”",
+        "bio": "Dedicated to preventive diagnostics, biomimetic tooth-colored restorations, gentle endodontic coordination, and conservative smile aesthetics.",
+        "credentialsTitle": "Training & Credentials",
+        "credentials": {
+          "0": "Saudi Board & Fellowship in Restorative & Aesthetic Dentistry",
+          "1": "SCFHS Classified Consultant in General & Restorative Dentistry",
+          "2": "11+ years clinical experience · Arabic & English"
+        },
+        "cta": "Book with General Dentistry"
+      },
+      "faq": {
+        "kicker": "Dentistry FAQ",
+        "headline": "Honest answers before your appointment",
+        "subtitle": "Straightforward clinical context with zero exaggerated claims.",
+        "items": {
+          "0": {
+            "question": "How often should I schedule a dental check-up?",
+            "answer": "Many adults benefit from a routine exam and cleaning every 6 months, though your dentist may suggest every 3–4 or 9–12 months depending on gum health, tartar buildup, and cavity history."
+          },
+          "1": {
+            "question": "Do dental fillings ever need replacing?",
+            "answer": "Yes—over years of chewing and temperature changes, fillings can wear down, chip, or develop tiny margin gaps. Routine check-ups let us monitor existing fillings and replace them only when clinically needed."
+          },
+          "2": {
+            "question": "Is teeth whitening suitable for everyone?",
+            "answer": "Not always. Active cavities, exposed root surfaces, gum inflammation, or existing front-tooth crowns and fillings affect whether whitening is advisable. A brief exam checks enamel readiness first."
+          },
+          "3": {
+            "question": "What should I do if a tooth chips or breaks?",
+            "answer": "Rinse gently with lukewarm water, avoid biting on that tooth, and keep any recovered fragment in milk or saline. Contact us promptly so we can assess whether smoothing, bonding, or deeper care is needed."
+          },
+          "4": {
+            "question": "Is sensitivity normal after a filling or cleaning?",
+            "answer": "Mild sensitivity to cold air or drinks can happen briefly for a few days to a couple of weeks after tartar removal or a deeper filling while the tooth settles. If discomfort persists or worsens on biting, let us check your bite."
+          },
+          "5": {
+            "question": "What is the real difference between root canal treatment and an extraction?",
+            "answer": "Root canal treatment clears inflammation inside the tooth so you can keep your natural root and chewing balance, while extraction removes a tooth that cannot be predictably saved. Your dentist reviews X-rays with you to explain both honestly."
+          },
+          "6": {
+            "question": "Composite bonding vs. porcelain veneers—how do they compare?",
+            "answer": "Bonding adds tooth-colored resin directly with little to no enamel shaping and is easy to repair, though it can stain slightly faster over time. Veneers are lab-crafted ceramic shells offering lasting gloss and shape control, usually requiring minimal enamel preparation."
+          },
+          "7": {
+            "question": "When should children start visiting the dentist?",
+            "answer": "Early calm visits—often around the first tooth or first birthday, and regularly through school years—help kids grow comfortable with the clinic environment while allowing us to track enamel development and molar sealants."
+          }
+        }
+      },
+      "booking": {
+        "kicker": "Book General & Cosmetic Dentistry",
+        "headline": "Ready for a calm check-up or restoration?",
+        "subheadline": "Share your details and reason for visiting, or message our reception team directly on WhatsApp.",
+        "formTitle": "Quick Appointment Request",
+        "nameLabel": "Full Name",
+        "namePlaceholder": "Enter your name",
+        "phoneLabel": "Mobile Number",
+        "phonePlaceholder": "+966 5X XXX XXXX",
+        "reasonLabel": "Reason for visit",
+        "reasons": {
+          "checkup": "Check-up & cleaning",
+          "filling": "Cavity or filling check",
+          "chipped": "Chipped or broken tooth",
+          "cosmetic": "Cosmetic consultation / whitening",
+          "sensitivity": "Sensitivity or discomfort",
+          "other": "Other dental inquiry"
+        },
+        "timeLabel": "Preferred Time",
+        "times": {
+          "morning": "Morning (10 AM – 2 PM)",
+          "afternoon": "Afternoon (2 PM – 6 PM)",
+          "evening": "Evening (6 PM – 10 PM)"
+        },
+        "submit": "Request Appointment",
+        "whatsapp": "Book via WhatsApp",
+        "nameError": "Please enter your name to continue.",
+        "phoneError": "Please enter a valid mobile number (at least 9 digits).",
+        "successTitle": "Appointment Request Received",
+        "successBody": "Thank you, {name}. Your request has been logged—our General Dentistry coordinator will reach out shortly to confirm a {time} slot.",
+        "reset": "Send another request"
+      },
+      "explore": {
+        "kicker": "Continue Exploring",
+        "headline": "Other clinics inside Sana",
+        "subtitle": "Connected specialists under one calm architectural roof.",
+        "viewClinic": "Explore Clinic"
+      }
+    },
+    "dentalImplants": {
+      "title": "Dental Implants Clinic",
+      "shortTitle": "Dental Implants",
+      "tagline": "Natural stability, guided step by step",
+      "description": "3D digital implant planning and biocompatible restoration to bring back comfortable chewing and natural form.",
+      "phasePreview": "Interactive 3D scroll experience demonstrating step-by-step guided implant placement, single units, and full-arch bridges.",
+      "imageAlt": "Dental Implants clinic at Sana Medical Complex",
+      "highlights": {
+        "0": "3D CBCT digital surgical planning",
+        "1": "Biocompatible titanium and zirconia systems",
+        "2": "Structured post-procedure follow-up"
+      }
+    },
+    "orthodontics": {
+      "title": "Orthodontics & Braces Clinic",
+      "shortTitle": "Orthodontics",
+      "tagline": "Balanced alignment at a measured pace",
+      "description": "Clear aligners and precision braces tailored to facial harmony and bite health, with steady milestone reviews.",
+      "phasePreview": "Interactive alignment journey with scroll-driven tooth progression, bite suitability guide, and braces comparison.",
+      "imageAlt": "Orthodontics clinic at Sana Medical Complex",
+      "highlights": {
+        "0": "Discreet clear aligner pathways",
+        "1": "Plans for teens and adults",
+        "2": "Digital progress tracking"
+      }
+    },
+    "dermatology": {
+      "title": "Dermatology (Skin · Body · Hair)",
+      "shortTitle": "Dermatology",
+      "tagline": "Calm, evidence-led care for skin, body, and hair",
+      "description": "Targeted dermatology protocols addressing skin health, body care, and hair vitality in quiet, private suites.",
+      "phasePreview": "Luminous interactive experience revealing skin layers, targeted skincare routines, and scalp follicle vitality.",
+      "imageAlt": "Dermatology clinic at Sana Medical Complex",
+      "highlights": {
+        "0": "Individualized skin diagnostic protocols",
+        "1": "Private suites built for comfort",
+        "2": "Measured, long-term care plans"
+      },
+      "pillars": {
+        "skin": {
+          "title": "Skin",
+          "description": "Medical facials, pigment and texture balance, and barrier-first dermatological care."
+        },
+        "body": {
+          "title": "Body",
+          "description": "Tone refinement, soothing body treatments, and comfort-cooled laser sessions."
+        },
+        "hair": {
+          "title": "Hair",
+          "description": "Root-cause scalp assessment and targeted programs to support follicle strength."
+        }
+      },
+      "subNav": {
+        "overview": "Overview",
+        "journey": "Journey",
+        "concerns": "Concerns",
+        "treatments": "Treatments",
+        "skincare": "Skincare",
+        "results": "Results",
+        "faq": "FAQ",
+        "book": "Book"
+      },
+      "seo": {
+        "title": "Dermatology & Skin Care Clinic — Sana Medical Complex",
+        "description": "Calm, evidence-led medical and aesthetic dermatology for skin, scalp, and hair. Explore common concerns, treatment options, daily skincare basics, and private consultation booking."
+      },
+      "hero": {
+        "kicker": "Dermatology & Skin Care · Sana Medical Complex",
+        "headline": "Calm, thoughtful care for healthy skin and hair.",
+        "subheadline": "We take time to listen, examine your skin carefully, and build a clear plan that respects your skin barrier — without rush or pressure.",
+        "primaryCta": "Book a skin consultation",
+        "whatsappCta": "Ask via WhatsApp",
+        "chips": {
+          "0": "Specialist dermatology review",
+          "1": "Private consultation suites",
+          "2": "Clear medical-first plans"
+        },
+        "scrollCue": "Explore how skin care works"
+      },
+      "journey": {
+        "kicker": "Visual Skin Anatomy",
+        "headline": "See what happens beneath the surface.",
+        "subtitle": "Switch between common skin pathways and scroll gently to follow how evaluation, targeted care, barrier protection, and daily sun defense work together.",
+        "beforeLabel": "Before evaluation",
+        "afterLabel": "Calm barrier focus",
+        "branches": {
+          "acne": "Acne & blemishes",
+          "dryness": "Dryness & sensitivity",
+          "pigmentation": "Pigmentation"
+        },
+        "acne": {
+          "stages": {
+            "0": {
+              "title": "First consultation & gentle scan",
+              "caption": "Your doctor examines pore activity, skin sensitivity, and daily triggers before suggesting any routine or medication."
+            },
+            "1": {
+              "title": "Understanding follicular congestion",
+              "caption": "Excess oil and dead surface cells can collect inside a follicle opening, creating visible redness or recurring blemishes."
+            },
+            "2": {
+              "title": "Targeted, non-stripping care plan",
+              "caption": "Measured topical steps help calm inflammation and keep pores clearer without harsh scrubbing that weakens the surface barrier."
+            },
+            "3": {
+              "title": "Barrier support & daily sun defense",
+              "caption": "A breathable protective layer helps retain hydration while daily sunscreen limits sun rays from darkening post-blemish marks."
+            },
+            "4": {
+              "title": "Calmer, balanced skin rhythm",
+              "caption": "As irritation settles over follow-up visits, the skin surface looks more balanced and easier to maintain day to day."
+            }
+          }
+        },
+        "dryness": {
+          "stages": {
+            "0": {
+              "title": "First consultation & barrier check",
+              "caption": "We review tightness, flaking, climate exposure, and current cleansers to see where the outer lipid barrier needs rest."
+            },
+            "1": {
+              "title": "When the outer shield thins",
+              "caption": "Gaps in surface lipids allow moisture to escape quickly, leaving nerve endings more reactive to wind, soap, and heat."
+            },
+            "2": {
+              "title": "Soothing replenishment layers",
+              "caption": "Fragrance-free humectants and barrier-supporting emollients are introduced step by step to comfort reactive patches."
+            },
+            "3": {
+              "title": "Sealing hydration & UV protection",
+              "caption": "A calm protective film slows moisture loss and shields delicate skin from everyday UV stress."
+            },
+            "4": {
+              "title": "Resilient, comfortable surface",
+              "caption": "With consistent gentle care, dryness eases and the skin barrier feels steadier against daily triggers."
+            }
+          }
+        },
+        "pigmentation": {
+          "stages": {
+            "0": {
+              "title": "First consultation & pigment depth review",
+              "caption": "Uneven tone can sit near the surface or deeper in the skin; careful clinical assessment guides realistic expectations."
+            },
+            "1": {
+              "title": "Tracing uneven melanin clusters",
+              "caption": "Sun exposure, heat, friction, or old blemishes can prompt localized pigment cells to produce extra color."
+            },
+            "2": {
+              "title": "Gradual brightening steps",
+              "caption": "Gentle physician-guided actives help pace pigment turnover steadily rather than using harsh bleaching or irritating peels."
+            },
+            "3": {
+              "title": "Daily UV deflection is essential",
+              "caption": "Broad-spectrum sunscreen and shade habits help prevent ultraviolet rays from re-triggering treated pigment spots."
+            },
+            "4": {
+              "title": "More even, resting tone",
+              "caption": "Paired with patient follow-ups and steady sun protection, overall tone gradually appears more uniform and composed."
+            }
+          }
+        }
+      },
+      "concerns": {
+        "kicker": "Interactive Guide",
+        "headline": "Where are you noticing a concern?",
+        "subtitle": "Select an area on the face and scalp diagram to read neutral, clear notes on what commonly appears there and what your dermatologist evaluates.",
+        "commonLabel": "Common concerns",
+        "explainLabel": "Why it often happens",
+        "lookAtLabel": "What we look at in clinic",
+        "softCtaPrompt": "Not sure what it is?",
+        "softCtaButton": "Book a skin check",
+        "items": {
+          "forehead": {
+            "label": "Forehead",
+            "title": "Forehead & T-Zone",
+            "concerns": "Small closed bumps, recurring shine, fine expression lines, and mild post-blemish marks.",
+            "explanation": "Higher oil gland activity in the upper face, hair products resting near the hairline, and frequent touching can all congest pores or sensitize this area.",
+            "lookAt": {
+              "0": "Sebum balance and pore pattern across the hairline",
+              "1": "Whether hair or sunscreen formulas contribute to buildup",
+              "2": "Skin hydration versus surface oiliness before setting a routine"
+            }
+          },
+          "cheeks": {
+            "label": "Cheeks",
+            "title": "Cheeks & Mid-Face",
+            "concerns": "Patches of dryness or flushing, sun-related pigmentation, enlarged pores, or old acne textural marks.",
+            "explanation": "Cheeks receive direct daily sunlight and react quickly to strong cleansers, dry air-conditioning, or friction from pillows and phones.",
+            "lookAt": {
+              "0": "Depth of uneven pigment or lingering red marks",
+              "1": "Integrity of the outer moisture barrier and sensitivity triggers",
+              "2": "Suitability for topical care, gentle peels, or laser support"
+            }
+          },
+          "chin": {
+            "label": "Chin & jaw",
+            "title": "Chin & Jawline",
+            "concerns": "Deeper recurring blemishes, tenderness along the jaw, ingrown hairs, and uneven tone around the mouth.",
+            "explanation": "Lower-face breakouts often fluctuate with stress, hormonal shifts, or shaving friction, and tend to leave darker marks if picked.",
+            "lookAt": {
+              "0": "Pattern and timing of deeper spots along the jawline",
+              "1": "Any signs of ingrown hair irritation or contact sensitivity",
+              "2": "Balanced medical options that calm deep inflammation safely"
+            }
+          },
+          "scalp": {
+            "label": "Scalp & hair",
+            "title": "Scalp & Hairline",
+            "concerns": "Diffuse shedding, thinning at the crown or parting, flaking, itchiness, or scalp sensitivity.",
+            "explanation": "Hair cycles respond to genetics, iron or nutritional levels, scalp inflammation, and stress — which is why surface shampoos alone rarely tell the full story.",
+            "lookAt": {
+              "0": "Close scalp and follicle inspection for density and inflammation",
+              "1": "Review of shedding timeline, medical history, and relevant lab checks",
+              "2": "Structured medical or supportive scalp plans tailored to the cause"
+            }
+          },
+          "eyes": {
+            "label": "Around eyes",
+            "title": "Periorbital Area",
+            "concerns": "Under-eye shadowing, fine dryness creases, puffiness, or tiny benign milia bumps.",
+            "explanation": "The skin around the eyes is noticeably thinner with fewer oil glands, making fatigue, allergies, rubbing, and sun exposure show quickly.",
+            "lookAt": {
+              "0": "Whether darkness comes from thin skin, pigment, or gentle hollowing",
+              "1": "Signs of eyelid sensitivity or irritation from cosmetics",
+              "2": "Low-irritation eye-safe hydration and sun-protection advice"
+            }
+          }
+        }
+      },
+      "treatments": {
+        "kicker": "Clinical & Aesthetic Options",
+        "headline": "Measured treatments, clearly explained.",
+        "subtitle": "Explore both medical dermatology and subtle aesthetic options. Every choice starts with a direct skin examination so nothing unnecessary is recommended.",
+        "tabs": {
+          "medical": "Medical dermatology",
+          "aesthetic": "Aesthetic dermatology"
+        },
+        "whatItIsLabel": "What it is",
+        "whoItSuitsLabel": "Who it may suit",
+        "considerLabel": "Things to consider",
+        "suitabilityNote": "Suitability is decided after examination.",
+        "quoteLine": "Every skin responds differently — our focus is recommending what fits your barrier, tone, and health history.",
+        "quoteCta": "Discuss options in clinic",
+        "medical": {
+          "0": {
+            "title": "Acne & Blemish Management",
+            "shortLabel": "Acne care",
+            "whatItIs": "Physician-guided topical or oral plans designed to regulate oil, calm redness, and reduce new breakouts.",
+            "whoItSuits": "Teens and adults dealing with persistent whiteheads, deep jaw spots, or post-blemish marks.",
+            "consider": "Requires patience across several weeks; temporary mild dryness is adjusted during follow-ups."
+          },
+          "1": {
+            "title": "Eczema & Sensitive Skin Care",
+            "shortLabel": "Eczema & dry skin",
+            "whatItIs": "Barrier-restoring care combining gentle prescription anti-inflammatory creams with trigger mapping.",
+            "whoItSuits": "Anyone experiencing recurring dry patches, itching, flaking, or reactivity to everyday products.",
+            "consider": "Ongoing maintenance with fragrance-free moisturizers stays important even after flare-ups calm."
+          },
+          "2": {
+            "title": "Pigmentation & Melasma Evaluation",
+            "shortLabel": "Pigmentation",
+            "whatItIs": "Targeted evaluation to distinguish melasma, sun spots, and post-inflammatory darkening before prescribing.",
+            "whoItSuits": "Patients noticing patchy uneven tone on cheeks, forehead, or upper lip.",
+            "consider": "Strict daily sunscreen is non-negotiable; overly aggressive treatments can darken sensitive pigment."
+          },
+          "3": {
+            "title": "Hair Loss & Scalp Consultation",
+            "shortLabel": "Hair & scalp",
+            "whatItIs": "Root-cause assessment of shedding patterns, follicle health, and scalp conditions with evidence-based plans.",
+            "whoItSuits": "Men and women noticing widening parts, sudden shedding, or persistent scalp flaking.",
+            "consider": "Hair growth cycles move slowly; consistent follow-up over months is needed to track progress."
+          },
+          "4": {
+            "title": "Mole & Skin Spot Check",
+            "shortLabel": "Mole check",
+            "whatItIs": "Careful visual and dermoscopic review of new, changing, or unusual moles and benign skin growths.",
+            "whoItSuits": "Anyone wanting reassurance about an evolving spot or routine baseline skin checking.",
+            "consider": "If a spot requires biopsy or removal, the reasoning and steps are explained clearly beforehand."
+          },
+          "5": {
+            "title": "Pediatric Dermatology",
+            "shortLabel": "Child skin care",
+            "whatItIs": "Gentle, unhurried evaluation of rashes, childhood eczema, dry patches, and common pediatric skin concerns.",
+            "whoItSuits": "Infants, children, and parents seeking calm, practical home-care instructions.",
+            "consider": "Dosages and topical strengths are tailored carefully to age and delicate skin thickness."
+          },
+          "6": {
+            "title": "Fungal & Skin Infection Care",
+            "shortLabel": "Skin infections",
+            "whatItIs": "Accurate diagnosis and targeted topical or oral treatment for fungal nails, ringworm, or localized infections.",
+            "whoItSuits": "Patients with persistent nail changes, scaly rings, or skin patches that have not cleared on their own.",
+            "consider": "Completing the full prescribed course helps prevent the concern from returning."
+          }
+        },
+        "aesthetic": {
+          "0": {
+            "title": "Medical Facial & Deep Cleansing",
+            "shortLabel": "Medical facial",
+            "whatItIs": "Gentle clinical extraction, hydration infusion, and calming masks adapted to your skin tolerance.",
+            "whoItSuits": "Congested pores, dull surface buildup, or skin needing light refreshing without harsh abrasion.",
+            "consider": "Mild temporary redness can appear for a few hours; skip strong home actives for 48 hours after."
+          },
+          "1": {
+            "title": "Superficial Chemical Peels",
+            "shortLabel": "Gentle peels",
+            "whatItIs": "Controlled physician-selected acids to encourage even surface renewal for mild pigment or congestion.",
+            "whoItSuits": "Selected skin types with mild unevenness or acne marks once the barrier is calm.",
+            "consider": "Expect light flaking for a few days; strict sun avoidance afterward is essential."
+          },
+          "2": {
+            "title": "Comfort-Cooled Laser Hair Removal",
+            "shortLabel": "Laser hair care",
+            "whatItIs": "Targeted light energy aimed at hair follicles with integrated surface cooling for session comfort.",
+            "whoItSuits": "Individuals seeking gradual long-term hair reduction matched to their skin tone and hair thickness.",
+            "consider": "Multiple spaced sessions are required; sun tanning before sessions is avoided."
+          },
+          "3": {
+            "title": "Acne Scar & Texture Microneedling",
+            "shortLabel": "Microneedling",
+            "whatItIs": "Fine medical micro-channels used to support natural collagen remodeling in uneven scar areas.",
+            "whoItSuits": "Inactive acne scars or mild textural irregularities after active breakouts are controlled.",
+            "consider": "Temporary redness for 1–3 days; not performed over active inflamed acne."
+          },
+          "4": {
+            "title": "Mesotherapy & Scalp/Skin Boosters",
+            "shortLabel": "Hydration boosters",
+            "whatItIs": "Micro-droplet hyaluronic or supportive nutrient protocols intended for surface hydration or scalp support.",
+            "whoItSuits": "Dehydrated skin or early hair thinning assessed as suitable by the physician.",
+            "consider": "Small pinpoint marks settle over 24–48 hours; effects are subtle and gradual."
+          },
+          "5": {
+            "title": "Targeted Tone & Redness Laser",
+            "shortLabel": "Tone laser",
+            "whatItIs": "Calibrated light wavelengths selected cautiously for stubborn surface redness or specific sun spots.",
+            "whoItSuits": "Confirmed suitable candidates following test-spot evaluation and sun-habit review.",
+            "consider": "Requires careful parameter matching for medium and deeper skin tones."
+          }
+        }
+      },
+      "skincare": {
+        "kicker": "Daily Foundation",
+        "headline": "Simple routines outlast complicated shelves.",
+        "subtitle": "Before any in-clinic treatment, a steady, gentle AM and PM routine protects your skin barrier.",
+        "guideTitle": "Match your general skin feel",
+        "guideDisclaimer": "General guide, not a diagnosis.",
+        "types": {
+          "dry": {
+            "label": "Dry",
+            "summary": "Feels tight after washing, shows fine flaking, and benefits from cream cleansers plus richer barrier moisturizers."
+          },
+          "oily": {
+            "label": "Oily",
+            "summary": "Develops midday shine, enlarged pores, and occasional congestion; gentle foaming washes and light gel-lotions help without stripping."
+          },
+          "combination": {
+            "label": "Combination",
+            "summary": "Oily along the forehead, nose, and chin while cheeks feel normal or dry — layering hydration lightly where needed works best."
+          },
+          "sensitive": {
+            "label": "Sensitive",
+            "summary": "Flushes, stings, or reacts quickly to fragrance and weather changes; fewer steps and soothing barrier creams keep things calm."
+          }
+        },
+        "routineTitle": "Baseline daily rhythm",
+        "amTab": "Morning (AM)",
+        "pmTab": "Evening (PM)",
+        "routineFootnote": "Routines differ per person — ask us what suits your skin.",
+        "amSteps": {
+          "0": {
+            "step": "Step 01",
+            "title": "Gentle lukewarm rinse or mild cleanser",
+            "note": "Remove overnight buildup without leaving the surface squeaky or tight."
+          },
+          "1": {
+            "step": "Step 02",
+            "title": "Lightweight barrier hydration",
+            "note": "Optional humectant or soothing moisturizer matched to dry or oily zones."
+          },
+          "2": {
+            "step": "Step 03",
+            "title": "Broad-spectrum sunscreen daily",
+            "note": "The single most reliable daily habit for tone stability and long-term skin comfort."
+          }
+        },
+        "pmSteps": {
+          "0": {
+            "step": "Step 01",
+            "title": "Thorough, gentle cleanse",
+            "note": "Lift sunscreen, dust, and excess oil at the end of the day without harsh scrubbing."
+          },
+          "1": {
+            "step": "Step 02",
+            "title": "Targeted step (only if prescribed)",
+            "note": "Wait for skin to feel completely dry before applying any evening treatment."
+          },
+          "2": {
+            "step": "Step 03",
+            "title": "Restorative night moisturizer",
+            "note": "Support overnight moisture recovery so skin wakes calm and comfortable."
+          }
+        }
+      },
+      "steps": {
+        "kicker": "Your Care Pathway",
+        "headline": "Five calm steps from first listen to steady follow-up.",
+        "subtitle": "Every visit follows a transparent sequence so you always know what is being checked and why.",
+        "items": {
+          "0": {
+            "title": "Consultation & history",
+            "duration": "Duration depends on each case",
+            "description": "We listen to your main concern, past treatments, medications, and daily routine without rushing."
+          },
+          "1": {
+            "title": "Focused skin or scalp exam",
+            "duration": "Clinical assessment",
+            "description": "Using proper lighting and magnification, the dermatologist checks skin barrier health, pigment depth, or scalp follicles."
+          },
+          "2": {
+            "title": "Personal care plan",
+            "duration": "Written clearly for you",
+            "description": "You receive an uncomplicated morning/evening plan and, when appropriate, clear medical or in-clinic options with pros and limits."
+          },
+          "3": {
+            "title": "Planned sessions (if needed)",
+            "duration": "Paced comfortably",
+            "description": "Whenever procedures are part of your plan, sessions are spaced safely according to your skin recovery rhythm."
+          },
+          "4": {
+            "title": "Follow-up & seasonal adjustments",
+            "duration": "Ongoing review",
+            "description": "Skin changes with weather, stress, and progress; follow-ups fine-tune your care so you avoid unnecessary products."
+          }
+        }
+      },
+      "results": {
+        "kicker": "Anatomical Comparison",
+        "headline": "Compare layered shifts across skin barrier & hair follicles.",
+        "subtitle": "Drag the divider across our 3D tissue cross-sections to visualize how targeted dermatology care supports the skin barrier, pigment balance, and scalp follicle strength.",
+        "beforeLabel": "Before care",
+        "afterLabel": "Restored balance",
+        "sliderInstruction": "Drag left or right, or use arrow keys, to compare layered states",
+        "placeholderNotice": "3D anatomical cross-sections visualizing skin barrier repair, pigment balance, and scalp vitality.",
+        "disclaimer": "Individual outcomes vary depending on skin or scalp biology, clinical diagnosis, consistency, and sun protection.",
+        "cases": {
+          "0": {
+            "label": "Skin Barrier Layers",
+            "caption": "3D cross-section comparing a cracked, lipid-depleted stratum corneum with a sealed, hydrated skin barrier and dense dermal collagen."
+          },
+          "1": {
+            "label": "Pigment & Melanin Layers",
+            "caption": "3D tissue view comparing overactive melanin clusters rising through the epidermis with calm basal pigment and an even surface tone."
+          },
+          "2": {
+            "label": "Hair Follicles & Scalp",
+            "caption": "3D scalp cutaway comparing miniaturized shallow follicles and thin strands with deeply anchored, nourished follicles producing thicker hair."
+          }
+        }
+      },
+      "whenToSeeDoctor": {
+        "kicker": "Calm Guidance & Sun Habits",
+        "headline": "When to schedule a medical review sooner.",
+        "subtitle": "Most skin concerns are routine and manageable, yet a few signs deserve prompt in-person evaluation.",
+        "points": {
+          "0": {
+            "title": "A mole that shifts in shape, border, or color",
+            "body": "Any spot that grows noticeably, darkens unevenly, or begins to itch or bleed should be examined closely."
+          },
+          "1": {
+            "title": "Sudden widespread rash or blistering",
+            "body": "New rashes spreading quickly, painful swelling, or reactions after starting a new medicine need direct doctor care."
+          },
+          "2": {
+            "title": "Recurring flare-ups not settling with gentle care",
+            "body": "Persistent itching, cracked skin, or patchy hair loss responds better once the exact underlying trigger is identified."
+          }
+        },
+        "callCta": "Call reception",
+        "whatsappCta": "Message on WhatsApp",
+        "disclaimer": "General guidance only, not a substitute for an in-person clinical examination.",
+        "sunSmartTitle": "Everyday sun-smart habits",
+        "sunSmart": {
+          "0": "Seek shade during peak midday sun hours whenever possible.",
+          "1": "Apply broad-spectrum sunscreen generously and reapply outdoors.",
+          "2": "Pair skincare with light breathable hats or sun-protective fabrics."
+        }
+      },
+      "doctor": {
+        "kicker": "Clinical Leadership",
+        "headline": "Care guided by clarity, not trends.",
+        "placeholderTag": "SCFHS-Licensed Dermatology Consultant",
+        "name": "Dr. Noura Al-Qahtani",
+        "role": "Consultant, Medical & Aesthetic Dermatology · Sana Medical Complex",
+        "quote": "Good dermatology rarely requires ten steps — it starts with an honest diagnosis, barrier respect, and patience.",
+        "bio": "Dr. Noura focuses on explaining what happens beneath the skin surface in plain language, prioritizing evidence-led medical treatments before any optional aesthetic steps.",
+        "credentialsTitle": "Credentials & clinical focus",
+        "credentials": {
+          "0": "Saudi Board of Dermatology & Venereology",
+          "1": "Acne, rosacea, pigmentation, and sensitive barrier restoration",
+          "2": "Scalp health, hair shedding evaluation, and medical aesthetic procedures"
+        },
+        "cta": "Book with the Dermatology clinic"
+      },
+      "faq": {
+        "kicker": "Clear Answers",
+        "headline": "Common questions before your visit.",
+        "subtitle": "Straightforward explanations so you feel prepared before stepping into the consultation suite.",
+        "items": {
+          "0": {
+            "question": "Should I come with makeup or skincare products on my face?",
+            "answer": "Coming with clean, bare skin makes examination easier, or we can gently remove light products in the clinic. Bringing photos of your current cleanser, moisturizer, or prescriptions is always helpful."
+          },
+          "1": {
+            "question": "How long does it usually take to see changes in acne or pigmentation?",
+            "answer": "Skin renews on a natural multi-week cycle, so steady medical plans are usually reviewed after 4 to 8 weeks rather than promising overnight changes."
+          },
+          "2": {
+            "question": "Can I book a medical concern and ask about aesthetics in the same visit?",
+            "answer": "Yes. In fact, calming active inflammation or sensitivity first often prepares the skin better before considering optional aesthetic procedures."
+          },
+          "3": {
+            "question": "Are aesthetic treatments suitable for every skin tone?",
+            "answer": "Different lasers, peels, and protocols behave differently across skin tones. Your dermatologist assesses your pigment sensitivity carefully before suggesting settings or alternatives."
+          },
+          "4": {
+            "question": "What happens during a hair loss consultation?",
+            "answer": "The doctor reviews your shedding timeline, medical history, and scalp health under magnification, and may advise targeted blood tests before building a treatment plan."
+          },
+          "5": {
+            "question": "Are children seen in the Dermatology clinic?",
+            "answer": "Yes, gentle pediatric assessments for childhood eczema, dry patches, and common rashes are available with age-appropriate guidance."
+          },
+          "6": {
+            "question": "Will I have to buy a long list of expensive creams?",
+            "answer": "No. We believe in simple, practical routines centered around a gentle cleanser, an appropriate moisturizer, sunscreen, and only the active treatment your skin genuinely needs."
+          },
+          "7": {
+            "question": "Are consultation rooms private?",
+            "answer": "Yes. All consultations and dermatology procedures take place in dedicated, private clinic suites."
+          }
+        }
+      },
+      "booking": {
+        "kicker": "Private Appointment Request",
+        "headline": "Take the first calm step for your skin.",
+        "subheadline": "Share your preferred concern and time window — our reception team will confirm an unhurried slot with you directly.",
+        "formTitle": "Request a dermatology visit",
+        "nameLabel": "Full name",
+        "namePlaceholder": "Your name",
+        "phoneLabel": "Mobile number",
+        "phonePlaceholder": "05X XXX XXXX",
+        "reasonLabel": "Main reason for visit",
+        "reasons": {
+          "acne": "Acne or blemishes",
+          "pigmentation": "Pigmentation or uneven tone",
+          "eczema": "Dryness, eczema, or sensitivity",
+          "hair": "Hair shedding or scalp care",
+          "aesthetic": "Aesthetic consultation",
+          "mole": "Mole or spot check",
+          "other": "General skin check"
+        },
+        "timeLabel": "Preferred time",
+        "times": {
+          "morning": "Morning",
+          "afternoon": "Afternoon",
+          "evening": "Evening"
+        },
+        "submit": "Request appointment",
+        "whatsapp": "Chat via WhatsApp",
+        "privacyNote": "Discreet handling — your contact details stay private to reception scheduling only.",
+        "nameError": "Please enter your name.",
+        "phoneError": "Please enter a valid mobile number.",
+        "successTitle": "Request received",
+        "successBody": "Thank you — our dermatology reception coordinator will contact you shortly to confirm your private appointment time.",
+        "reset": "Send another request"
+      },
+      "explore": {
+        "kicker": "Under One Roof",
+        "headline": "Explore other clinics at Sana.",
+        "subtitle": "Seamless coordination across specialized medical and dental suites in one calm setting.",
+        "viewClinic": "Explore clinic"
+      }
+    },
+    "implants": {
+      "seo": {
+        "title": "Dental Implants Clinic | Sana Medical Complex",
+        "description": "Calm, engineered tooth replacement from 3D assessment to final crown. Explore guided dental implant options at Sana Medical Complex."
+      },
+      "subNav": {
+        "overview": "Overview",
+        "journey": "Journey",
+        "yourCase": "Your case",
+        "anatomy": "Anatomy",
+        "options": "Options",
+        "results": "Results",
+        "faq": "FAQ",
+        "book": "Book"
+      },
+      "hero": {
+        "kicker": "Dental Department · Dental Implants",
+        "headline": "Missing tooth? Calm, engineered stability built around your case",
+        "subheadline": "From initial 3D assessment to your final crown, we walk through every step thoughtfully—no rushed promises, just a clear plan tailored to your jaw and bite.",
+        "primaryCta": "Book an implant consultation",
+        "whatsappCta": "WhatsApp",
+        "chips": {
+          "0": "3D CBCT digital planning",
+          "1": "Single · Bridge · Full-arch support",
+          "2": "Case-by-case bone & gum review"
+        },
+        "scrollCue": "Scroll to see the journey"
+      },
+      "journey": {
+        "kicker": "Signature Experience — The Implant Journey",
+        "headline": "Rebuilding support layer by layer, at a measured pace",
+        "subtitle": "Select the option closest to your case and scroll through the stages to see how the implant, abutment, and crown come together.",
+        "beforeLabel": "Before restoration",
+        "afterLabel": "Completed crown",
+        "variants": {
+          "single": "Single tooth",
+          "bridge": "Bridge (several teeth)",
+          "arch": "Full arch support"
+        },
+        "single": {
+          "stages": {
+            "0": {
+              "title": "Consultation & scan",
+              "caption": "We inspect gum health and capture 3D imaging to review bone volume, spacing, and adjacent roots."
+            },
+            "1": {
+              "title": "Planning",
+              "caption": "A planned guide path and bone depth marker are mapped digitally to protect neighbouring structures."
+            },
+            "2": {
+              "title": "Placing the implant",
+              "caption": "The titanium post descends calmly along the planned axis into the jawbone as the gum margin closes gently."
+            },
+            "3": {
+              "title": "Healing & integration",
+              "caption": "Time allows surrounding bone and gum tissue to settle around the post — duration depends on each case."
+            },
+            "4": {
+              "title": "Abutment & crown",
+              "caption": "Once stability is confirmed, the connecting abutment and a shade-matched crown settle naturally into alignment."
+            },
+            "5": {
+              "title": "Final result",
+              "caption": "Balanced chewing support and a natural enamel contour ready for routine daily care and follow-ups."
+            }
+          }
+        },
+        "bridge": {
+          "stages": {
+            "0": {
+              "title": "Consultation & scan",
+              "caption": "Examining an extended span of missing teeth and mapping bone height across supporting zones."
+            },
+            "1": {
+              "title": "Planning",
+              "caption": "Parallel guide pathways balance biting forces across two or more planned implant positions."
+            },
+            "2": {
+              "title": "Placing the implants",
+              "caption": "Supporting fixtures settle cleanly along the planned axes while protecting surrounding gum contours."
+            },
+            "3": {
+              "title": "Healing & integration",
+              "caption": "Natural bone integration and soft-tissue settling take place — timelines depend on each case."
+            },
+            "4": {
+              "title": "Abutments & multi-unit bridge",
+              "caption": "Custom abutments connect seamlessly to a continuous porcelain bridge shaped to your bite."
+            },
+            "5": {
+              "title": "Final result",
+              "caption": "Even load distribution across the arch gap with accessible contours for daily hygiene."
+            }
+          }
+        },
+        "arch": {
+          "stages": {
+            "0": {
+              "title": "Consultation & scan",
+              "caption": "Comprehensive jaw evaluation and 3D bone mapping across the full dental arch."
+            },
+            "1": {
+              "title": "Planning",
+              "caption": "Distributed anchor points and angled trajectories are mapped to maximize natural bone support."
+            },
+            "2": {
+              "title": "Placing supporting implants",
+              "caption": "Multiple fixtures descend smoothly into strategic arch positions with gentle gum closure."
+            },
+            "3": {
+              "title": "Healing & integration",
+              "caption": "Calm biological integration across each anchor point — recovery pace depends on each case."
+            },
+            "4": {
+              "title": "Full-arch restoration",
+              "caption": "Precision abutments connect to a unified arch prosthesis calibrated for speech and bite harmony."
+            },
+            "5": {
+              "title": "Final result",
+              "caption": "Restored vertical support and steady confidence, supported by structured hygiene check-ins."
+            }
+          }
+        }
+      },
+      "wizard": {
+        "kicker": "Guided Self-Check",
+        "headline": "What might fit your situation?",
+        "subtitle": "Walk through three brief questions to preview what clinicians typically discuss during an implant assessment.",
+        "back": "Back",
+        "next": "Next",
+        "seeSummary": "See overview",
+        "edit": "Edit choices",
+        "stepLabel": "Step {current} of {total}",
+        "steps": {
+          "0": {
+            "question": "How many teeth are missing?",
+            "options": {
+              "one": "One",
+              "several": "Several next to each other",
+              "most": "Most or all of them",
+              "unsure": "Not sure"
+            }
+          },
+          "1": {
+            "question": "How long ago?",
+            "options": {
+              "recent": "Recently",
+              "while": "A while ago",
+              "years": "Many years",
+              "unsure": "Not sure"
+            }
+          },
+          "2": {
+            "question": "Anything you'd like us to know? (optional — select all that apply)",
+            "options": {
+              "gums": "Gum problems",
+              "smoking": "Smoking",
+              "medical": "A medical condition",
+              "grinding": "Grinding teeth",
+              "none": "None / not sure"
+            }
+          }
+        },
+        "result": {
+          "optionsHeading": "Options we usually discuss for this situation",
+          "lookAtHeading": "What we usually look at",
+          "lookAtItems": {
+            "0": "Bone volume and density via 3D imaging",
+            "1": "Gum health and soft-tissue stability",
+            "2": "General health history and daily medications",
+            "3": "Bite alignment and chewing or grinding forces"
+          },
+          "medicalNotice": "Important: This overview is educational only—it is NOT a medical diagnosis or treatment recommendation. Suitability is decided strictly after clinical examination and imaging.",
+          "softCtaPrompt": "Prefer tailored clarity from a specialist?",
+          "softCtaButton": "Not sure? Book a quick consultation.",
+          "notePrefix": "Guided check notes: ",
+          "scenarios": {
+            "one": {
+              "title": "Single implant or conservative bridge options",
+              "summary": "For a single missing tooth, we commonly discuss a standalone implant that preserves neighbouring teeth, alongside conventional alternatives depending on bone and gum findings."
+            },
+            "several": {
+              "title": "Implant-supported bridge options",
+              "summary": "When several adjacent teeth are missing, clinicians often discuss a multi-unit bridge supported by two or more implants to balance chewing load across the span."
+            },
+            "most": {
+              "title": "Full-arch support or implant-retained denture",
+              "summary": "When most or all teeth are missing, discussions typically cover fixed full-arch bridgework on distributed implants or a removable overdenture clipped onto implants for added stability."
+            },
+            "unsure": {
+              "title": "Comprehensive clinical & 3D scan review",
+              "summary": "No need to decide beforehand—an unhurried consultation and 3D scan clarify bone levels and gum health so we can map realistic options together."
+            }
+          },
+          "timingNotes": {
+            "recent": "More recent tooth loss often retains bone contour, pending healthy gum tissue.",
+            "while": "Over time, bone dimensions gradually shift, so 3D imaging clarifies whether extra support is helpful.",
+            "years": "After many years, clinicians pay close attention to bone width and height to check if preparation is needed.",
+            "unsure": "Timing and tissue readiness are reviewed directly during your clinical scan."
+          },
+          "factorNotes": {
+            "gums": "Addressing gum health first helps create a clean foundation.",
+            "smoking": "Your clinician will discuss how smoking affects healing and review tailored precautions.",
+            "medical": "Reviewing medications and medical history ensures safe clinical coordination.",
+            "grinding": "Tooth grinding informs crown design and whether a protective nightguard is advised."
+          }
+        }
+      },
+      "anatomy": {
+        "kicker": "Engineered Precision",
+        "headline": "Anatomy of a dental implant",
+        "subtitle": "Scroll down to watch the three core components align cleanly—showing how structure beneath the gum supports the visible tooth.",
+        "materialNote": "Implant, abutment, and crown designs and materials vary—your clinician selects what suits your anatomy and bite in the clinic.",
+        "parts": {
+          "0": {
+            "label": "01 · Crown",
+            "body": "The visible custom restoration crafted to match the shade, contour, and bite of neighbouring teeth."
+          },
+          "1": {
+            "label": "02 · Abutment",
+            "body": "The precision connector joining the internal implant post to the crown while guiding healthy gum contour."
+          },
+          "2": {
+            "label": "03 · Implant Post",
+            "body": "The biocompatible titanium post placed gently into the jawbone to serve as an artificial root."
+          }
+        }
+      },
+      "options": {
+        "kicker": "Measured Comparison",
+        "headline": "Tooth replacement options compared",
+        "subtitle": "Review how each approach differs in support, daily maintenance, and clinical considerations before your visit.",
+        "columnsHeader": "Comparison Aspect",
+        "columns": {
+          "single": "Single implant",
+          "bridge": "Implant-supported bridge",
+          "arch": "Full-arch support",
+          "denture": "Implant-retained denture"
+        },
+        "rows": {
+          "replaces": {
+            "label": "What it replaces",
+            "values": {
+              "single": "One missing tooth without altering adjacent healthy teeth.",
+              "bridge": "Several adjacent missing teeth anchored on two or more implants.",
+              "arch": "An entire upper or lower arch via fixed bridgework supported by distributed implants.",
+              "denture": "A full arch via a removable denture that clips securely onto implant attachments."
+            }
+          },
+          "suitability": {
+            "label": "May suit",
+            "values": {
+              "single": "Patients missing a single tooth with healthy gums and adequate local bone.",
+              "bridge": "Patients missing a continuous row of teeth looking for fixed support.",
+              "arch": "Patients missing most or all teeth seeking fixed arch stability after full evaluation.",
+              "denture": "Patients wanting better retention than a conventional denture while keeping easy removal."
+            }
+          },
+          "consider": {
+            "label": "Things to consider",
+            "values": {
+              "single": "Requires sufficient space between neighbouring roots and balanced gum lines.",
+              "bridge": "Requires dedicated under-bridge flossing and interdental tools daily.",
+              "arch": "Involves thorough bite planning, 3D imaging, and scheduled clinical maintenance.",
+              "denture": "Removed daily for cleaning; retention clips need periodic replacement with wear."
+            }
+          },
+          "healing": {
+            "label": "Healing considerations",
+            "values": {
+              "single": "Soft-tissue calming and bone integration before final crown; timing depends on each case.",
+              "bridge": "Staged healing across supporting implant sites; duration depends on each case.",
+              "arch": "Coordinated healing and bite calibration across multiple anchors; depends on each case.",
+              "denture": "Implant integration period before attaching final clip housings; depends on each case."
+            }
+          }
+        },
+        "prep": {
+          "kicker": "Preparation procedures (only when needed)",
+          "headline": "Additional steps your clinician may discuss",
+          "note": "Whether this is needed is decided after examination.",
+          "items": {
+            "0": {
+              "title": "Bone grafting",
+              "body": "When natural bone thickness or height is reduced, supportive bone material may be placed to rebuild volume before or during implant placement. Whether this is needed is decided after examination."
+            },
+            "1": {
+              "title": "Sinus lift",
+              "body": "In the upper back jaw, gently elevating the sinus floor creates space for adequate bone height when the sinus cavity sits close to the roots. Whether this is needed is decided after examination."
+            },
+            "2": {
+              "title": "Gum care before treatment",
+              "body": "Resolving gum inflammation and cleaning deep deposits beforehand helps establish calm, healthy tissue before placing an implant. Whether this is needed is decided after examination."
+            }
+          }
+        }
+      },
+      "roadmap": {
+        "kicker": "Treatment Roadmap",
+        "headline": "Six clear milestones from scan to crown",
+        "subtitle": "Each stage moves deliberately, with timelines shared as realistic case-dependent ranges.",
+        "waitingLabel": "Natural biological pause · depends on each case",
+        "milestones": {
+          "0": {
+            "title": "Consultation",
+            "duration": "First visit · depends on each case",
+            "description": "Listening to your goals while reviewing gum health, bite, and medical history."
+          },
+          "1": {
+            "title": "3D scan & planning",
+            "duration": "Pre-procedure · depends on each case",
+            "description": "Digital CBCT bone mapping to establish exact depth, angle, and spacing."
+          },
+          "2": {
+            "title": "Preparation (if needed)",
+            "duration": "When indicated · depends on each case",
+            "description": "Pre-treatment gum care or bone support only if examination shows it is helpful."
+          },
+          "3": {
+            "title": "Placement",
+            "duration": "Calm clinic session · depends on each case",
+            "description": "Targeted implant placement into the jawbone, usually with local anaesthesia."
+          },
+          "4": {
+            "title": "Healing period",
+            "duration": "Weeks to months · depends on each case",
+            "description": "Unrushed time for bone and soft tissue to integrate steadily around the post."
+          },
+          "5": {
+            "title": "Crown & follow-up",
+            "duration": "Post-integration · depends on each case",
+            "description": "Attaching your shade-matched crown and setting comfortable hygiene review visits."
+          }
+        }
+      },
+      "results": {
+        "kicker": "Visual Comparisons",
+        "headline": "Compare implant restoration stages",
+        "subtitle": "Switch between scenarios and drag the divider to compare missing-tooth anatomy with completed restorations.",
+        "placeholderNotice": "3D anatomical visuals demonstrating implant anchorage, bone integration, and final crown balance.",
+        "disclaimer": "Please note: Outcomes, bone response, and timelines vary widely by individual anatomy and clinical care.",
+        "sliderInstruction": "Drag or use Left/Right arrows to compare Before and After",
+        "beforeLabel": "Before",
+        "afterLabel": "After",
+        "cases": {
+          "0": {
+            "label": "Single implant",
+            "caption": "Replacing one missing posterior tooth with a biocompatible titanium implant and matched crown."
+          },
+          "1": {
+            "label": "Implant bridge",
+            "caption": "Porcelain bridge supported by two precision-placed implants across a multi-tooth gap."
+          },
+          "2": {
+            "label": "Full arch",
+            "caption": "Distributed implant anchors supporting a balanced, stable full-arch prosthesis."
+          }
+        }
+      },
+      "careBento": {
+        "kicker": "Care & Safety Guidance",
+        "headline": "Before, after & when to call us",
+        "subtitle": "Calm, structured expectations around preparation, everyday hygiene, and signs worth checking early.",
+        "disclaimer": "General guidance only, not a substitute for examination or your clinician's instructions.",
+        "tiles": {
+          "before": {
+            "tag": "Before we start",
+            "title": "What we assess carefully",
+            "items": {
+              "0": "Jawbone volume and density",
+              "1": "Gum health and tissue thickness",
+              "2": "General health & daily medications",
+              "3": "Bite forces and any teeth grinding",
+              "4": "Clearance between neighbouring roots"
+            }
+          },
+          "after": {
+            "tag": "After placement",
+            "title": "Early recovery habits",
+            "items": {
+              "0": "Follow your clinician's post-visit written instructions closely.",
+              "1": "Clean gently around the area without disturbing healing tissue.",
+              "2": "Keep scheduled follow-up visits so tissue recovery stays on track.",
+              "3": "Avoid smoking where advised to support natural tissue healing."
+            }
+          },
+          "longTerm": {
+            "tag": "Long-term care",
+            "title": "Simple ongoing hygiene",
+            "items": {
+              "0": "Brush gently daily around the crown collar and gum line.",
+              "1": "Use interdental brushes or floss suited to implant contours.",
+              "2": "Maintain regular check-ups and professional cleanings."
+            }
+          },
+          "callUs": {
+            "tag": "Contact us promptly if",
+            "title": "Signs that merit a quick check",
+            "items": {
+              "0": "A crown or attachment begins to feel loose or shifts.",
+              "1": "Swelling increases rather than gradually settling.",
+              "2": "Bleeding persists and does not settle gently.",
+              "3": "Pain worsens over time instead of improving."
+            },
+            "callCta": "Call Clinic",
+            "whatsappCta": "WhatsApp Us"
+          }
+        }
+      },
+      "doctor": {
+        "kicker": "Meet the Implant Dentist",
+        "headline": "Unhurried planning backed by clear diagnostics",
+        "placeholderTag": "SCFHS-Licensed Implant Consultant",
+        "name": "Dr. Tariq Al-Dosari",
+        "role": "Consultant, Oral Implantology & Prosthodontics · Sana",
+        "quote": "“Calm implant care starts with showing you the 3D picture clearly and never rushing past your questions.”",
+        "bio": "Specialized in 3D CBCT digital implant planning, single and multi-unit restorations, and coordinated gum-and-bite rehabilitation.",
+        "credentialsTitle": "Focus Areas & Credentials",
+        "credentials": {
+          "0": "Saudi Board & Fellowship in Oral Implantology & Prosthodontics",
+          "1": "SCFHS Classified Consultant in Surgical & Prosthetic Implantology",
+          "2": "3D CBCT Guided Planning & Occlusal Harmony"
+        },
+        "cta": "Book with Implant Clinic"
+      },
+      "faq": {
+        "kicker": "Implants FAQ",
+        "headline": "Plain answers to common questions",
+        "subtitle": "Straightforward clinical context with zero exaggerated promises.",
+        "items": {
+          "0": {
+            "question": "How do I know if I'm suitable for dental implants?",
+            "answer": "Suitability is decided only after an in-person clinical examination and 3D imaging to review jawbone volume, gum health, medical history, and bite balance."
+          },
+          "1": {
+            "question": "How long does the whole process usually take?",
+            "answer": "Timelines vary considerably by case—typically spanning several weeks to a few months depending on natural bone integration and whether preparation steps are needed."
+          },
+          "2": {
+            "question": "What if I don't have enough bone?",
+            "answer": "Supportive options such as bone grafting or a sinus lift exist for reduced bone volume. Whether either is needed or appropriate is assessed strictly case by case from your scan."
+          },
+          "3": {
+            "question": "Is the procedure uncomfortable?",
+            "answer": "Placement is usually performed under local anaesthesia so you remain numb during the session. Afterwards, mild soreness or temporary swelling can occur and varies between individuals."
+          },
+          "4": {
+            "question": "How do I care for an implant afterward?",
+            "answer": "Daily gentle brushing, dedicated interdental cleaning around the crown and gum line, and regular dental check-ups help support healthy surrounding tissues."
+          },
+          "5": {
+            "question": "Can smokers or people with medical conditions have implants?",
+            "answer": "It depends on individual health stability, medication review, and healing habits. Discussing your full medical background and smoking history with your clinician helps clarify safe options."
+          },
+          "6": {
+            "question": "How does an implant compare to a bridge or denture?",
+            "answer": "An implant anchors within the bone without relying on grinding down adjacent healthy teeth; traditional bridges anchor onto neighbouring teeth, while conventional dentures rest on the gums."
+          },
+          "7": {
+            "question": "What if something feels loose later on?",
+            "answer": "Contact the clinic promptly for a check-up. Occasionally a small connecting screw or crown fitting may loosen over time and should be evaluated early rather than left alone."
+          }
+        }
+      },
+      "booking": {
+        "kicker": "Book Consultation",
+        "headline": "Ready to review your options clearly?",
+        "subheadline": "Share a few quick details or reach out on WhatsApp so our Dental Implants coordinator can schedule a calm evaluation.",
+        "formTitle": "Implant Consultation Request",
+        "nameLabel": "Full Name",
+        "namePlaceholder": "Enter your name",
+        "phoneLabel": "Mobile Number",
+        "phonePlaceholder": "+966 5X XXX XXXX",
+        "reasonLabel": "Your situation",
+        "reasons": {
+          "single": "One missing tooth",
+          "several": "Several missing teeth",
+          "most": "Most or all teeth",
+          "loose": "Loose denture",
+          "unsure": "Not sure"
+        },
+        "notesLabel": "Short note (optional)",
+        "notesPlaceholder": "Add any context or questions for your consultation...",
+        "timeLabel": "Preferred Time",
+        "times": {
+          "morning": "Morning (10 AM – 2 PM)",
+          "afternoon": "Afternoon (2 PM – 6 PM)",
+          "evening": "Evening (6 PM – 10 PM)"
+        },
+        "submit": "Request Consultation",
+        "whatsapp": "Message on WhatsApp",
+        "privacyNote": "Your details remain confidential and are used exclusively for appointment coordination.",
+        "nameError": "Please enter your name to continue.",
+        "phoneError": "Please enter a valid mobile number (at least 9 digits).",
+        "successTitle": "Consultation Request Received",
+        "successBody": "Thank you, {name}. Your request has been logged—our Dental Implants coordinator will follow up shortly regarding a {time} slot.",
+        "reset": "Send another request"
+      },
+      "explore": {
+        "kicker": "Clinic Index",
+        "headline": "Continue exploring Sana's clinics",
+        "subtitle": "Connected dental and dermatology care under one calm roof.",
+        "viewClinic": "Explore Clinic"
+      }
+    }
+  },
+  "whySana": {
+    "kicker": "Why Sana",
+    "headline": "We handle the details, so you can settle in",
+    "lead": "Every room and workflow at Sana was shaped to remove the usual rush of medical visits.",
+    "items": {
+      "0": {
+        "index": "01",
+        "title": "Plain-spoken diagnosis",
+        "description": "We explain findings clearly using visual scans so you decide every step with confidence."
+      },
+      "1": {
+        "index": "02",
+        "title": "Strict sterilization standards",
+        "description": "Every suite follows audited sterilization and air-quality protocols before each appointment."
+      },
+      "2": {
+        "index": "03",
+        "title": "Quiet privacy by design",
+        "description": "Acoustically calm lounges and private rooms give you space for unhurried conversations."
+      },
+      "3": {
+        "index": "04",
+        "title": "Follow-through after visits",
+        "description": "Care continues after you leave; our team checks in to ensure your recovery stays smooth."
+      }
+    }
+  },
+  "bookingFlow": {
+    "kicker": "How Booking Works",
+    "headline": "Three clear steps to your visit",
+    "steps": {
+      "0": {
+        "index": "01",
+        "title": "Select a clinic",
+        "description": "Pick Dental or Dermatology—or let our reception team guide you to the right specialist."
+      },
+      "1": {
+        "index": "02",
+        "title": "Confirm your time",
+        "description": "Submit a request online or message us on WhatsApp to lock in an unhurried slot."
+      },
+      "2": {
+        "index": "03",
+        "title": "Arrive calmly",
+        "description": "Step into a quiet waiting lounge and begin your consultation right on schedule."
+      }
+    },
+    "cta": "Request an Appointment"
+  },
+  "team": {
+    "kicker": "Medical Team",
+    "headline": "Specialists across every department",
+    "note": "Board-certified consultants and specialists collaborating across every Sana clinic.",
+    "members": {
+      "0": {
+        "initials": "FA",
+        "name": "Dr. Fahad Al-Otaibi",
+        "role": "Consultant, Restorative & General Dentistry",
+        "department": "Dental Department",
+        "bio": "Dedicated to preventive diagnostics, biomimetic restorations, and natural smile aesthetics."
+      },
+      "1": {
+        "initials": "TD",
+        "name": "Dr. Tariq Al-Dosari",
+        "role": "Consultant, Oral Implantology & Prosthodontics",
+        "department": "Dental Department",
+        "bio": "Specialized in 3D CBCT guided implant placement and fixed multi-unit rehabilitations."
+      },
+      "2": {
+        "initials": "SM",
+        "name": "Dr. Sarah Al-Mansour",
+        "role": "Specialist, Orthodontics",
+        "department": "Dental Department",
+        "bio": "Focused on clear aligner therapy, gentle braces, and functional bite balance."
+      },
+      "3": {
+        "initials": "NQ",
+        "name": "Dr. Noura Al-Qahtani",
+        "role": "Consultant, Dermatology & Hair Care",
+        "department": "Dermatology Department",
+        "bio": "Evidence-led medical dermatology, barrier repair, laser care, and scalp vitality."
+      }
+    }
+  },
+  "testimonials": {
+    "kicker": "Patient Impressions",
+    "headline": "What visits feel like at Sana",
+    "note": "Reflections shared by visitors across our Dental and Dermatology suites.",
+    "items": {
+      "0": {
+        "quote": "“The first dental visit where nothing felt rushed. The architecture is calm, and every step was explained clearly before starting.”",
+        "author": "Abdullah Al-Harbi",
+        "clinic": "General Dentistry"
+      },
+      "1": {
+        "quote": "“Having dermatology and dental checkups coordinated under one roof saved me weeks of separate trips across the city.”",
+        "author": "Reem Al-Shehri",
+        "clinic": "Dermatology"
+      }
+    }
+  },
+  "faq": {
+    "kicker": "Questions & Answers",
+    "headline": "Helpful details before you book",
+    "items": {
+      "0": {
+        "question": "How do I book an appointment at Sana?",
+        "answer": "You can submit a quick request through our Contact page or reach our reception team directly via WhatsApp or phone."
+      },
+      "1": {
+        "question": "What if I am unsure which clinic I need?",
+        "answer": "Share a brief note about your concern when requesting an appointment, and our clinical coordinator will match you with the right specialist."
+      },
+      "2": {
+        "question": "Do you accept medical insurance?",
+        "answer": "We offer flexible payment plans alongside contracted medical insurance networks. Our reception team can verify your coverage prior to your visit."
+      },
+      "3": {
+        "question": "What are your working hours?",
+        "answer": "We welcome visitors Saturday through Thursday, from 10:00 AM to 10:00 PM."
+      }
+    }
+  },
+  "finalCta": {
+    "kicker": "Ready when you are",
+    "headline": "Begin with a calm first consultation",
+    "subheadline": "Book your visit in Dental or Dermatology, and let our team take care of the rest.",
+    "primary": "Book Now",
+    "secondary": "Message on WhatsApp"
+  },
+  "about": {
+    "kicker": "About Sana Medical Complex · Riyadh",
+    "headline": "Named for radiance, designed for clarity",
+    "etymologyWord": "SANA · سَنا",
+    "etymologyMeaning": "Luminous radiance & quiet elevation",
+    "intro": "We chose this name because we believe medical excellence begins with complete transparency and mental peace, free from the rush of traditional clinics.",
+    "bookCta": "Book a calm consultation",
+    "standardsCta": "Explore our four standards",
+    "visualCoordinate": "24.71° N · RIYADH",
+    "imageAlt": "Architectural study of morning sunbeams across travertine stone fins, olive leaf shadows, and tranquil frosted crystal refraction",
+    "architectureCaption": "Quiet balance between natural daylight and serene precision — the essence of Sana",
+    "pillarsTitle": "The Sana Integrated Complex",
+    "pillarsSubtitle": "Why we brought specialized dentistry and medical dermatology together",
+    "pillarsDental": {
+      "tag": "Specialized Dental Suite",
+      "title": "Comprehensive care for smile health & balance",
+      "desc": "From preventive restoration and orthodontics to 3D guided implantology, we apply advanced imaging to make every procedure unhurried and measured."
+    },
+    "pillarsDerma": {
+      "tag": "Dermatology & Skin Suite",
+      "title": "Scientifically grounded aesthetic & clinical care",
+      "desc": "Specialist dermatological consultations, medical hair therapies, and laser technologies equipped with gentle cooling systems for supreme comfort."
+    },
+    "standardsTitle": "The Four Sana Standards",
+    "standardsSubtitle": "Our clinical and ethical commitments upheld on every patient visit",
+    "standards": {
+      "0": {
+        "index": "01",
+        "title": "People before procedures",
+        "desc": "We listen intently, recommend only what truly benefits you, and never suggest unnecessary interventions."
+      },
+      "1": {
+        "index": "02",
+        "title": "Restorative acoustics & privacy",
+        "desc": "Acoustically insulated private treatment rooms ensure complete confidentiality and an atmosphere of peaceful calm."
+      },
+      "2": {
+        "index": "03",
+        "title": "Transparent plans & clarity",
+        "desc": "Detailed walkthroughs with digital scans and timelines before beginning, with no unexpected fees."
+      },
+      "3": {
+        "index": "04",
+        "title": "Rigorous sterilization protocols",
+        "desc": "We enforce strict three-stage medical sterilization standards with dedicated sterile kits for each individual patient."
+      }
+    },
+    "experienceTitle": "The Sana Patient Journey",
+    "experienceSubtitle": "Crafted so every minute spent with us feels unhurried, reassuring, and seamless",
+    "experienceSteps": {
+      "0": {
+        "num": "01",
+        "title": "Serene Arrival & Valet",
+        "desc": "Convenient front-door valet parking and a tranquil reception lounge welcoming you without crowded waiting lines."
+      },
+      "1": {
+        "num": "02",
+        "title": "Measured Assessment",
+        "desc": "An unhurried consultation with your specialist, explaining every nuance in straightforward, plain language."
+      },
+      "2": {
+        "num": "03",
+        "title": "Post-Care Continuity",
+        "desc": "Our care team checks in after your visit to verify your recovery and provide tailored preventive guidance."
+      }
+    },
+    "quote": "“Our goal at Sana is to ensure visiting a doctor restores confidence and calm, proving that healthcare can be deeply human, transparent, and aesthetically uplifting.”",
+    "quoteAuthor": "Clinical Leadership & Medical Governance",
+    "quoteRole": "Sana Medical Complex",
+    "stats": {
+      "0": {
+        "val": "2",
+        "label": "Integrated Clinical Suites"
+      },
+      "1": {
+        "val": "100%",
+        "label": "Private Acoustic Rooms"
+      },
+      "2": {
+        "val": "3D",
+        "label": "Digital Diagnostic Scans"
+      },
+      "3": {
+        "val": "0",
+        "label": "Crowded Waiting Lines"
+      }
+    },
+    "placeholderNotice": "Sana Medical Complex operates in full compliance with Ministry of Health and SCFHS clinical standards in Saudi Arabia."
+  },
+  "contact": {
+    "kicker": "Booking & Concierge",
+    "headline": "Reach our care team",
+    "subtitle": "Whether you wish to reserve a consultation, inquire about a care plan, or request guidance, the Sana team is here to assist you.",
+    "formTitle": "Appointment Request",
+    "formSubtitle": "Submit your details and our concierge coordinator will confirm your ideal time slot promptly.",
+    "fields": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "phoneLabel": "Mobile Number",
+      "phonePlaceholder": "05X XXX XXXX",
+      "clinicLabel": "Requested Clinic",
+      "clinicPlaceholder": "Select a clinic",
+      "consultationTypeLabel": "Visit Type",
+      "consultationTypePlaceholder": "Select visit type",
+      "consultationTypes": {
+        "firstVisit": "Initial Consultation & Comprehensive Exam",
+        "treatment": "Follow-up or Scheduled Treatment",
+        "urgent": "Urgent Care / Tooth Pain"
+      },
+      "preferredTimeLabel": "Preferred Time of Day",
+      "timeMorning": "Morning (10 AM – 2 PM)",
+      "timeAfternoon": "Afternoon (2 PM – 6 PM)",
+      "timeEvening": "Evening (6 PM – 10 PM)",
+      "notesLabel": "Additional Notes (Optional)",
+      "notesPlaceholder": "Any specific details or questions you would like our medical team to know prior to arrival",
+      "submit": "Submit Booking Request",
+      "submitting": "Submitting...",
+      "whatsappDirect": "Or connect directly via WhatsApp"
+    },
+    "validation": {
+      "nameRequired": "Please enter your name.",
+      "phoneInvalid": "Please enter a valid mobile number (at least 9 digits).",
+      "clinicRequired": "Please select your requested clinic.",
+      "consultationTypeRequired": "Please select your visit type."
+    },
+    "success": {
+      "title": "Request Successfully Received",
+      "badge": "Request Logged",
+      "message": "Thank you, {name}. Your appointment request for {clinic} has been recorded. Our reception team will reach out to confirm your scheduled time.",
+      "summaryTime": "Preferred Window: {time}",
+      "summaryType": "Visit Type: {type}",
+      "whatsappAction": "Confirm faster via WhatsApp",
+      "reset": "Submit another request"
+    },
+    "arrival": {
+      "kicker": "Your Visit Experience",
+      "headline": "Thoughtful amenities from the moment you arrive",
+      "subtitle": "Sana is crafted so your arrival is effortless, calm, and private from our front entrance to your consultation.",
+      "imageAlt": "A calm clinical care space at Sana Medical Complex",
+      "items": {
+        "valet": {
+          "title": "Complimentary Valet Parking",
+          "desc": "Dedicated spacious parking right at our entrance with private valet assistance for maximum ease."
+        },
+        "checkin": {
+          "title": "Private & Swift Check-in",
+          "desc": "Spacious hospitality lounges with calming refreshments and seamless admission without queuing."
+        },
+        "accessibility": {
+          "title": "Step-Free Accessibility",
+          "desc": "Level architectural thresholds and wide elevators accommodating wheelchairs and strollers effortlessly."
+        },
+        "urgent": {
+          "title": "Urgent Care Fast-Track",
+          "desc": "Priority same-day triaging for acute dental discomfort or urgent dermatological consultations."
+        }
+      }
+    },
+    "info": {
+      "hoursTitle": "Working Hours",
+      "hoursRow1Label": "Sat – Thu",
+      "hoursRow1Value": "10:00 AM – 10:00 PM",
+      "hoursRow2Label": "Friday",
+      "hoursRow2Value": "Closed",
+      "phoneTitle": "Central Reception",
+      "phoneValue": "+966 11 000 0000",
+      "whatsappTitle": "Concierge WhatsApp",
+      "whatsappValue": "+966 50 000 0000",
+      "addressTitle": "Location",
+      "addressValue": "King Fahd Road, Al Olaya District, Riyadh, Saudi Arabia",
+      "mapLabel": "King Fahd Road · Al Olaya District · Riyadh",
+      "mapDistrict": "Riyadh · Al Olaya"
+    }
+  },
+  "privacy": {
+    "kicker": "Privacy & Trust",
+    "headline": "Privacy Policy",
+    "updated": "Last updated: December 2026",
+    "intro": "This page explains what happens to information entered on this website and what to expect when using the booking form and contact links.",
+    "summary": {
+      "data": {
+        "title": "You control what you enter",
+        "body": "Do not enter sensitive medical information in the fields or notes."
+      },
+      "form": {
+        "title": "The form is a demo",
+        "body": "Information stays temporarily on the page and is not saved to a server."
+      },
+      "external": {
+        "title": "External services",
+        "body": "WhatsApp links open an external service only if you choose to use them."
+      }
+    },
+    "sections": {
+      "0": {
+        "title": "01. Information You Enter",
+        "body": "You may enter your name, mobile number, clinic, visit type, preferred time, and optional notes. In the current version, the booking form uses these values only to display a demo summary on the page; it does not send them to a Sana server."
+      },
+      "1": {
+        "title": "02. Storage and Retention",
+        "body": "The current booking interface does not save requests in a database. Values remain in the page memory while you use it and disappear when you reload or close the page."
+      },
+      "2": {
+        "title": "03. WhatsApp and External Services",
+        "body": "If you choose to open WhatsApp after using the form, the website opens an external service and may include your name, clinic, visit type, and preferred time in a draft message. Information you send there is subject to WhatsApp's policy; review the message before sending it."
+      },
+      "3": {
+        "title": "04. Technical Information",
+        "body": "The website is hosted on Vercel. The platform may process technical information needed to deliver and operate the service under its policies. Do not enter information you do not wish to share."
+      },
+      "4": {
+        "title": "05. Your Choices",
+        "body": "You can correct your entries before leaving the page or clear them by reloading or closing it. The current booking form cannot accept a formal request to access, correct, or delete information because it does not send form data to a server."
+      },
+      "5": {
+        "title": "06. Contact and Requests",
+        "body": "If you share information with Sana through an official channel outside this form, use that same channel to ask about, update, or delete it. The phone and WhatsApp numbers shown in this version are demo placeholders, not active contact channels."
+      }
+    }
+  },
+  "clinicPreview": {
+    "statusLabel": "Upcoming specialized suite at Sana",
+    "backHome": "Back to Home",
+    "highlightsTitle": "Core care focus",
+    "interactiveNoteTitle": "Interactive Experience",
+    "bookCta": "Book in this clinic"
+  },
+  "footer": {
+    "aboutSummary": "Sana Medical Complex — specialized dental and dermatology care in a calm, connected architectural setting.",
+    "navigationTitle": "Navigation",
+    "clinicsTitle": "Clinics",
+    "contactTitle": "Contact & Location",
+    "privacyLink": "Privacy Policy",
+    "copyright": "© 2026 Sana Medical Complex. All rights reserved.",
+    "placeholderTag": "Integrated care under one roof"
+  },
+  "clinicBraces": {
+    "seo": {
+      "title": "Orthodontics & Braces Clinic | Sana Medical Complex",
+      "description": "Measured alignment and natural bite balance. Explore the Orthodontics & Braces clinic at Sana Medical Complex—from digital scan to final retainer."
+    },
+    "subNav": {
+      "overview": "Overview",
+      "journey": "Journey",
+      "types": "Types",
+      "results": "Results",
+      "faq": "FAQ",
+      "book": "Book"
+    },
+    "hero": {
+      "kicker": "Dental Department · Orthodontics & Braces",
+      "headline": "Balanced alignment, calm from the first visit",
+      "subheadline": "We walk with you step by step so every milestone feels clear. Thoughtful orthodontic planning tailored to your smile, bite health, and daily routine.",
+      "primaryCta": "Book a consultation",
+      "whatsappCta": "WhatsApp",
+      "chips": {
+        "0": "Digital 3D scan",
+        "1": "Metal · Ceramic · Clear aligners",
+        "2": "Measured follow-ups"
+      },
+      "scrollCue": "Scroll to see the journey"
+    },
+    "journey": {
+      "kicker": "The Alignment Journey",
+      "headline": "Watch how measured forces bring harmony",
+      "subtitle": "From initial positioning and gentle bracket placement to gradual leveling and final balance.",
+      "beforeLabel": "Before alignment",
+      "afterLabel": "Aligned finish",
+      "stages": {
+        "0": {
+          "title": "Consultation",
+          "caption": "We assess spacing, bite alignment, and jaw harmony before outlining options."
+        },
+        "1": {
+          "title": "Fitting",
+          "caption": "Precision brackets and a light initial archwire are positioned gently."
+        },
+        "2": {
+          "title": "Adjustment",
+          "caption": "Controlled, gradual shifts guide each tooth toward balanced alignment."
+        },
+        "3": {
+          "title": "Final smile",
+          "caption": "Brackets come off to reveal an even arch, followed by retainer care."
+        }
+      }
+    },
+    "suitability": {
+      "kicker": "Is it for you?",
+      "headline": "No jargon—let’s look at what braces can address",
+      "subtitle": "Tap a bite pattern below for a plain-language overview before your assessment.",
+      "items": {
+        "crowding": {
+          "label": "Crowding",
+          "title": "Overlapping or rotated teeth",
+          "description": "When arch space is tight, teeth can overlap or twist slightly. Controlled expansion and alignment create room for easier cleaning and balance."
+        },
+        "gaps": {
+          "label": "Gaps",
+          "title": "Noticeable spaces between teeth",
+          "description": "Natural spacing or tooth-size differences can leave open gaps. Orthodontics gathers teeth evenly while preserving bite symmetry."
+        },
+        "overbite": {
+          "label": "Overbite",
+          "title": "Deep vertical upper overlap",
+          "description": "Upper front teeth cover too much of the lower teeth when closed. Alignment helps level the bite and ease uneven wear."
+        },
+        "underbite": {
+          "label": "Underbite",
+          "title": "Lower teeth sitting forward",
+          "description": "Lower front teeth rest ahead of the upper arch at closure. Treatment planning depends on age, jaw relationship, and clinical imaging."
+        }
+      },
+      "softCtaPrompt": "Not sure where your smile fits?",
+      "softCtaButton": "Not sure? Book a quick check."
+    },
+    "types": {
+      "kicker": "Types of Braces",
+      "headline": "Choose a path that fits your daily life",
+      "subtitle": "Compare our three primary approaches. Swipe on mobile or tap to switch.",
+      "suitsLabel": "Who it suits",
+      "prosLabel": "Key advantages",
+      "considerLabel": "Things to consider",
+      "quoteLine": "Fees depend on clinical complexity and treatment length—contact us for a quote following your assessment.",
+      "quoteCta": "Request a consultation quote",
+      "items": {
+        "metal": {
+          "label": "Metal",
+          "title": "Precision Metal Braces",
+          "subtitle": "Reliable control across straightforward and complex bite corrections",
+          "suits": "Well-suited for teens and adults needing dependable, continuous tooth movement across a wide range of bite patterns.",
+          "pros": {
+            "0": "High structural control for rotated or complex alignments",
+            "1": "Sleeker, low-profile brackets compared to older designs",
+            "2": "Fixed in place—no daily removal or wear-time tracking needed"
+          },
+          "consider": {
+            "0": "More visible when smiling than ceramic or clear aligners",
+            "1": "Requires extra brushing care around brackets and avoiding hard foods"
+          }
+        },
+        "ceramic": {
+          "label": "Ceramic",
+          "title": "Tooth-Toned Ceramic Braces",
+          "subtitle": "Fixed bracket precision blended with a softer, understated appearance",
+          "suits": "Ideal if you want the continuous control of fixed braces with brackets that blend closer to natural enamel.",
+          "pros": {
+            "0": "Enamel-toned brackets reduce visual contrast in photos and conversation",
+            "1": "Offers precision close to traditional metal systems",
+            "2": "Steady progress without remembering to switch trays"
+          },
+          "consider": {
+            "0": "Consistent oral hygiene keeps ligatures clean and bright",
+            "1": "Ceramic brackets require mindful care against hard impacts"
+          }
+        },
+        "aligners": {
+          "label": "Clear aligners",
+          "title": "Removable Clear Aligners",
+          "subtitle": "Digitally planned, wire-free transparent trays tailored to your arch",
+          "suits": "Designed for adults and teens looking for a discreet, removable pathway around meals and brushing.",
+          "pros": {
+            "0": "Nearly invisible during work, study, and social moments",
+            "1": "Easily removed for meals, brushing, and flossing",
+            "2": "Smooth edges with no metal brackets or wire adjustments"
+          },
+          "consider": {
+            "0": "Progress depends directly on wearing trays consistently each day",
+            "1": "Certain complex bite corrections may respond better to fixed braces"
+          }
+        }
+      }
+    },
+    "steps": {
+      "kicker": "Treatment Steps",
+      "headline": "From first scan to long-term retention",
+      "subtitle": "Each milestone is paced carefully. All timeframes below are indicative ranges and depend on each case.",
+      "items": {
+        "0": {
+          "title": "Consultation",
+          "duration": "20–30 min · depends on each case",
+          "description": "We listen to your goals, inspect your bite, and walk through realistic options in plain language."
+        },
+        "1": {
+          "title": "Scan & X-ray",
+          "duration": "Single visit · depends on each case",
+          "description": "Digital intraoral scanning and panoramic imaging map tooth roots and spacing accurately."
+        },
+        "2": {
+          "title": "Fitting",
+          "duration": "45–60 min · depends on each case",
+          "description": "Brackets are bonded gently or your initial clear aligner trays are fitted with clear care instructions."
+        },
+        "3": {
+          "title": "Regular adjustments",
+          "duration": "Est. 12–24 months · depends on each case",
+          "description": "Scheduled check-ins every 4–8 weeks monitor tooth movement and refine tension or tray stages."
+        },
+        "4": {
+          "title": "Retainer",
+          "duration": "Ongoing follow-up · depends on each case",
+          "description": "Once alignment is complete, a custom retainer helps keep your teeth steady in their new positions."
+        }
+      }
+    },
+    "results": {
+      "kicker": "Illustrative Results",
+      "headline": "Compare alignment shifts side by side",
+      "subtitle": "Drag the handle or use keyboard arrows to compare initial positioning with balanced alignment.",
+      "placeholderNotice": "Visual comparisons highlighting alignment symmetry and bite balance across orthodontic stages.",
+      "disclaimer": "Please note: Individual outcomes, movement speed, and final timelines vary by case and clinical adherence.",
+      "sliderInstruction": "Drag or use Left/Right arrows to compare Before and After",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "cases": {
+        "0": {
+          "label": "Case 01: Anterior Crowding",
+          "caption": "Crowded upper incisors leveled into natural symmetry and balanced gum contour."
+        },
+        "1": {
+          "label": "Case 02: Arch Spacing",
+          "caption": "Open anterior spaces closed evenly for cohesive arch alignment."
+        }
+      }
+    },
+    "doctor": {
+      "kicker": "Meet the Orthodontist",
+      "headline": "Unhurried guidance from a dedicated specialist",
+      "placeholderTag": "SCFHS-Licensed Orthodontist",
+      "name": "Dr. Sarah Al-Mansour",
+      "role": "Specialist in Orthodontics & Dentofacial Alignment · Sana",
+      "quote": "“The best orthodontic plan is one you understand completely before a single bracket or tray is placed.”",
+      "bio": "Specialized in clear aligner therapy, low-friction fixed braces, and functional bite harmony for teens and adults.",
+      "credentialsTitle": "Credentials & Focus",
+      "credentials": {
+        "0": "Saudi Board in Orthodontics & Dentofacial Orthopedics",
+        "1": "SCFHS Classified Orthodontic Specialist",
+        "2": "Digital Aligner Planning · Arabic & English"
+      },
+      "cta": "Book with Orthodontics"
+    },
+    "faq": {
+      "kicker": "Orthodontics FAQ",
+      "headline": "Straightforward answers before you decide",
+      "subtitle": "Clear clinical expectations with zero exaggerated promises.",
+      "items": {
+        "0": {
+          "question": "Does getting braces hurt?",
+          "answer": "Placement itself is gentle and usually requires no numbing. Expect mild pressure or tooth tenderness for 2–4 days after fitting or adjustments as teeth begin responding."
+        },
+        "1": {
+          "question": "How long does treatment usually take?",
+          "answer": "Timelines depend on each case—from mild spacing adjustments to fuller bite corrections. An individualized range is shared after your scan and imaging."
+        },
+        "2": {
+          "question": "Clear aligners vs. metal or ceramic braces—which is better?",
+          "answer": "Each option has strengths. Clear aligners are discreet and removable for meals, while fixed metal or ceramic braces work continuously without relying on daily wear discipline. Your exam guides the best fit."
+        },
+        "3": {
+          "question": "Can adults get braces, or are they mainly for teens?",
+          "answer": "Healthy teeth can move at any adult age. As long as gums and supporting bone are stable, both clear aligners and fixed braces are common options for adults."
+        },
+        "4": {
+          "question": "What happens after braces come off?",
+          "answer": "Teeth naturally shift slightly over a lifetime, so wearing a custom retainer as advised after active treatment is essential to protect your alignment."
+        },
+        "5": {
+          "question": "How often are adjustment visits?",
+          "answer": "Fixed brace visits typically occur every 4 to 6 weeks, while clear aligner check-ins are often spaced every 6 to 8 weeks depending on progress."
+        },
+        "6": {
+          "question": "How are pricing and payment options structured?",
+          "answer": "Quotes depend on the chosen system and case complexity. Contact our reception team after your consultation for a clear breakdown and flexible installment options."
+        }
+      }
+    },
+    "booking": {
+      "kicker": "Book Orthodontics",
+      "headline": "Ready for a calm orthodontic check?",
+      "subheadline": "Leave your name and preferred window, or message us directly on WhatsApp.",
+      "formTitle": "Quick Consultation Request",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Enter your name",
+      "phoneLabel": "Mobile Number",
+      "phonePlaceholder": "+966 5X XXX XXXX",
+      "timeLabel": "Preferred Time",
+      "times": {
+        "morning": "Morning (10 AM – 2 PM)",
+        "afternoon": "Afternoon (2 PM – 6 PM)",
+        "evening": "Evening (6 PM – 10 PM)"
+      },
+      "submit": "Request Consultation",
+      "whatsapp": "Book via WhatsApp",
+      "nameError": "Please enter your name to continue.",
+      "phoneError": "Please enter a valid mobile number (at least 9 digits).",
+      "successTitle": "Consultation Request Received",
+      "successBody": "Thank you, {name}. Your request has been logged—our Orthodontics coordinator will reach out shortly to confirm a {time} slot.",
+      "reset": "Send another request"
+    },
+    "explore": {
+      "kicker": "Continue Exploring",
+      "headline": "Other clinics inside Sana",
+      "subtitle": "Every clinic at Sana carries its own craft within one calm complex.",
+      "viewClinic": "Explore Clinic"
+    }
+  }
+}

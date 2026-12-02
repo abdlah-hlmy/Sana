@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Sana | سَنا — Multi-Specialty Medical Complex",
+  "description": "Sana (سَنا) is a multi-specialty medical clinics complex bringing together specialized dental and dermatology care under one serene roof.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

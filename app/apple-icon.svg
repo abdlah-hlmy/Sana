@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" fill="none">
+  <!-- Solid luxury navy background for iOS Home Screen -->
+  <rect width="180" height="180" fill="#0A2540" />
+  
+  <!-- Centered Sana Logo Mark -->
+  <g transform="translate(36, 36) scale(2.25)">
+    <!-- Three vertical teeth of the Arabic letter س (Seen) -->
+    <line x1="33" y1="13" x2="33" y2="21.5" stroke="#F6F9FB" stroke-width="3.6" stroke-linecap="round" />
+    <line x1="24" y1="10.5" x2="24" y2="21.5" stroke="#F6F9FB" stroke-width="3.6" stroke-linecap="round" />
+    <line x1="15" y1="13" x2="15" y2="21.5" stroke="#F6F9FB" stroke-width="3.6" stroke-linecap="round" />
+    <!-- Open smile curve (bowl of the isolated س) -->
+    <path d="M 9 24.5 C 13.5 33.5, 18.5 37, 24 37 C 29.5 37, 34.5 33.5, 39 24.5" stroke="#F6F9FB" stroke-width="3.6" stroke-linecap="round" />
+    <!-- Radiance aqua accent dot -->
+    <circle cx="6.5" cy="19" r="1.8" fill="#2EC4D6" />
+  </g>
+</svg>
