@@ -262,7 +262,7 @@ export function DentistryTreatmentsSection({
                     type="button"
                     onClick={() => scrollToPanel(idx)}
                     aria-current={isActive ? 'true' : undefined}
-                    className={`w-full flex items-center justify-between gap-3 py-2.5 px-2 text-start text-sm transition-colors ${
+                    className={`w-full flex items-start justify-between gap-3 py-2.5 px-2 text-start text-sm transition-colors ${
                       isActive
                         ? 'font-bold text-[#0A2540] bg-[#FFFFFF]/80'
                         : 'font-medium text-[#0A2540]/65 hover:text-[#0A2540]'
@@ -279,7 +279,7 @@ export function DentistryTreatmentsSection({
                       >
                         {item.index}
                       </span>
-                      <span className="truncate">{t(item.titleKey)}</span>
+                      <span className="leading-snug">{t(item.titleKey)}</span>
                     </span>
                     <span
                       aria-hidden="true"
