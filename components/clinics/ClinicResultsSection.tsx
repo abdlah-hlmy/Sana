@@ -160,7 +160,7 @@ export function ClinicResultsSection({ config }: ClinicResultsSectionProps) {
 
   const activeCase = cases[activeCaseIdx] ?? cases[0];
 
-  const updateFromClientX = (clientX: number) => {
+  const setSliderFromPointer = (clientX: number) => {
     const container = containerRef.current;
     if (!container) return;
     const rect = container.getBoundingClientRect();
@@ -169,7 +169,7 @@ export function ClinicResultsSection({ config }: ClinicResultsSectionProps) {
     setSliderPos(Math.max(4, Math.min(96, Math.round(rawPct * 10) / 10)));
   };
 
-  const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+  const startSliderDrag = (e: React.PointerEvent<HTMLDivElement>) => {
     if (e.button !== 0 && e.pointerType === 'mouse') return;
     e.preventDefault();
     draggingRef.current = true;
@@ -178,15 +178,15 @@ export function ClinicResultsSection({ config }: ClinicResultsSectionProps) {
     } catch {
       // Ignore if pointer capture is unavailable
     }
-    updateFromClientX(e.clientX);
+    setSliderFromPointer(e.clientX);
   };
 
-  const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+  const moveSlider = (e: React.PointerEvent<HTMLDivElement>) => {
     if (!draggingRef.current) return;
-    updateFromClientX(e.clientX);
+    setSliderFromPointer(e.clientX);
   };
 
-  const handlePointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
+  const endSliderDrag = (e: React.PointerEvent<HTMLDivElement>) => {
     if (!draggingRef.current) return;
     draggingRef.current = false;
     try {
@@ -198,7 +198,7 @@ export function ClinicResultsSection({ config }: ClinicResultsSectionProps) {
     }
   };
 
-  const handleKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+  const moveSliderWithKeyboard = (e: React.KeyboardEvent<HTMLDivElement>) => {
     if (e.key === 'ArrowLeft') {
       e.preventDefault();
       setSliderPos((p) => Math.max(4, p - 5));
@@ -243,7 +243,6 @@ export function ClinicResultsSection({ config }: ClinicResultsSectionProps) {
             </RevealOnScroll>
           </div>
 
-          {/* Case Switcher */}
           <div role="tablist" aria-label={t(config.results.headlineKey)} className="flex flex-wrap gap-2 self-start lg:self-auto">
             {cases.map((item, idx) => {
               const active = idx === activeCaseIdx;
@@ -275,7 +274,6 @@ export function ClinicResultsSection({ config }: ClinicResultsSectionProps) {
           </div>
         </div>
 
-        {/* Accessible Touch + Mouse Before / After Slider */}
         <RevealOnScroll className="space-y-4">
           <div
             ref={containerRef}
@@ -285,16 +283,16 @@ export function ClinicResultsSection({ config }: ClinicResultsSectionProps) {
             aria-valuemin={4}
             aria-valuemax={96}
             aria-valuenow={Math.round(sliderPos)}
-            onPointerDown={handlePointerDown}
-            onPointerMove={handlePointerMove}
-            onPointerUp={handlePointerUp}
-            onPointerCancel={handlePointerUp}
+            onPointerDown={startSliderDrag}
+            onPointerMove={moveSlider}
+            onPointerUp={endSliderDrag}
+            onPointerCancel={endSliderDrag}
             onDragStart={(e) => e.preventDefault()}
-            onKeyDown={handleKeyDown}
+            onKeyDown={moveSliderWithKeyboard}
             dir="ltr"
             className="relative aspect-[16/9] max-h-[380px] sm:max-h-[440px] w-full overflow-hidden rounded-2xl border border-[#0A2540]/14 select-none touch-none cursor-ew-resize focus-visible:outline-2"
           >
-            {/* Base layer: After (visible on right side sliderPos..100%) */}
+
             <div className="absolute inset-0 z-0 pointer-events-none select-none">
               <ResultCaseLayer
                 variant={activeCase.variant}
@@ -305,7 +303,6 @@ export function ClinicResultsSection({ config }: ClinicResultsSectionProps) {
               />
             </div>
 
-            {/* Clipped top layer: Before (visible on left side 0..sliderPos%) */}
             <div
               className="absolute inset-0 z-10 pointer-events-none select-none"
               style={{
@@ -321,7 +318,6 @@ export function ClinicResultsSection({ config }: ClinicResultsSectionProps) {
               />
             </div>
 
-            {/* Divider line + Drag Handle */}
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-y-0 z-20 w-[2px]"

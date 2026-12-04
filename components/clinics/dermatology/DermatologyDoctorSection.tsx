@@ -41,9 +41,8 @@ export async function DermatologyDoctorSection({
           />
         </div>
 
-        {/* Balanced Side-by-Side Layout: Editorial Pull-Quote Card + Specialist Profile Card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch gap-6 lg:gap-8">
-          {/* Editorial Pull-Quote Block */}
+
           <RevealOnScroll
             direction="start"
             className="lg:col-span-6 flex flex-col justify-between rounded-3xl border border-[#E29A86]/35 bg-[#FBF0EC]/85 p-7 sm:p-10 space-y-6"
@@ -57,7 +56,6 @@ export async function DermatologyDoctorSection({
             </p>
           </RevealOnScroll>
 
-          {/* Specialist Consultation Profile Card */}
           <RevealOnScroll
             delay={0.08}
             className="lg:col-span-6 flex flex-col justify-between rounded-3xl border border-[#0A2540]/14 bg-[#FFFFFF] p-6 sm:p-9 shadow-[0_24px_60px_-28px_rgba(10,37,64,0.14)] space-y-6"

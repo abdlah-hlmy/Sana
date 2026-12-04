@@ -25,7 +25,7 @@ export function ImplantsOptionsSection({ config }: ImplantsOptionsSectionProps) 
   );
   const carouselRef = useRef<HTMLDivElement>(null);
 
-  const handleMobileScroll = () => {
+  const syncMobileOptionPosition = () => {
     const el = carouselRef.current;
     if (!el || el.clientWidth === 0) return;
     const rawIdx = Math.round(Math.abs(el.scrollLeft) / el.clientWidth);
@@ -70,7 +70,6 @@ export function ImplantsOptionsSection({ config }: ImplantsOptionsSectionProps) 
           </RevealOnScroll>
         </div>
 
-        {/* Desktop Accessible Sticky-First-Column Comparison Table */}
         <RevealOnScroll className="hidden md:block">
           <div className="overflow-x-auto rounded-2xl border border-[#0A2540]/12 bg-[#FFFFFF] shadow-[0_20px_50px_-28px_rgba(10,37,64,0.14)]">
             <table className="w-full min-w-[740px] border-collapse text-start">
@@ -151,11 +150,10 @@ export function ImplantsOptionsSection({ config }: ImplantsOptionsSectionProps) 
           </div>
         </RevealOnScroll>
 
-        {/* Mobile Swipeable Snap Cards */}
         <div className="md:hidden space-y-4">
           <div
             ref={carouselRef}
-            onScroll={handleMobileScroll}
+            onScroll={syncMobileOptionPosition}
             className="sana-no-scrollbar flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2"
           >
             {options.columns.map((col) => (
@@ -198,7 +196,6 @@ export function ImplantsOptionsSection({ config }: ImplantsOptionsSectionProps) 
           </div>
         </div>
 
-        {/* Separate Slim Preparation Procedures Block */}
         <RevealOnScroll className="rounded-2xl border border-[#0A2540]/12 bg-[#FFFFFF] p-6 sm:p-8 space-y-5">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-[#0A2540]/10 pb-4">
             <div className="space-y-1">

@@ -223,10 +223,10 @@ export function DentistryTreatmentsSection({
       id="treatments"
       className="relative z-20 shrink-0 scroll-mt-28 md:scroll-mt-32 bg-[#EDF3F7]/75 border-b border-[#0A2540]/8 lg:py-24"
     >
-      {/* Desktop (>= lg): Exact original sticky index list on start side + vertical detail panels */}
+
       <div className="hidden lg:block mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          {/* Sticky Start Column */}
+
           <div className="lg:col-span-4 lg:sticky lg:top-32 space-y-6">
             <div className="space-y-3">
               <RevealOnScroll>
@@ -249,7 +249,6 @@ export function DentistryTreatmentsSection({
               </RevealOnScroll>
             </div>
 
-            {/* Desktop Sticky Index Navigation */}
             <nav
               aria-label={t(treatments.headlineKey)}
               className="border-t border-b border-[#0A2540]/12 divide-y divide-[#0A2540]/8"
@@ -294,7 +293,6 @@ export function DentistryTreatmentsSection({
             </nav>
           </div>
 
-          {/* Desktop Scrolling Detail Panels */}
           <div className="lg:col-span-8 flex flex-col gap-6">
             {items.map((item, idx) => (
               <article
@@ -371,7 +369,6 @@ export function DentistryTreatmentsSection({
         </div>
       </div>
 
-      {/* Mobile & Tablet (< lg): Button-free vertical-to-horizontal scroll runway */}
       {reducedMotion ? (
         <div className="lg:hidden py-14 px-4 sm:px-6 space-y-6">
           <div className="space-y-2">
@@ -471,12 +468,12 @@ export function DentistryTreatmentsSection({
           style={runwayHeightPx ? { height: `${runwayHeightPx}px` } : undefined}
           className={`lg:hidden relative ${runwayHeightPx ? '' : 'min-h-[460svh]'}`}
         >
-          {/* Sticky stage framed cleanly below top SubNav (106px) with full card height and bottom MobileActionBar clearance */}
+
           <div
             ref={mobileStickyRef}
             className="sticky top-[106px] md:top-[108px] w-full overflow-x-clip flex flex-col justify-start pt-3 pb-16 sm:pt-5 md:pb-8 gap-2.5 sm:gap-3"
           >
-            {/* Compact Header + Counter + Linear Track Bar */}
+
             <div className="px-4 sm:px-6 space-y-1.5 shrink-0">
               <div className="flex items-end justify-between gap-3">
                 <div className="space-y-0.5 min-w-0">
@@ -512,7 +509,6 @@ export function DentistryTreatmentsSection({
               </div>
             </div>
 
-            {/* Scroll-Driven Horizontal Track (no buttons, full natural card height, no internal scroll) */}
             <div
               ref={viewportRef}
               className="w-full flex items-stretch justify-start overflow-x-clip py-1"

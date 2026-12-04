@@ -55,7 +55,7 @@ export function ImplantsWizardSection({ config }: ImplantsWizardSectionProps) {
     });
   };
 
-  const handleRadioKeyDown = <T extends string>(
+  const moveOptionWithKeyboard = <T extends string>(
     e: React.KeyboardEvent<HTMLButtonElement>,
     options: { id: T }[],
     currentIndex: number,
@@ -85,7 +85,7 @@ export function ImplantsWizardSection({ config }: ImplantsWizardSectionProps) {
   const scenario = wizard.result.scenarios[step1];
   const timingNoteKey = wizard.result.timingNotes[step2];
 
-  const handleBookWithContext = () => {
+  const openBookingWithContext = () => {
     const factorsText =
       activeFactors.length > 0
         ? activeFactors
@@ -147,12 +147,11 @@ export function ImplantsWizardSection({ config }: ImplantsWizardSectionProps) {
           </RevealOnScroll>
         </div>
 
-        {/* Guided Interactive Card (fixed minimum height to prevent vertical CLS jump) */}
         <RevealOnScroll delay={0.1}>
           <div className="rounded-3xl border border-[#0A2540]/12 bg-[#FFFFFF] p-6 sm:p-9 shadow-[0_24px_60px_-28px_rgba(10,37,64,0.14)] flex flex-col justify-between min-h-[370px] sm:min-h-[340px]">
             {!showResult ? (
               <div className="flex flex-1 flex-col justify-between space-y-7">
-                {/* Progress Header */}
+
                 <div className="flex items-center justify-between gap-4 border-b border-[#0A2540]/10 pb-4">
                   <span
                     className="text-xs sm:text-sm font-semibold tabular-nums"
@@ -176,7 +175,6 @@ export function ImplantsWizardSection({ config }: ImplantsWizardSectionProps) {
                   </div>
                 </div>
 
-                {/* Question Body */}
                 <div className="space-y-5 flex-1">
                   {step === 0 && (
                     <div className="space-y-4">
@@ -205,7 +203,7 @@ export function ImplantsWizardSection({ config }: ImplantsWizardSectionProps) {
                               tabIndex={selected ? 0 : -1}
                               onClick={() => setStep1(opt.id)}
                               onKeyDown={(e) =>
-                                handleRadioKeyDown(e, wizard.step1Options, idx, setStep1)
+                                moveOptionWithKeyboard(e, wizard.step1Options, idx, setStep1)
                               }
                               className={`flex min-h-[54px] items-center justify-between gap-3 rounded-xl border px-4 py-3 text-start text-sm font-semibold transition-colors ${
                                 selected
@@ -258,7 +256,7 @@ export function ImplantsWizardSection({ config }: ImplantsWizardSectionProps) {
                               tabIndex={selected ? 0 : -1}
                               onClick={() => setStep2(opt.id)}
                               onKeyDown={(e) =>
-                                handleRadioKeyDown(e, wizard.step2Options, idx, setStep2)
+                                moveOptionWithKeyboard(e, wizard.step2Options, idx, setStep2)
                               }
                               className={`flex min-h-[54px] items-center justify-between gap-3 rounded-xl border px-4 py-3 text-start text-sm font-semibold transition-colors ${
                                 selected
@@ -331,7 +329,6 @@ export function ImplantsWizardSection({ config }: ImplantsWizardSectionProps) {
                   )}
                 </div>
 
-                {/* Wizard Footer Navigation */}
                 <div className="flex items-center justify-between gap-4 border-t border-[#0A2540]/10 pt-4">
                   {step > 0 ? (
                     <button
@@ -432,19 +429,17 @@ export function ImplantsWizardSection({ config }: ImplantsWizardSectionProps) {
                   </div>
                 </div>
 
-                {/* Clear Non-Diagnostic Medical Notice */}
                 <p className="rounded-xl border border-[#0A2540]/12 bg-[#EDF3F7]/70 px-4 py-3 text-xs leading-relaxed font-medium text-[#0A2540]/82">
                   {t(wizard.result.medicalNoticeKey)}
                 </p>
 
-                {/* Soft Consultation Pre-fill CTA */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-[#0A2540]/10 pt-4">
                   <p className="text-xs sm:text-sm text-[#0A2540]/75">
                     {t(wizard.result.softCtaPromptKey)}
                   </p>
                   <button
                     type="button"
-                    onClick={handleBookWithContext}
+                    onClick={openBookingWithContext}
                     className="group inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0A2540] px-5 py-2.5 text-sm font-semibold text-[#F6F9FB] hover:bg-[#133252] transition-colors whitespace-nowrap"
                   >
                     <span>{t(wizard.result.softCtaButtonKey)}</span>

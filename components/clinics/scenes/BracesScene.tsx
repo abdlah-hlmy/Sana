@@ -34,7 +34,7 @@ export function BracesScene({ config }: BracesSceneProps) {
   const [activeStage, setActiveStage] = useState(0);
   const [reducedView, setReducedView] = useState<'before' | 'after'>('before');
 
-  const drawFrameAtProgress = useCallback((progress: number) => {
+  const drawFrameForProgress = useCallback((progress: number) => {
     const canvas = canvasRef.current;
     const imgs = imagesRef.current;
     if (!canvas) return;
@@ -55,7 +55,7 @@ export function BracesScene({ config }: BracesSceneProps) {
     }
 
     const p = Math.max(0, Math.min(1, progress));
-    // Map scroll progress 0..1 across the 4 photorealistic stages (0..3)
+    // Move through the four key frames based on scroll progress.
     const scaled = p * (FRAME_URLS.length - 1);
     const idxA = Math.min(FRAME_URLS.length - 1, Math.floor(scaled));
     const idxB = Math.min(FRAME_URLS.length - 1, idxA + 1);
@@ -71,7 +71,7 @@ export function BracesScene({ config }: BracesSceneProps) {
     // Subtle macro camera push-in (1.0 -> 1.055) over the journey
     const zoom = 1 + p * 0.055;
 
-    const drawCover = (img: HTMLImageElement, alpha: number) => {
+    const drawSceneImage = (img: HTMLImageElement, alpha: number) => {
       const imgAspect = img.naturalWidth / img.naturalHeight;
       const canvasAspect = targetW / targetH;
       let drawW = targetW * zoom;
@@ -94,12 +94,12 @@ export function BracesScene({ config }: BracesSceneProps) {
       ctx.restore();
     };
 
-    drawCover(imgA, 1);
+    drawSceneImage(imgA, 1);
     if (idxB !== idxA && mix > 0.005) {
-      drawCover(imgB, mix);
+      drawSceneImage(imgB, mix);
     }
 
-    // Subtle architectural alignment horizon guide during Fitting & Adjustment (0.18..0.76)
+    // Add the alignment guide while the fitting stages are active.
     if (p > 0.16 && p < 0.8) {
       const guideAlpha =
         p < 0.28
@@ -162,23 +162,23 @@ export function BracesScene({ config }: BracesSceneProps) {
         loadedCount += 1;
         if (idx === 0 || loadedCount === FRAME_URLS.length) {
           setImagesReady(true);
-          drawFrameAtProgress(progressRef.current);
+          drawFrameForProgress(progressRef.current);
         }
       };
       img.src = src;
       return img;
     });
 
-    const handleResize = () => {
-      drawFrameAtProgress(progressRef.current);
+    const resizeScene = () => {
+      drawFrameForProgress(progressRef.current);
     };
-    window.addEventListener('resize', handleResize, { passive: true });
+    window.addEventListener('resize', resizeScene, { passive: true });
 
     return () => {
       cancelled = true;
-      window.removeEventListener('resize', handleResize);
+      window.removeEventListener('resize', resizeScene);
     };
-  }, [drawFrameAtProgress]);
+  }, [drawFrameForProgress]);
 
   // ScrollTrigger scrub across outer scroll-runway (CSS sticky stage prevents any overlap with following section)
   useEffect(() => {
@@ -195,7 +195,7 @@ export function BracesScene({ config }: BracesSceneProps) {
         onUpdate: (self) => {
           const p = self.progress;
           progressRef.current = p;
-          drawFrameAtProgress(p);
+          drawFrameForProgress(p);
 
           if (p >= 0.76) {
             setActiveStage(3);
@@ -218,7 +218,7 @@ export function BracesScene({ config }: BracesSceneProps) {
       window.cancelAnimationFrame(rafId);
       ctx.revert();
     };
-  }, [reducedMotion, drawFrameAtProgress]);
+  }, [reducedMotion, drawFrameForProgress]);
 
   // Sync static canvas if reducedMotion toggle changes
   useEffect(() => {
@@ -226,8 +226,8 @@ export function BracesScene({ config }: BracesSceneProps) {
     const p = reducedView === 'after' ? 1 : 0;
     progressRef.current = p;
     setActiveStage(reducedView === 'after' ? 3 : 0);
-    drawFrameAtProgress(p);
-  }, [reducedMotion, reducedView, imagesReady, drawFrameAtProgress]);
+    drawFrameForProgress(p);
+  }, [reducedMotion, reducedView, imagesReady, drawFrameForProgress]);
 
   const stages = config.journey.stages;
   const currentStage = stages[activeStage] ?? stages[0];
@@ -247,7 +247,7 @@ export function BracesScene({ config }: BracesSceneProps) {
             : 'sticky top-0 h-[100svh] min-h-[540px] w-full overflow-hidden'
         }
       >
-        {/* Subtle mint radial ambient glow */}
+
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-x-0 top-1/2 -translate-y-1/2 mx-auto h-[320px] w-[min(90vw,680px)] rounded-full opacity-18 blur-3xl"
@@ -256,7 +256,6 @@ export function BracesScene({ config }: BracesSceneProps) {
           }}
         />
 
-        {/* Safe-area viewport container: accounts for sticky Header+SubNav on top AND MobileActionBar at bottom */}
         <div
           className={`relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 flex flex-col justify-between gap-2.5 sm:gap-4 ${
             reducedMotion
@@ -264,7 +263,7 @@ export function BracesScene({ config }: BracesSceneProps) {
               : 'h-full pt-[120px] pb-[72px] md:pt-[128px] md:pb-8'
           }`}
         >
-        {/* Top Title Block */}
+
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 shrink-0">
           <div className="space-y-1 sm:space-y-1.5 max-w-2xl">
             <p
@@ -283,7 +282,6 @@ export function BracesScene({ config }: BracesSceneProps) {
           </p>
         </div>
 
-        {/* Centerpiece Real-Photo Scrubbed Frame Sequence */}
         <div className="relative flex-1 min-h-0 flex flex-col items-center justify-center">
           {reducedMotion && (
             <div className="mb-2.5 flex items-center justify-center gap-2 shrink-0">
@@ -315,7 +313,7 @@ export function BracesScene({ config }: BracesSceneProps) {
           )}
 
           <div className="relative w-full max-w-3xl aspect-[16/9] max-h-[min(100%,38svh)] sm:max-h-[min(100%,44svh)] lg:max-h-[min(100%,48svh)] rounded-2xl border border-[#F6F9FB]/16 bg-[#071B30] overflow-hidden shadow-[0_24px_60px_-24px_rgba(0,0,0,0.65)]">
-            {/* Instant pre-paint fallback image while WebP frames decode */}
+
             <Image
               src={FRAME_URLS[0]}
               alt={t(config.journey.headlineKey)}
@@ -327,7 +325,6 @@ export function BracesScene({ config }: BracesSceneProps) {
               }`}
             />
 
-            {/* Smoothly scrubbed 60-frame real dental sequence canvas */}
             <canvas
               ref={canvasRef}
               aria-label={t(config.journey.headlineKey)}
@@ -335,7 +332,6 @@ export function BracesScene({ config }: BracesSceneProps) {
               className="relative z-10 block h-full w-full"
             />
 
-            {/* Subtle dark vignette around lip edges for seamless #0A2540 integration */}
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-0 z-20"
@@ -347,7 +343,6 @@ export function BracesScene({ config }: BracesSceneProps) {
           </div>
         </div>
 
-        {/* Bottom Active Stage Caption & Full-Word 4-Stage Rail */}
         <div className="space-y-2 sm:space-y-3 shrink-0">
           <div className="min-h-[76px] sm:min-h-[62px] rounded-xl border border-[#F6F9FB]/16 bg-[#133252]/85 px-3.5 py-2.5 sm:px-5 sm:py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 sm:gap-4">
             <div className="flex items-center gap-2.5 shrink-0">

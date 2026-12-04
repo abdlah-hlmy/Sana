@@ -73,7 +73,7 @@ export default async function ContactPage({
 
   return (
     <>
-      {/* Primary Booking & Reception Info Section */}
+
       <section className="bg-[#F6F9FB] pt-12 pb-16 md:pt-20 md:pb-24 border-b border-[#0A2540]/8">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-12">
           <MotionReveal className="max-w-2xl space-y-4">
@@ -101,15 +101,14 @@ export default async function ContactPage({
             id="book"
             className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start"
           >
-            {/* Professional Booking Form with Custom Selects */}
+
             <MotionReveal className="lg:col-span-7">
               <ContactForm initialClinicSlug={clinic} />
             </MotionReveal>
 
-            {/* Reception Info & Location Card */}
             <MotionReveal delay={0.08} className="lg:col-span-5 space-y-6">
               <div className="rounded-3xl border border-[#0A2540]/12 bg-[#FFFFFF] p-6 sm:p-8 shadow-[0_24px_60px_-24px_rgba(10,37,64,0.08)] space-y-6">
-                {/* Working Hours */}
+
                 <div className="space-y-2 pb-5 border-b border-[#0A2540]/10">
                   <div className="flex items-center gap-2 text-xs font-semibold text-[#158C9B]">
                     <Clock className="h-4 w-4" />
@@ -127,7 +126,6 @@ export default async function ContactPage({
                   </div>
                 </div>
 
-                {/* Direct Communications */}
                 <div className="space-y-4 pb-5 border-b border-[#0A2540]/10">
                   <div className="space-y-1">
                     <div className="flex items-center gap-2 text-xs font-semibold text-[#158C9B]">
@@ -160,7 +158,6 @@ export default async function ContactPage({
                   </div>
                 </div>
 
-                {/* Address & Schematic Map */}
                 <div className="space-y-3">
                   <div className="space-y-1">
                     <div className="flex items-center gap-2 text-xs font-semibold text-[#158C9B]">
@@ -172,7 +169,6 @@ export default async function ContactPage({
                     </p>
                   </div>
 
-                  {/* Clean SVG Map Schematic Placeholder */}
                   <div className="relative overflow-hidden rounded-2xl border border-[#0A2540]/12 bg-[#0A2540] p-4 text-[#F6F9FB]">
                     <svg
                       viewBox="0 0 360 140"
@@ -208,11 +204,10 @@ export default async function ContactPage({
         </div>
       </section>
 
-      {/* NEW SECTION: Arrival Experience & Amenities */}
       <section className="bg-[#EDF3F7]/50 py-16 md:py-24 border-b border-[#0A2540]/8">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Narrative & Heading */}
+
             <MotionReveal className="lg:col-span-6 space-y-4">
               <div className="flex items-center gap-2.5">
                 <span
@@ -231,7 +226,6 @@ export default async function ContactPage({
               </p>
             </MotionReveal>
 
-            {/* Reception Lounge Photo */}
             <MotionReveal delay={0.06} className="lg:col-span-6">
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-[#0A2540]/12 bg-[#DFF4F1] shadow-[0_24px_60px_-24px_rgba(10,37,64,0.12)]">
                 <Image
@@ -249,7 +243,6 @@ export default async function ContactPage({
             </MotionReveal>
           </div>
 
-          {/* 4 Amenity Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {arrivalAmenities.map((item, idx) => {
               const Icon = item.icon;

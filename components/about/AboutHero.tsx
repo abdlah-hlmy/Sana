@@ -28,7 +28,7 @@ export function AboutHero({ stats }: AboutHeroProps) {
 
   return (
     <section className="relative overflow-hidden bg-[#0A2540] text-[#F6F9FB] border-b border-[#F6F9FB]/10">
-      {/* Subtle radial radiance + architectural circles (GPU-lightweight) */}
+
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-32 start-[-10%] h-[520px] w-[520px] opacity-60"
@@ -73,7 +73,7 @@ export function AboutHero({ stats }: AboutHeroProps) {
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-10 pb-12 md:pt-18 md:pb-16 lg:pt-22 lg:pb-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-          {/* Editorial Copy & Clinical Identity Column */}
+
           <div className="lg:col-span-7 flex flex-col justify-between gap-8">
             <div className="space-y-6">
               <div className="inline-flex items-center gap-2.5 rounded-full border border-[#2EC4D6]/25 bg-[#133252]/80 px-3.5 py-1.5">
@@ -91,7 +91,6 @@ export function AboutHero({ stats }: AboutHeroProps) {
                 style={{ fontSize: 'clamp(2.15rem, 4.1vw, 3.6rem)' }}
               />
 
-              {/* Story & Meaning Plaque */}
               <div className="rounded-2xl border border-[#F6F9FB]/14 bg-gradient-to-br from-[#133252]/85 to-[#0F2B48]/90 p-5 sm:p-7 space-y-4 max-w-2xl shadow-[0_20px_48px_-28px_rgba(0,0,0,0.45)]">
                 <div className="flex flex-wrap items-center gap-2.5 text-xs sm:text-sm">
                   <span className="inline-flex items-center gap-1.5 rounded-md bg-[#2EC4D6]/15 px-2.5 py-1 font-heading font-bold text-[#2EC4D6] border border-[#2EC4D6]/25">
@@ -139,7 +138,6 @@ export function AboutHero({ stats }: AboutHeroProps) {
             </div>
           </div>
 
-          {/* Sculpted Daylight & Sanctuary Frame */}
           <div className="lg:col-span-5 flex items-stretch">
             <div className="relative w-full aspect-[4/3] lg:aspect-[3/4] lg:h-full overflow-hidden rounded-3xl border border-[#F6F9FB]/16 bg-[#133252] shadow-[0_28px_60px_-24px_rgba(0,0,0,0.5)]">
               <ParallaxLayer
@@ -158,7 +156,6 @@ export function AboutHero({ stats }: AboutHeroProps) {
                 />
               </ParallaxLayer>
 
-              {/* Top-start subtle brand seal */}
               <div className="absolute top-4 start-4 z-10 inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#0A2540]/88 px-3 py-1.5 text-[11px] font-semibold text-[#F6F9FB]">
                 <LogoMark
                   size={18}
@@ -186,7 +183,6 @@ export function AboutHero({ stats }: AboutHeroProps) {
           </div>
         </div>
 
-        {/* 4 Quantitative Hallmarks Band */}
         <div className="mt-12 lg:mt-16 pt-8 border-t border-[#F6F9FB]/12 grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-0 md:divide-x md:rtl:divide-x-reverse md:divide-[#F6F9FB]/12">
           {stats.map((stat, idx) => (
             <div

@@ -87,7 +87,7 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
 
   return (
     <div ref={containerRef} className="relative mx-auto max-w-xl">
-      {/* Precision steel-blue architectural frame offset */}
+
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -inset-2 sm:-inset-3 rounded-[26px] border border-[#8DB4E2]/45"
@@ -101,7 +101,7 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
           className="h-full w-full select-none"
         >
           <defs>
-            {/* Precision studio radial backdrop */}
+
             <linearGradient id="imp-hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
               <stop offset="0%" stopColor="#F5F8FC" />
               <stop offset="55%" stopColor="#EAF1FA" />
@@ -114,7 +114,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
               <stop offset="100%" stopColor="#EAF1FA" stopOpacity="0" />
             </radialGradient>
 
-            {/* Brushed Titanium Multi-Stop Cylinder Gradient */}
             <linearGradient id="imp-ti-body" x1="0%" y1="0%" x2="100%" y2="0%">
               <stop offset="0%" stopColor="#5D6F84" />
               <stop offset="22%" stopColor="#A6B7CA" />
@@ -137,7 +136,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
               <stop offset="100%" stopColor="#56687E" />
             </linearGradient>
 
-            {/* Pale Titanium Silver Sweep (#DDE5EE) */}
             <linearGradient id="imp-silver-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
               <stop offset="0%" stopColor="#DDE5EE" stopOpacity="0" />
               <stop offset="50%" stopColor="#DDE5EE" stopOpacity="0.85" />
@@ -150,7 +148,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
               <stop offset="100%" stopColor="#0A2540" stopOpacity="0" />
             </radialGradient>
 
-            {/* Reusable Thread Crest Symbol (keeps DOM lightweight) */}
             <symbol id="imp-thread-crest" viewBox="0 0 96 16">
               <path
                 d="M 4 4 L 92 9 L 87 14 L 9 9 Z"
@@ -167,13 +164,11 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
               />
             </symbol>
 
-            {/* Clip path for metallic light sweep */}
             <clipPath id="imp-fixture-clip">
               <path d="M 244 82 L 316 82 L 316 112 L 310 120 L 306 276 C 306 298 293 310 280 310 C 267 310 254 298 254 276 L 250 120 L 244 112 Z" />
             </clipPath>
           </defs>
 
-          {/* Studio Canvas + Engineered Datum Grid */}
           <rect width="560" height="420" fill="url(#imp-hero-bg)" />
           <circle cx="280" cy="200" r="225" fill="url(#imp-hero-aura)" />
 
@@ -186,7 +181,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
             <line x1="420" y1="0" x2="420" y2="420" />
           </g>
 
-          {/* Subtle Precision Reference Circle + Horizon Datum */}
           <circle
             cx="280"
             cy="202"
@@ -206,7 +200,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
             strokeWidth="1.2"
           />
 
-          {/* Soft Ground Contact Shadow */}
           <ellipse
             cx="286"
             cy="346"
@@ -215,14 +208,12 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
             fill="url(#imp-contact-shadow)"
           />
 
-          {/* Single Brushed-Titanium Threaded Implant Fixture (tilted -11deg) */}
           <g ref={floatGroupRef}>
             <g transform="rotate(-11 280 200)">
-              {/* Internal hex socket top shadow */}
+
               <ellipse cx="280" cy="82" rx="34" ry="6" fill="#3B4B5E" />
               <ellipse cx="280" cy="82" rx="22" ry="3.5" fill="#182B41" />
 
-              {/* Machined bevel collar */}
               <path
                 d="M 244 82 L 316 82 L 316 112 L 310 120 L 250 120 L 244 112 Z"
                 fill="url(#imp-ti-collar)"
@@ -232,7 +223,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
               />
               <line x1="246" y1="98" x2="314" y2="98" stroke="#FFFFFF" strokeOpacity="0.45" strokeWidth="1" />
 
-              {/* Core tapered threaded shaft */}
               <path
                 d="M 251 120 L 309 120 L 304 276 C 304 298 293 310 280 310 C 267 310 256 298 256 276 Z"
                 fill="url(#imp-ti-body)"
@@ -241,7 +231,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
                 strokeWidth="1"
               />
 
-              {/* Subtle vertical specular rim highlight */}
               <path
                 d="M 264 122 L 266 286"
                 stroke="#FFFFFF"
@@ -250,7 +239,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
                 strokeLinecap="round"
               />
 
-              {/* Reusable Pitch Threads */}
               {THREAD_OFFSETS.map((offset, i) => {
                 const taperScale = 1 - i * 0.015;
                 const width = 92 * taperScale;
@@ -267,7 +255,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
                 );
               })}
 
-              {/* Apical self-tapping flutes */}
               <path
                 d="M 267 272 Q 267 296 275 305 M 293 272 Q 293 296 285 305"
                 fill="none"
@@ -277,7 +264,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
                 strokeLinecap="round"
               />
 
-              {/* Accent steel-blue line drawing along thread contour on load */}
               <path
                 ref={contourLineRef}
                 d="M 244 82 L 316 82 L 316 112 L 310 120 L 308 140 L 312 146 L 307 156 L 311 164 L 306 174 L 310 182 L 305 192 L 309 200 L 304 210 L 308 218 L 303 228 L 307 236 L 302 246 L 306 254 L 301 264 L 303 278 C 301 299 291 310 280 310 C 269 310 259 299 257 278 L 252 120 L 244 112 Z"
@@ -288,7 +274,6 @@ export function ImplantsHeroVisual({ ariaLabel }: ImplantsHeroVisualProps) {
                 strokeLinejoin="round"
               />
 
-              {/* Pale-Titanium Silver (#DDE5EE) light sweep clipped to metal */}
               <g clipPath="url(#imp-fixture-clip)">
                 <path
                   ref={silverSweepRef}

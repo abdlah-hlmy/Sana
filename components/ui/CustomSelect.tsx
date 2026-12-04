@@ -51,7 +51,7 @@ export function CustomSelect({
 
   // Close when clicking outside
   useEffect(() => {
-    function handleClickOutside(event: MouseEvent) {
+    function closeOnOutsideClick(event: MouseEvent) {
       if (
         containerRef.current &&
         !containerRef.current.contains(event.target as Node)
@@ -61,10 +61,10 @@ export function CustomSelect({
     }
 
     if (isOpen) {
-      document.addEventListener('mousedown', handleClickOutside);
+      document.addEventListener('mousedown', closeOnOutsideClick);
     }
     return () => {
-      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('mousedown', closeOnOutsideClick);
     };
   }, [isOpen]);
 
@@ -89,13 +89,13 @@ export function CustomSelect({
     }
   }, [highlightedIndex, isOpen]);
 
-  const handleSelect = (optionValue: string) => {
+  const selectOption = (optionValue: string) => {
     onChange(optionValue);
     setIsOpen(false);
     triggerRef.current?.focus();
   };
 
-  const handleKeyDown = (e: React.KeyboardEvent) => {
+  const moveOptionWithKeyboard = (e: React.KeyboardEvent) => {
     if (!isOpen) {
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp' || e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
@@ -141,7 +141,7 @@ export function CustomSelect({
           highlightedIndex < options.length &&
           !options[highlightedIndex].disabled
         ) {
-          handleSelect(options[highlightedIndex].value);
+          selectOption(options[highlightedIndex].value);
         }
         break;
 
@@ -164,7 +164,7 @@ export function CustomSelect({
 
   const hasGroups = Object.keys(grouped).some((k) => k !== '__default__');
 
-  const renderOption = (option: CustomSelectOption, optionIndex: number) => {
+  const buildOption = (option: CustomSelectOption, optionIndex: number) => {
     const isSelected = option.value === value;
     const isHighlighted = optionIndex === highlightedIndex;
 
@@ -184,7 +184,7 @@ export function CustomSelect({
         data-option-index={optionIndex}
         onClick={() => {
           if (!option.disabled) {
-            handleSelect(option.value);
+            selectOption(option.value);
           }
         }}
         onMouseEnter={() => setHighlightedIndex(optionIndex)}
@@ -218,7 +218,7 @@ export function CustomSelect({
     <div
       ref={containerRef}
       className={`relative w-full text-start ${className}`}
-      onKeyDown={handleKeyDown}
+      onKeyDown={moveOptionWithKeyboard}
     >
       <button
         ref={triggerRef}
@@ -311,12 +311,12 @@ export function CustomSelect({
                     )}
                     <ul role="presentation" className="space-y-0.5">
                       {groupOptions.map((option) =>
-                        renderOption(option, options.indexOf(option))
+                        buildOption(option, options.indexOf(option))
                       )}
                     </ul>
                   </li>
                 ))
-              : options.map((option, idx) => renderOption(option, idx))}
+              : options.map((option, idx) => buildOption(option, idx))}
           </ul>
         </div>
       )}

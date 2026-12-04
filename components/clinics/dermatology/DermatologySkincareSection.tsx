@@ -30,7 +30,7 @@ export function DermatologySkincareSection({
   const routineSteps =
     routinePeriod === 'am' ? skincare.amSteps : skincare.pmSteps;
 
-  const handleTileKeyDown = (
+  const moveSkincareTileWithKeyboard = (
     e: React.KeyboardEvent<HTMLButtonElement>,
     idx: number
   ) => {
@@ -79,9 +79,8 @@ export function DermatologySkincareSection({
           </RevealOnScroll>
         </div>
 
-        {/* Asymmetric Split: Left Skin-Type Selector / Right AM-PM Staggered Routine */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-          {/* Start Column: 4 Skin-Type Tiles + Calm Guide Summary */}
+
           <RevealOnScroll direction="start" className="lg:col-span-5 space-y-5">
             <div className="flex items-center justify-between gap-2">
               <h3 className="font-heading text-lg font-bold text-[#0A2540]">
@@ -110,7 +109,7 @@ export function DermatologySkincareSection({
                     aria-checked={selected}
                     tabIndex={selected ? 0 : -1}
                     onClick={() => setSelectedSkin(item.id)}
-                    onKeyDown={(e) => handleTileKeyDown(e, idx)}
+                    onKeyDown={(e) => moveSkincareTileWithKeyboard(e, idx)}
                     className={`min-h-[58px] rounded-2xl border px-4 py-3.5 text-start transition-colors focus-visible:outline-2 focus-visible:outline-[#0A2540] ${
                       selected
                         ? 'border-[#0A2540] bg-[#0A2540] text-[#F6F9FB]'
@@ -153,7 +152,6 @@ export function DermatologySkincareSection({
             </div>
           </RevealOnScroll>
 
-          {/* End Column: AM / PM Switcher + 3 Vertical Steps */}
           <RevealOnScroll delay={0.08} className="lg:col-span-7 rounded-3xl border border-[#0A2540]/12 bg-[#FFFFFF] p-6 sm:p-8 space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#0A2540]/10 pb-5">
               <h3 className="font-heading text-xl font-bold text-[#0A2540]">

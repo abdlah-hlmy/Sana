@@ -65,7 +65,7 @@ export function DentistryCosmeticSection({
 
   const activeShade = shades[shadeIdx] ?? shades[0];
 
-  const renderToothShadeCanvas = useCallback((idx: number) => {
+  const drawShadePreview = useCallback((idx: number) => {
     const canvas = canvasRef.current;
     const buf = bufferRef.current;
     if (!canvas || !buf) return;
@@ -245,11 +245,11 @@ export function DentistryCosmeticSection({
 
   useEffect(() => {
     if (canvasReady) {
-      renderToothShadeCanvas(shadeIdx);
+      drawShadePreview(shadeIdx);
     }
-  }, [canvasReady, shadeIdx, renderToothShadeCanvas]);
+  }, [canvasReady, shadeIdx, drawShadePreview]);
 
-  const updateShadeFromClientX = (clientX: number) => {
+  const setShadeFromPointer = (clientX: number) => {
     const track = trackRef.current;
     if (!track) return;
     const rect = track.getBoundingClientRect();
@@ -263,7 +263,7 @@ export function DentistryCosmeticSection({
     setShadeIdx(idx);
   };
 
-  const handleSliderPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+  const startShadeDrag = (e: React.PointerEvent<HTMLDivElement>) => {
     if (e.button !== 0 && e.pointerType === 'mouse') return;
     e.preventDefault();
     draggingRef.current = true;
@@ -272,15 +272,15 @@ export function DentistryCosmeticSection({
     } catch {
       // Ignore if pointer capture is unavailable
     }
-    updateShadeFromClientX(e.clientX);
+    setShadeFromPointer(e.clientX);
   };
 
-  const handleSliderPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+  const moveShadeSlider = (e: React.PointerEvent<HTMLDivElement>) => {
     if (!draggingRef.current) return;
-    updateShadeFromClientX(e.clientX);
+    setShadeFromPointer(e.clientX);
   };
 
-  const handleSliderPointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
+  const endShadeDrag = (e: React.PointerEvent<HTMLDivElement>) => {
     if (!draggingRef.current) return;
     draggingRef.current = false;
     try {
@@ -292,7 +292,7 @@ export function DentistryCosmeticSection({
     }
   };
 
-  const handleSliderKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+  const moveShadeWithKeyboard = (e: React.KeyboardEvent<HTMLDivElement>) => {
     const incKey = isRtl ? 'ArrowLeft' : 'ArrowRight';
     const decKey = isRtl ? 'ArrowRight' : 'ArrowLeft';
 
@@ -319,7 +319,7 @@ export function DentistryCosmeticSection({
       className="relative z-20 shrink-0 scroll-mt-28 md:scroll-mt-32 bg-[#FFFFFF] border-b border-[#0A2540]/8 py-16 md:py-24 overflow-hidden"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-12">
-        {/* Heading Row */}
+
         <div className="max-w-2xl space-y-3">
           <RevealOnScroll>
             <p
@@ -341,9 +341,8 @@ export function DentistryCosmeticSection({
           </RevealOnScroll>
         </div>
 
-        {/* Asymmetrical Split with Tooth-Only Real-Photo Shade Guide */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-          {/* Left/Start: Interactive Tooth Shade Guide */}
+
           <RevealOnScroll className="lg:col-span-6 relative">
             <div className="rounded-3xl bg-[#0A2540] text-[#F6F9FB] p-6 sm:p-8 space-y-6 shadow-[0_24px_60px_-24px_rgba(10,37,64,0.3)]">
               <div className="space-y-1.5">
@@ -355,10 +354,9 @@ export function DentistryCosmeticSection({
                 </p>
               </div>
 
-              {/* Real Smile Photograph with Pixel-Isolated Teeth-Only Shade Canvas */}
               <div className="rounded-2xl border border-[#F6F9FB]/14 bg-[#071B30] p-3.5 sm:p-4 space-y-3">
                 <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-[#F6F9FB]/12 bg-[#071B30]">
-                  {/* Base pre-paint fallback while canvas buffer initializes */}
+
                   <Image
                     src="/images/dentistry-smile-natural.jpg"
                     alt={t(activeShade.labelKey)}
@@ -379,7 +377,6 @@ export function DentistryCosmeticSection({
                     }`}
                   />
 
-                  {/* Subtle edge vignette */}
                   <div
                     aria-hidden="true"
                     className="pointer-events-none absolute inset-0 z-20"
@@ -399,7 +396,6 @@ export function DentistryCosmeticSection({
                 </div>
               </div>
 
-              {/* Draggable + Keyboard ARIA Slider Track */}
               <div className="space-y-4">
                 <div
                   ref={trackRef}
@@ -410,11 +406,11 @@ export function DentistryCosmeticSection({
                   aria-valuemax={shades.length - 1}
                   aria-valuenow={shadeIdx}
                   aria-valuetext={t(activeShade.labelKey)}
-                  onPointerDown={handleSliderPointerDown}
-                  onPointerMove={handleSliderPointerMove}
-                  onPointerUp={handleSliderPointerUp}
-                  onPointerCancel={handleSliderPointerUp}
-                  onKeyDown={handleSliderKeyDown}
+                  onPointerDown={startShadeDrag}
+                  onPointerMove={moveShadeSlider}
+                  onPointerUp={endShadeDrag}
+                  onPointerCancel={endShadeDrag}
+                  onKeyDown={moveShadeWithKeyboard}
                   className="relative h-11 flex items-center cursor-pointer select-none touch-none focus-visible:outline-2 focus-visible:outline-[#2BB8C9] rounded-lg"
                 >
                   <div className="h-3 w-full rounded-full overflow-hidden flex border border-[#F6F9FB]/20">
@@ -437,7 +433,6 @@ export function DentistryCosmeticSection({
                   />
                 </div>
 
-                {/* Clickable Swatch Buttons */}
                 <div className="grid grid-cols-6 gap-2">
                   {shades.map((s, idx) => {
                     const selected = idx === shadeIdx;
@@ -474,7 +469,6 @@ export function DentistryCosmeticSection({
             </div>
           </RevealOnScroll>
 
-          {/* Right/End: Cosmetic Options with Inline "Good to Know" Expanders */}
           <div className="lg:col-span-6 lg:pt-6 space-y-5">
             <h3
               className="text-xs font-bold tracking-wide"

@@ -176,7 +176,7 @@ export function Header() {
     return () => ctx.revert();
   }, [mobileMenuOpen, reducedMotion]);
 
-  const handleLocaleSwitch = (e: React.MouseEvent<HTMLAnchorElement>) => {
+  const switchLocale = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
     try {
       localStorage.setItem('sana_locale', nextLocale);
@@ -217,7 +217,7 @@ export function Header() {
             isScrolled ? 'h-14 md:h-15' : 'h-14 md:h-18'
           }`}
         >
-          {/* Zone 1: Clean single-element Brand Wordmark */}
+
           <Link
             href="/"
             className="inline-flex items-center py-1 shrink-0 focus-visible:rounded-md transition-transform duration-200 ease-out origin-start active:scale-[0.98]"
@@ -229,7 +229,6 @@ export function Header() {
             <Logo locale={locale} variant="dark" size={34} />
           </Link>
 
-          {/* Zone 2: 4 single-line text nav links with underline micro-interaction */}
           <nav
             aria-label="Primary"
             className="hidden md:flex items-center gap-7 text-sm font-medium text-[#0A2540]/78"
@@ -261,11 +260,10 @@ export function Header() {
             })}
           </nav>
 
-          {/* Zone 3: Language switcher + 1 primary CTA */}
           <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
             <a
               href={switchHref}
-              onClick={handleLocaleSwitch}
+              onClick={switchLocale}
               aria-label={t('nav.switchLanguageAria')}
               className="inline-flex h-10 min-w-[44px] items-center justify-center rounded-lg border border-[#0A2540]/15 px-3 text-xs font-semibold text-[#0A2540] transition-[background-color,border-color,transform] duration-150 hover:border-[#0A2540]/35 hover:bg-[#DFF4F1]/55 active:scale-[0.97] whitespace-nowrap shrink-0"
             >
@@ -293,7 +291,6 @@ export function Header() {
         </div>
       </header>
 
-      {/* Clean White Circular-Spring Mobile Navigation Overlay */}
       {mobileMenuOpen && (
         <div
           ref={drawerRef}
@@ -302,7 +299,7 @@ export function Header() {
           aria-label="Mobile Navigation"
           className="fixed inset-0 z-50 md:hidden flex flex-col bg-[#FFFFFF] text-[#0A2540] overflow-hidden"
         >
-          {/* Mirror Top Bar */}
+
           <div className="flex h-14 items-center justify-between px-4 border-b border-[#0A2540]/8 shrink-0">
             <Link
               href="/"
@@ -316,7 +313,7 @@ export function Header() {
             <div className="flex items-center gap-2.5">
               <a
                 href={switchHref}
-                onClick={handleLocaleSwitch}
+                onClick={switchLocale}
                 aria-label={t('nav.switchLanguageAria')}
                 className="inline-flex h-10 min-w-[44px] items-center justify-center rounded-lg border border-[#0A2540]/15 px-3 text-xs font-semibold text-[#0A2540] active:scale-[0.97]"
               >
@@ -334,7 +331,6 @@ export function Header() {
             </div>
           </div>
 
-          {/* Clean Light Navigation Content */}
           <nav
             aria-label="Mobile Navigation Links"
             className="flex-1 overflow-y-auto px-5 py-6"
@@ -427,7 +423,6 @@ export function Header() {
             </div>
           </nav>
 
-          {/* Clean Bottom Quick Actions */}
           <div
             data-menu-spring
             className="border-t border-[#0A2540]/8 bg-[#F6F9FB] px-4 py-3.5 shrink-0"

@@ -162,7 +162,7 @@ export function DermatologyCareJourneySection({
       <div className="sticky top-0 h-[100svh] min-h-[520px] flex flex-col justify-between lg:justify-center overflow-hidden pt-[114px] pb-[70px] md:pt-[122px] md:pb-8">
         <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-12 items-center">
-            {/* Editorial Title + Step Progress List */}
+
             <div className="lg:col-span-5 space-y-5">
               <div className="space-y-2.5">
                 <RevealOnScroll>
@@ -214,7 +214,6 @@ export function DermatologyCareJourneySection({
               </ol>
             </div>
 
-            {/* Stacked Card Stage */}
             <div className="lg:col-span-7">
               <div className="relative h-[300px] sm:h-[330px] w-full">
                 {steps.map((step, idx) => (

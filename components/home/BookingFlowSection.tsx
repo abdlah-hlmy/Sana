@@ -126,7 +126,7 @@ export function BookingFlowSection() {
         </div>
 
         <div ref={trackRef} className="relative">
-          {/* Desktop horizontal SVG scrubbed progression line (mirrored in RTL) */}
+
           <svg
             className="hidden md:block absolute top-5 inset-x-0 w-full h-4 pointer-events-none rtl:-scale-x-100"
             viewBox="0 0 900 16"
@@ -154,7 +154,6 @@ export function BookingFlowSection() {
             />
           </svg>
 
-          {/* Mobile vertical SVG scrubbed progression line */}
           <svg
             className="md:hidden absolute top-5 bottom-12 start-[21px] w-4 h-[calc(100%-64px)] pointer-events-none"
             viewBox="0 0 16 360"

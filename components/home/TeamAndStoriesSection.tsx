@@ -26,7 +26,7 @@ export async function TeamAndStoriesSection({
   return (
     <section className="bg-[#F6F9FB] py-16 md:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-20">
-        {/* Team Specialists */}
+
         <div className="space-y-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="space-y-2.5 max-w-2xl">
@@ -89,7 +89,6 @@ export async function TeamAndStoriesSection({
           </Stagger>
         </div>
 
-        {/* Patient Impressions Horizontal Carousel */}
         <RevealOnScroll>
           <TestimonialsCarousel />
         </RevealOnScroll>

@@ -103,7 +103,7 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
     phone: string;
   } | null>(null);
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const submitContactForm = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const nextErrors: {
       name?: string;
@@ -154,7 +154,7 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
     }, 600);
   };
 
-  const handleReset = () => {
+  const resetContactForm = () => {
     setSubmittedData(null);
     setName('');
     setPhone('');
@@ -199,7 +199,6 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
           })}
         </p>
 
-        {/* Appointment Recap Card */}
         <div className="rounded-2xl border border-[#0A2540]/10 bg-[#EDF3F7]/55 p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">
           <div className="space-y-1">
             <span className="text-[#0A2540]/55">{t('contact.fields.clinicLabel')}</span>
@@ -221,7 +220,6 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
           </div>
         </div>
 
-        {/* Action CTAs */}
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
           <a
             href={`https://wa.me/966500000000?text=${whatsappText}`}
@@ -235,7 +233,7 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
 
           <button
             type="button"
-            onClick={handleReset}
+            onClick={resetContactForm}
             className="inline-flex min-h-[48px] items-center justify-center rounded-xl border border-[#0A2540]/18 bg-[#F6F9FB] px-5 py-3 text-sm font-semibold text-[#0A2540] transition-colors hover:bg-[#EDF3F7]"
           >
             {t('contact.success.reset')}
@@ -247,7 +245,7 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
 
   return (
     <form
-      onSubmit={handleSubmit}
+      onSubmit={submitContactForm}
       noValidate
       className="rounded-3xl border border-[#0A2540]/12 bg-[#FFFFFF] p-6 sm:p-9 shadow-[0_24px_60px_-24px_rgba(10,37,64,0.08)] space-y-6"
     >
@@ -261,7 +259,6 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
         </h2>
       </div>
 
-      {/* Row 1: Name and Phone */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div className="space-y-1.5">
           <label
@@ -325,7 +322,6 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
         </div>
       </div>
 
-      {/* Row 2: Custom Dropdowns for Clinic and Visit Type */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div className="space-y-1.5">
           <label
@@ -380,7 +376,6 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
         </div>
       </div>
 
-      {/* Row 3: Custom Preferred Time Selector */}
       <div className="space-y-2">
         <label
           htmlFor="booking-time-select"
@@ -413,7 +408,6 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
         </div>
       </div>
 
-      {/* Row 4: Notes */}
       <div className="space-y-1.5">
         <label
           htmlFor="booking-notes"
@@ -431,7 +425,6 @@ export function ContactForm({ initialClinicSlug = '' }: ContactFormProps) {
         />
       </div>
 
-      {/* Submit button + WhatsApp secondary */}
       <div className="flex flex-col sm:flex-row items-center gap-3 pt-2">
         <button
           type="submit"

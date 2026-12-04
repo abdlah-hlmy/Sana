@@ -84,9 +84,8 @@ export function ImplantsCareBentoSection({ config }: ImplantsCareBentoSectionPro
           </RevealOnScroll>
         </div>
 
-        {/* Calm Asymmetrical 4-Tile Bento Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-stretch">
-          {/* Tile A (7 cols): Before we start — SVG stroke-dashoffset checklist */}
+
           <RevealOnScroll className="lg:col-span-7 flex flex-col justify-between rounded-3xl border border-[#0A2540]/12 bg-[#FFFFFF] p-6 sm:p-8 shadow-sm">
             <div className="space-y-5">
               <div className="space-y-1.5 border-b border-[#0A2540]/10 pb-4">
@@ -127,7 +126,6 @@ export function ImplantsCareBentoSection({ config }: ImplantsCareBentoSectionPro
             </div>
           </RevealOnScroll>
 
-          {/* Tile B (5 cols): After placement */}
           <RevealOnScroll
             delay={0.06}
             className="lg:col-span-5 flex flex-col justify-between rounded-3xl border border-[#0A2540]/12 bg-[#EDF3F7]/80 p-6 sm:p-8"
@@ -155,7 +153,6 @@ export function ImplantsCareBentoSection({ config }: ImplantsCareBentoSectionPro
             </div>
           </RevealOnScroll>
 
-          {/* Tile C (5 cols): Long-term care */}
           <RevealOnScroll
             delay={0.1}
             className="lg:col-span-5 flex flex-col justify-between rounded-3xl border border-[#8DB4E2]/45 bg-[#EAF1FA]/65 p-6 sm:p-8"
@@ -184,7 +181,6 @@ export function ImplantsCareBentoSection({ config }: ImplantsCareBentoSectionPro
             </div>
           </RevealOnScroll>
 
-          {/* Tile D (7 cols): Contact us promptly if — calm navy card with Call + WhatsApp CTAs */}
           <RevealOnScroll
             delay={0.14}
             className="lg:col-span-7 flex flex-col justify-between rounded-3xl border border-[#8DB4E2]/40 bg-[#0A2540] text-[#F6F9FB] p-6 sm:p-8 space-y-6"

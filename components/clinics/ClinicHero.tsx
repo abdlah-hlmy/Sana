@@ -95,7 +95,7 @@ export function ClinicHero({ config, heroVisual }: ClinicHeroProps) {
     const xTo = gsap.quickTo(stage, 'x', { duration: 0.75, ease: 'power3.out' });
     const yTo = gsap.quickTo(stage, 'y', { duration: 0.75, ease: 'power3.out' });
 
-    const handleMove = (e: PointerEvent) => {
+    const moveHeroPreview = (e: PointerEvent) => {
       const rect = section.getBoundingClientRect();
       const nx = (e.clientX - rect.left) / rect.width - 0.5;
       const ny = (e.clientY - rect.top) / rect.height - 0.5;
@@ -103,16 +103,16 @@ export function ClinicHero({ config, heroVisual }: ClinicHeroProps) {
       yTo(ny * 10);
     };
 
-    const handleLeave = () => {
+    const resetHeroPreview = () => {
       xTo(0);
       yTo(0);
     };
 
-    section.addEventListener('pointermove', handleMove, { passive: true });
-    section.addEventListener('pointerleave', handleLeave, { passive: true });
+    section.addEventListener('pointermove', moveHeroPreview, { passive: true });
+    section.addEventListener('pointerleave', resetHeroPreview, { passive: true });
     return () => {
-      section.removeEventListener('pointermove', handleMove);
-      section.removeEventListener('pointerleave', handleLeave);
+      section.removeEventListener('pointermove', moveHeroPreview);
+      section.removeEventListener('pointerleave', resetHeroPreview);
     };
   }, [reducedMotion, isMobile]);
 
@@ -126,7 +126,7 @@ export function ClinicHero({ config, heroVisual }: ClinicHeroProps) {
     >
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 pt-8 pb-6 md:pt-14 md:pb-10 flex-1 flex items-center">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
-          {/* Copy Column */}
+
           <div className="lg:col-span-6 space-y-6">
             <div className="braces-hero-stagger flex items-center gap-3">
               <span
@@ -154,7 +154,6 @@ export function ClinicHero({ config, heroVisual }: ClinicHeroProps) {
               {t(config.hero.subheadlineKey)}
             </p>
 
-            {/* Primary & WhatsApp CTAs */}
             <div className="braces-hero-stagger flex flex-wrap items-center gap-3.5 pt-1">
               <a
                 href="#book"
@@ -181,7 +180,6 @@ export function ClinicHero({ config, heroVisual }: ClinicHeroProps) {
               </a>
             </div>
 
-            {/* Subtle Placeholder Trust Chips */}
             <ul className="braces-hero-stagger flex flex-wrap items-center gap-2 pt-2">
               {config.hero.trustChipsKeys.map((chipKey) => (
                 <li
@@ -199,7 +197,6 @@ export function ClinicHero({ config, heroVisual }: ClinicHeroProps) {
             </ul>
           </div>
 
-          {/* Visual Showcase Column */}
           <div className="lg:col-span-6">
             <ParallaxLayer
               speed={isMobile ? 5 : 4}
@@ -215,7 +212,7 @@ export function ClinicHero({ config, heroVisual }: ClinicHeroProps) {
                   heroVisual
                 ) : (
                   <>
-                    {/* Architectural offset border accent */}
+
                     <div
                       aria-hidden="true"
                       className="pointer-events-none absolute -inset-2 sm:-inset-3 rounded-[26px] border border-[#3DD6A5]/35"
@@ -232,13 +229,11 @@ export function ClinicHero({ config, heroVisual }: ClinicHeroProps) {
                         className="object-cover object-center"
                       />
 
-                      {/* Soft bottom gradient scrim so curve accent stays delicate */}
                       <div
                         aria-hidden="true"
                         className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0A2540]/45 via-[#0A2540]/10 to-transparent"
                       />
 
-                      {/* Subtle animated mint smile-curve line overlay */}
                       <svg
                         viewBox="0 0 400 72"
                         fill="none"
@@ -264,7 +259,6 @@ export function ClinicHero({ config, heroVisual }: ClinicHeroProps) {
         </div>
       </div>
 
-      {/* Bottom Scroll Cue */}
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 pb-6 pt-2 flex justify-center">
         <a
           href="#journey"

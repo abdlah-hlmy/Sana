@@ -106,13 +106,13 @@ export function DentistryConcernsSection({
   const { concerns } = dentistryExtraConfig;
   const items = concerns.items;
   const [activeId, setActiveId] = useState<DentistryConcernItem['id']>(
-    items[0]?.id ?? 'cavity'
+    'chipped'
   );
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
   const activeItem = items.find((i) => i.id === activeId) ?? items[0];
 
-  const handleKeyDown = (
+  const moveConcernWithKeyboard = (
     e: React.KeyboardEvent<HTMLButtonElement>,
     idx: number
   ) => {
@@ -162,7 +162,7 @@ export function DentistryConcernsSection({
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-          {/* 6 Vertical Tappable Rows (roving tabindex + arrow-key accessible) */}
+
           <div
             role="tablist"
             aria-orientation="vertical"
@@ -184,7 +184,7 @@ export function DentistryConcernsSection({
                   aria-controls={`concern-panel-${item.id}`}
                   tabIndex={isSelected ? 0 : -1}
                   onClick={() => setActiveId(item.id)}
-                  onKeyDown={(e) => handleKeyDown(e, idx)}
+                  onKeyDown={(e) => moveConcernWithKeyboard(e, idx)}
                   className={`group w-full min-h-[54px] flex items-center justify-between gap-4 py-3.5 px-3 text-start transition-[background-color,color] duration-150 focus-visible:outline-2 ${
                     isSelected
                       ? 'bg-[#E1F6F8]/75 text-[#0A2540]'
@@ -224,7 +224,6 @@ export function DentistryConcernsSection({
             })}
           </div>
 
-          {/* Real Photo Preview + Plain-Language Panel */}
           <div className="lg:col-span-7 space-y-6">
             <div
               key={activeItem.id}
@@ -277,7 +276,6 @@ export function DentistryConcernsSection({
               </div>
             </div>
 
-            {/* Soft CTA */}
             <div className="flex flex-wrap items-center gap-3">
               <span className="text-sm text-[#0A2540]/72">
                 {t(concerns.softCtaPromptKey)}

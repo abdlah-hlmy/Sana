@@ -104,7 +104,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
   const [activeStage, setActiveStage] = useState(0);
   const [reducedView, setReducedView] = useState<'before' | 'after'>('before');
 
-  const drawFrameAtProgress = useCallback(
+  const drawFrameForProgress = useCallback(
     (progress: number) => {
       const canvas = canvasRef.current;
       if (!canvas) return;
@@ -170,7 +170,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
       const focusLift = Math.sin(clamp01((p - 0.14) / 0.72) * Math.PI) * 0.04;
       const zoom = 1 + p * 0.045 + focusLift;
 
-      const drawContained = (img: HTMLImageElement, alpha: number) => {
+      const drawSceneImage = (img: HTMLImageElement, alpha: number) => {
         const imgAspect = img.naturalWidth / img.naturalHeight;
         const canvasAspect = targetW / targetH;
         let drawW = targetW * zoom;
@@ -193,14 +193,14 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
         ctx.restore();
       };
 
-      drawContained(imgA, 1);
+      drawSceneImage(imgA, 1);
       if (idxB !== idxA && mix > 0.004) {
-        drawContained(imgB, mix);
+        drawSceneImage(imgB, mix);
       }
 
       const zone = PLANNING_ZONES[currentVariant];
 
-      // Stage 1 (0.005..0.20): 3D CBCT digital scan beam sweeping smoothly
+      // Stage 1: Move the scan line across the implant view.
       if (p >= 0.005 && p < 0.21) {
         const scanP = (p - 0.005) / 0.205;
         const alpha =
@@ -236,7 +236,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
         ctx.restore();
       }
 
-      // Stage 2 & early Stage 3 (0.16..0.52): Steel-blue #8DB4E2 surgical axis & depth guides
+      // Stages 2-3: Show the implant axis and depth guides.
       if (p > 0.16 && p < 0.54) {
         const guideAlpha =
           p < 0.24 ? (p - 0.16) / 0.08 : p > 0.44 ? (0.54 - p) / 0.1 : 1;
@@ -339,7 +339,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
         loadedCount += 1;
         if (key === 'single' || loadedCount >= 3) {
           setImagesReady(true);
-          drawFrameAtProgress(progressRef.current);
+          drawFrameForProgress(progressRef.current);
         }
       };
 
@@ -353,14 +353,14 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
       imgsRef.current[key] = { before, placed, after };
     });
 
-    const handleResize = () => drawFrameAtProgress(progressRef.current);
-    window.addEventListener('resize', handleResize, { passive: true });
+    const resizeScene = () => drawFrameForProgress(progressRef.current);
+    window.addEventListener('resize', resizeScene, { passive: true });
 
     return () => {
       cancelled = true;
-      window.removeEventListener('resize', handleResize);
+      window.removeEventListener('resize', resizeScene);
     };
-  }, [drawFrameAtProgress]);
+  }, [drawFrameForProgress]);
 
   // Subtle 3D perspective pointer tilt on desktop hover
   useEffect(() => {
@@ -393,11 +393,11 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
     };
   }, [reducedMotion, isMobile]);
 
-  const syncFromProgress = useCallback(
+  const updateStageFromProgress = useCallback(
     (p: number) => {
       const clamped = clamp01(p);
       progressRef.current = clamped;
-      drawFrameAtProgress(clamped);
+      drawFrameForProgress(clamped);
 
 
 
@@ -415,7 +415,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
                   : 0;
       setActiveStage((prev) => (prev !== nextStage ? nextStage : prev));
     },
-    [drawFrameAtProgress]
+    [drawFrameForProgress]
   );
 
   // ScrollTrigger scrub across runway
@@ -431,7 +431,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
         scrub: 0.45,
         invalidateOnRefresh: true,
         onUpdate: (self) => {
-          syncFromProgress(self.progress);
+          updateStageFromProgress(self.progress);
         },
       });
     }, section);
@@ -444,37 +444,37 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
       window.cancelAnimationFrame(rafId);
       ctx.revert();
     };
-  }, [variant, reducedMotion, syncFromProgress]);
+  }, [variant, reducedMotion, updateStageFromProgress]);
 
   useEffect(() => {
     if (!reducedMotion) return;
     const p = reducedView === 'after' ? 1 : 0;
-    syncFromProgress(p);
-  }, [reducedMotion, reducedView, variant, imagesReady, syncFromProgress]);
+    updateStageFromProgress(p);
+  }, [reducedMotion, reducedView, variant, imagesReady, updateStageFromProgress]);
 
-  const handleVariantSwitch = (next: VariantKey) => {
+  const selectVariant = (next: VariantKey) => {
     if (next === variant) return;
     variantRef.current = next;
     setVariant(next);
     setReducedView('before');
     window.requestAnimationFrame(() => {
-      drawFrameAtProgress(progressRef.current);
+      drawFrameForProgress(progressRef.current);
     });
   };
 
-  const handleStageSelect = (idx: number) => {
+  const selectStage = (idx: number) => {
     const targetPoints = [0.06, 0.25, 0.46, 0.63, 0.82, 0.96];
     const targetP = targetPoints[idx] ?? 0;
 
     if (reducedMotion) {
       setReducedView(idx >= 3 ? 'after' : 'before');
-      syncFromProgress(targetP);
+      updateStageFromProgress(targetP);
       return;
     }
 
     const section = sectionRef.current;
     if (!section) {
-      syncFromProgress(targetP);
+      updateStageFromProgress(targetP);
       return;
     }
     const rect = section.getBoundingClientRect();
@@ -508,7 +508,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
             : 'sticky top-0 h-[100svh] min-h-[540px] w-full overflow-hidden'
         }
       >
-        {/* Soft steel-blue ambient glow */}
+
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-x-0 top-1/2 -translate-y-1/2 mx-auto h-[340px] w-[min(90vw,680px)] rounded-full opacity-20 blur-3xl"
@@ -517,7 +517,6 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
           }}
         />
 
-        {/* Safe-area viewport container */}
         <div
           className={`relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 flex flex-col justify-between gap-2 sm:gap-3.5 ${
             reducedMotion
@@ -525,7 +524,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
               : 'h-full pt-[114px] pb-[68px] md:pt-[124px] md:pb-8'
           }`}
         >
-          {/* Header + Variant Chips */}
+
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-2.5 shrink-0">
             <div className="space-y-1 max-w-2xl">
               <p
@@ -552,7 +551,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
                     type="button"
                     role="tab"
                     aria-selected={isSelected}
-                    onClick={() => handleVariantSwitch(item.id)}
+                    onClick={() => selectVariant(item.id)}
                     style={
                       isSelected
                         ? { backgroundColor: config.accent, color: '#0A2540' }
@@ -571,7 +570,6 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
             </div>
           </div>
 
-          {/* Centerpiece 3D Anatomical 60-Frame Scrubbed Stage */}
           <div className="relative flex-1 min-h-0 flex flex-col items-center justify-center">
             {reducedMotion && (
               <div className="mb-2.5 flex items-center justify-center gap-2 shrink-0">
@@ -607,7 +605,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
               style={{ transformStyle: 'preserve-3d', perspective: '900px' }}
               className="relative w-full max-w-3xl aspect-[16/9] max-h-[min(100%,34svh)] sm:max-h-[min(100%,42svh)] lg:max-h-[min(100%,46svh)] rounded-2xl border border-[#F6F9FB]/16 bg-[#071A2F] overflow-hidden shadow-[0_24px_60px_-24px_rgba(0,0,0,0.65)]"
             >
-              {/* Instant pre-paint fallback while 3D renders decode */}
+
               <Image
                 src={fallbackImg}
                 alt={t(config.journey.headlineKey)}
@@ -619,7 +617,6 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
                 }`}
               />
 
-              {/* Smoothly scrubbed 60-frame 3D anatomical canvas */}
               <canvas
                 ref={canvasRef}
                 aria-label={t(config.journey.headlineKey)}
@@ -627,7 +624,6 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
                 className="relative z-10 block h-full w-full"
               />
 
-              {/* Subtle navy studio vignette */}
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-0 z-20"
@@ -639,7 +635,6 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
             </div>
           </div>
 
-          {/* Bottom Active Stage Caption & Interactive 6-Stage Progress Rail */}
           <div className="space-y-2 sm:space-y-2.5 shrink-0">
             <div className="min-h-[60px] sm:min-h-[56px] rounded-xl border border-[#F6F9FB]/16 bg-[#133252]/90 px-3.5 py-2 sm:px-5 sm:py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4">
               <div className="flex items-center gap-2.5 shrink-0">
@@ -666,7 +661,7 @@ export function ImplantsScene({ config }: ImplantsSceneProps) {
                   <button
                     key={stage.id}
                     type="button"
-                    onClick={() => handleStageSelect(idx)}
+                    onClick={() => selectStage(idx)}
                     aria-current={isCurrent ? 'step' : undefined}
                     className={`text-start rounded-lg border px-1.5 py-1.5 sm:px-2.5 sm:py-2 transition-[border-color,background-color,opacity] duration-200 ${
                       isCurrent

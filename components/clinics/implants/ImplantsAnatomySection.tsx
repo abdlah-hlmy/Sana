@@ -121,9 +121,8 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
           </RevealOnScroll>
         </div>
 
-        {/* Desktop Exploded Assembly Grid / Mobile Single Column */}
         <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-6">
-          {/* Desktop Left/Start Callout (Crown + Post alternating) */}
+
           <div className="hidden lg:flex lg:col-span-4 flex-col justify-between h-full py-8 space-y-24">
             <div className="rounded-2xl border border-[#0A2540]/12 bg-[#F6F9FB] p-5 space-y-2">
               <p className="text-xs font-bold tabular-nums text-[#2B5282]">
@@ -144,7 +143,6 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
             </div>
           </div>
 
-          {/* Center SVG Assembling Diagram */}
           <div className="lg:col-span-4 flex justify-center">
             <div className="w-full max-w-sm rounded-3xl border border-[#0A2540]/12 bg-[#EAF1FA]/55 p-4 sm:p-6">
               <svg
@@ -171,7 +169,6 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
                   </linearGradient>
                 </defs>
 
-                {/* Subtle axis guide */}
                 <line
                   x1="180"
                   y1="30"
@@ -183,7 +180,6 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
                   strokeWidth="1.2"
                 />
 
-                {/* Soft gum horizon band for spatial context */}
                 <rect
                   x="32"
                   y="222"
@@ -194,7 +190,6 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
                   fillOpacity="0.22"
                 />
 
-                {/* 03 · Implant Post */}
                 <g ref={postRef}>
                   <path
                     d="M 150 248 L 210 248 L 204 378 C 204 396 193 406 180 406 C 167 406 156 396 156 378 Z"
@@ -214,7 +209,7 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
                       strokeLinecap="round"
                     />
                   ))}
-                  {/* Leader line to Start side (mirrored for RTL) */}
+
                   <path
                     ref={leader2Ref}
                     d={isRtl ? 'M 212 325 L 330 325' : 'M 148 325 L 30 325'}
@@ -225,7 +220,6 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
                   <circle cx={isRtl ? 212 : 148} cy="325" r="3.5" fill="#8DB4E2" stroke="#2B5282" />
                 </g>
 
-                {/* 02 · Abutment Connector */}
                 <g ref={abutmentRef}>
                   <path
                     d="M 161 178 L 199 178 L 207 234 L 200 248 L 160 248 L 153 234 Z"
@@ -242,7 +236,7 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
                     strokeOpacity="0.6"
                     strokeWidth="1.2"
                   />
-                  {/* Leader line to End side (mirrored for RTL) */}
+
                   <path
                     ref={leader1Ref}
                     d={isRtl ? 'M 152 212 L 30 212' : 'M 208 212 L 330 212'}
@@ -253,7 +247,6 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
                   <circle cx={isRtl ? 152 : 208} cy="212" r="3.5" fill="#8DB4E2" stroke="#2B5282" />
                 </g>
 
-                {/* 01 · Custom Crown */}
                 <g ref={crownRef}>
                   <path
                     d="M 118 118 C 118 68 150 56 180 62 C 210 56 242 68 242 118 L 230 178 Q 180 192 130 178 Z"
@@ -261,7 +254,7 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
                     stroke="#8DB4E2"
                     strokeWidth="1.8"
                   />
-                  {/* Subtle enamel contour highlight */}
+
                   <path
                     d="M 140 88 C 134 114 136 142 142 162"
                     fill="none"
@@ -269,7 +262,7 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
-                  {/* Leader line to Start side (mirrored for RTL) */}
+
                   <path
                     ref={leader0Ref}
                     d={isRtl ? 'M 244 115 L 330 115' : 'M 116 115 L 30 115'}
@@ -283,7 +276,6 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
             </div>
           </div>
 
-          {/* Desktop Right/End Callout (Abutment centered opposite) */}
           <div className="hidden lg:flex lg:col-span-4 items-center">
             <div className="w-full rounded-2xl border border-[#8DB4E2]/55 bg-[#EAF1FA]/55 p-6 space-y-2">
               <p className="text-xs font-bold tabular-nums text-[#2B5282]">
@@ -295,7 +287,6 @@ export function ImplantsAnatomySection({ config }: ImplantsAnatomySectionProps) 
             </div>
           </div>
 
-          {/* Mobile Stacked Callout Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 lg:hidden">
             {anatomy.parts.map((part) => (
               <div

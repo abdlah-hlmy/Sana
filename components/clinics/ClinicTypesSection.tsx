@@ -37,11 +37,11 @@ export function ClinicTypesSection({ config }: ClinicTypesSectionProps) {
     setActiveIndex(clamped);
   };
 
-  const handleTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
+  const startCarouselSwipe = (e: React.TouchEvent<HTMLDivElement>) => {
     touchStartX.current = e.touches[0]?.clientX ?? null;
   };
 
-  const handleTouchEnd = (e: React.TouchEvent<HTMLDivElement>) => {
+  const finishCarouselSwipe = (e: React.TouchEvent<HTMLDivElement>) => {
     if (touchStartX.current === null) return;
     const endX = e.changedTouches[0]?.clientX ?? touchStartX.current;
     const dx = endX - touchStartX.current;
@@ -63,7 +63,7 @@ export function ClinicTypesSection({ config }: ClinicTypesSectionProps) {
       className="scroll-mt-28 md:scroll-mt-32 bg-[#EDF3F7]/75 border-b border-[#0A2540]/8 py-16 md:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-10">
-        {/* Top Row: Heading + Segmented Control */}
+
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div className="space-y-3 max-w-2xl">
             <RevealOnScroll>
@@ -86,7 +86,6 @@ export function ClinicTypesSection({ config }: ClinicTypesSectionProps) {
             </RevealOnScroll>
           </div>
 
-          {/* Segmented Control */}
           <div
             role="tablist"
             aria-label={t(config.types.headlineKey)}
@@ -119,10 +118,9 @@ export function ClinicTypesSection({ config }: ClinicTypesSectionProps) {
           </div>
         </div>
 
-        {/* Swipeable Panel */}
         <div
-          onTouchStart={handleTouchStart}
-          onTouchEnd={handleTouchEnd}
+          onTouchStart={startCarouselSwipe}
+          onTouchEnd={finishCarouselSwipe}
           className="rounded-2xl border border-[#0A2540]/10 bg-[#F6F9FB] p-5 sm:p-8 lg:p-10"
         >
           <div
@@ -130,7 +128,7 @@ export function ClinicTypesSection({ config }: ClinicTypesSectionProps) {
             role="tabpanel"
             className="sana-panel-enter grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center"
           >
-            {/* Visual Side: Realistic close-up photo per orthodontic option */}
+
             <div className="lg:col-span-5 space-y-4">
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-[#0A2540]/12 bg-[#0E2D4C]">
                 <Image
@@ -165,7 +163,6 @@ export function ClinicTypesSection({ config }: ClinicTypesSectionProps) {
               </div>
             </div>
 
-            {/* Details Side */}
             <div className="lg:col-span-7 space-y-6">
               <div className="space-y-1.5 border-b border-[#0A2540]/10 pb-4">
                 <h3 className="font-heading text-2xl sm:text-3xl font-bold text-[#0A2540]">
@@ -215,7 +212,6 @@ export function ClinicTypesSection({ config }: ClinicTypesSectionProps) {
                 </div>
               </div>
 
-              {/* Quote line without prices */}
               <div className="pt-4 border-t border-[#0A2540]/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <p className="text-xs sm:text-sm text-[#0A2540]/70 leading-relaxed max-w-md">
                   {t(config.types.quoteLineKey)}
@@ -234,7 +230,6 @@ export function ClinicTypesSection({ config }: ClinicTypesSectionProps) {
             </div>
           </div>
 
-          {/* Mobile dot indicator for swipe feedback */}
           <div className="mt-6 flex sm:hidden items-center justify-center gap-2">
             {types.map((item, idx) => (
               <button

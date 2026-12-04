@@ -108,7 +108,6 @@ export default async function AboutPage({
     <>
       <AboutHero stats={stats} />
 
-      {/* Section 2: Why Multi-Specialty? (Dentistry + Dermatology Harmony) */}
       <section className="bg-[#FFFFFF] py-16 md:py-24 border-b border-[#0A2540]/8">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-12">
           <MotionReveal className="max-w-2xl space-y-3">
@@ -123,9 +122,8 @@ export default async function AboutPage({
             </h2>
           </MotionReveal>
 
-          {/* Dual Suite Architecture Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {/* Dental Suite Card */}
+
             <MotionReveal
               delay={0.06}
               className="rounded-3xl border border-[#0A2540]/10 bg-[#F6F9FB] p-7 sm:p-9 space-y-6 flex flex-col justify-between"
@@ -156,7 +154,6 @@ export default async function AboutPage({
               </div>
             </MotionReveal>
 
-            {/* Dermatology Suite Card */}
             <MotionReveal
               delay={0.12}
               className="rounded-3xl border border-[#0A2540]/10 bg-[#F6F9FB] p-7 sm:p-9 space-y-6 flex flex-col justify-between"
@@ -190,7 +187,6 @@ export default async function AboutPage({
         </div>
       </section>
 
-      {/* Section 3: The 4 Sanctuary Standards */}
       <section
         id="standards"
         className="bg-[#EDF3F7]/55 py-16 md:py-24 border-b border-[#0A2540]/8"
@@ -235,7 +231,6 @@ export default async function AboutPage({
         </div>
       </section>
 
-      {/* Section 4: The Sana Patient Journey (3 Unhurried Steps) */}
       <section className="bg-[#FFFFFF] py-16 md:py-24 border-b border-[#0A2540]/8">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-12">
           <MotionReveal className="max-w-2xl space-y-3">
@@ -267,7 +262,6 @@ export default async function AboutPage({
             ))}
           </div>
 
-          {/* Medical Leadership Statement */}
           <MotionReveal delay={0.16}>
             <div className="rounded-3xl border border-[#0A2540]/12 bg-[#0A2540] text-[#F6F9FB] p-8 sm:p-12 space-y-6 relative overflow-hidden">
               <Quote className="h-10 w-10 text-[#2EC4D6] opacity-35" />

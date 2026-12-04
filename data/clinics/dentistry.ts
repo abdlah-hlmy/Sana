@@ -455,18 +455,6 @@ export const dentistryExtraConfig: DentistryClinicExtraConfig = {
     softCtaButtonKey: 'clinics.dentistry.concerns.softCtaButton',
     items: [
       {
-        id: 'cavity',
-        labelKey: 'clinics.dentistry.concerns.items.cavity.label',
-        titleKey: 'clinics.dentistry.concerns.items.cavity.title',
-        descriptionKey: 'clinics.dentistry.concerns.items.cavity.description',
-        lookAtTitleKey: 'clinics.dentistry.concerns.lookAtTitle',
-        lookAtKeys: [
-          'clinics.dentistry.concerns.items.cavity.lookAt.0',
-          'clinics.dentistry.concerns.items.cavity.lookAt.1',
-          'clinics.dentistry.concerns.items.cavity.lookAt.2',
-        ],
-      },
-      {
         id: 'chipped',
         labelKey: 'clinics.dentistry.concerns.items.chipped.label',
         titleKey: 'clinics.dentistry.concerns.items.chipped.title',
@@ -476,6 +464,18 @@ export const dentistryExtraConfig: DentistryClinicExtraConfig = {
           'clinics.dentistry.concerns.items.chipped.lookAt.0',
           'clinics.dentistry.concerns.items.chipped.lookAt.1',
           'clinics.dentistry.concerns.items.chipped.lookAt.2',
+        ],
+      },
+      {
+        id: 'cavity',
+        labelKey: 'clinics.dentistry.concerns.items.cavity.label',
+        titleKey: 'clinics.dentistry.concerns.items.cavity.title',
+        descriptionKey: 'clinics.dentistry.concerns.items.cavity.description',
+        lookAtTitleKey: 'clinics.dentistry.concerns.lookAtTitle',
+        lookAtKeys: [
+          'clinics.dentistry.concerns.items.cavity.lookAt.0',
+          'clinics.dentistry.concerns.items.cavity.lookAt.1',
+          'clinics.dentistry.concerns.items.cavity.lookAt.2',
         ],
       },
       {

@@ -37,7 +37,7 @@ export default async function BrandPreviewPage({
   return (
     <div className="min-h-screen bg-[#F6F9FB] text-[#0A2540] py-12 px-4 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-5xl space-y-12">
-        {/* Navigation back */}
+
         <div className="flex items-center justify-between border-b border-[#0A2540]/10 pb-6">
           <Link
             href="/"
@@ -51,7 +51,6 @@ export default async function BrandPreviewPage({
           </span>
         </div>
 
-        {/* Hero Section of the Mark */}
         <div className="space-y-4">
           <p className="text-xs font-bold uppercase tracking-widest text-[#158C9B]">
             Logo Mark Design
@@ -69,9 +68,8 @@ export default async function BrandPreviewPage({
           </p>
         </div>
 
-        {/* 1. Large Showcase: Light vs Dark */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {/* Light Canvas */}
+
           <div className="rounded-3xl border border-[#0A2540]/10 bg-[#FFFFFF] p-8 sm:p-12 flex flex-col items-center justify-center gap-6 shadow-[0_20px_50px_-20px_rgba(10,37,64,0.06)]">
             <div className="flex items-center justify-center p-6">
               <LogoMark size={160} variant="full-color" />
@@ -86,7 +84,6 @@ export default async function BrandPreviewPage({
             </div>
           </div>
 
-          {/* Dark Navy Canvas */}
           <div className="rounded-3xl border border-[#F6F9FB]/10 bg-[#0A2540] p-8 sm:p-12 flex flex-col items-center justify-center gap-6 shadow-[0_20px_50px_-20px_rgba(10,37,64,0.3)] text-[#F6F9FB]">
             <div className="flex items-center justify-center p-6">
               <LogoMark size={160} variant="reversed" />
@@ -102,7 +99,6 @@ export default async function BrandPreviewPage({
           </div>
         </div>
 
-        {/* 2. Scale & Legibility Verification (16px to 96px) */}
         <div className="rounded-3xl border border-[#0A2540]/10 bg-[#FFFFFF] p-8 space-y-6">
           <div className="space-y-1">
             <h2 className="font-heading text-xl font-bold text-[#0A2540]">
@@ -130,7 +126,6 @@ export default async function BrandPreviewPage({
             ))}
           </div>
 
-          {/* Dark background scale */}
           <div className="rounded-2xl bg-[#0A2540] p-6 text-[#F6F9FB]">
             <div className="flex flex-wrap items-end gap-8">
               {testSizes.map((sz) => (
@@ -150,7 +145,6 @@ export default async function BrandPreviewPage({
           </div>
         </div>
 
-        {/* 3. Horizontal Lockups (Arabic and English) */}
         <div className="rounded-3xl border border-[#0A2540]/10 bg-[#FFFFFF] p-8 space-y-8">
           <div className="space-y-1">
             <h2 className="font-heading text-xl font-bold text-[#0A2540]">
@@ -161,7 +155,6 @@ export default async function BrandPreviewPage({
             </p>
           </div>
 
-          {/* Arabic Lockup (RTL: Mark on right, text on left) */}
           <div className="space-y-4">
             <span className="text-xs font-bold uppercase tracking-wider text-[#158C9B]">
               Arabic Lockup (RTL — Mark on Right)
@@ -173,7 +166,6 @@ export default async function BrandPreviewPage({
             </div>
           </div>
 
-          {/* English Lockup (LTR: Mark on left, text on right) */}
           <div className="space-y-4">
             <span className="text-xs font-bold uppercase tracking-wider text-[#158C9B]">
               English Lockup (LTR — Mark on Left)
@@ -185,7 +177,6 @@ export default async function BrandPreviewPage({
             </div>
           </div>
 
-          {/* Dark Footer Lockups */}
           <div className="space-y-4">
             <span className="text-xs font-bold uppercase tracking-wider text-[#2EC4D6]">
               Dark Surface Lockups (Footer Simulation)
@@ -198,7 +189,6 @@ export default async function BrandPreviewPage({
           </div>
         </div>
 
-        {/* 4. Quality Checks Checklist */}
         <div className="rounded-3xl border border-[#0A2540]/10 bg-[#FFFFFF] p-8 space-y-6">
           <h2 className="font-heading text-xl font-bold text-[#0A2540]">
             Quality Check Verification

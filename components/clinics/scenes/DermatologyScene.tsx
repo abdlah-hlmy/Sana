@@ -100,13 +100,13 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
         },
       });
 
-      // Stage 1 (0 -> 0.22): Consultation scan beam sweeps down tissue layers
+      // Stage 1: Move the scan line across the tissue view.
       if (scanBeam) {
         tl.to(scanBeam, { y: 175, opacity: 0.95, duration: 0.22, ease: 'none' }, 0);
         tl.to(scanBeam, { opacity: 0, duration: 0.08, ease: 'none' }, 0.22);
       }
 
-      // Stage 2 (0.18 -> 0.44): Branch-specific concern highlighted with precision leader line
+      // Stage 2: Highlight the selected concern and guide line.
       if (concernGroup) {
         tl.to(
           concernGroup,
@@ -193,7 +193,7 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
               : 'flex-1 min-h-0 justify-between gap-2 sm:gap-3 lg:gap-5'
           }`}
         >
-          {/* Header & Branch Toggle Chips */}
+
           <div className="shrink-0 flex flex-col lg:flex-row lg:items-end justify-between gap-2 sm:gap-3">
             <div className="space-y-0.5 sm:space-y-1 max-w-xl">
               <p
@@ -267,7 +267,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
             </div>
           </div>
 
-          {/* Main Anatomical Cross-Section Stage + Stage Readout */}
           <div
             className={`${
               reducedMotion
@@ -275,7 +274,7 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                 : 'flex-1 min-h-0 flex flex-col justify-between lg:grid lg:grid-cols-12 gap-2.5 sm:gap-3.5 lg:gap-8 lg:items-center'
             }`}
           >
-            {/* Layered Clinical Skin Cross-Section Illustration */}
+
             <div
               className={`${
                 reducedMotion
@@ -297,27 +296,24 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                   aria-hidden="true"
                 >
                   <defs>
-                    {/* Studio ambient & air gradient */}
+
                     <radialGradient id="derm-air-bg" cx="46%" cy="28%" r="72%">
                       <stop offset="0%" stopColor="#12365C" />
                       <stop offset="65%" stopColor="#09213B" />
                       <stop offset="100%" stopColor="#061628" />
                     </radialGradient>
 
-                    {/* Stratum corneum warm pearlescent sheen */}
                     <linearGradient id="derm-corneum-grad" x1="0%" y1="0%" x2="0%" y2="100%">
                       <stop offset="0%" stopColor="#F5DACE" stopOpacity="0.95" />
                       <stop offset="100%" stopColor="#DFA18E" stopOpacity="0.92" />
                     </linearGradient>
 
-                    {/* Epidermis subsurface gradient */}
                     <linearGradient id="derm-epidermis-grad" x1="0%" y1="0%" x2="0%" y2="100%">
                       <stop offset="0%" stopColor="#DF9B87" stopOpacity="0.88" />
                       <stop offset="55%" stopColor="#C47461" stopOpacity="0.82" />
                       <stop offset="100%" stopColor="#994E43" stopOpacity="0.86" />
                     </linearGradient>
 
-                    {/* Subtle cellular epidermis lattice pattern */}
                     <pattern id="derm-epi-cells" width="22" height="16" patternUnits="userSpaceOnUse">
                       <ellipse
                         cx="11"
@@ -331,14 +327,12 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       />
                     </pattern>
 
-                    {/* Dermis rich collagen bed gradient */}
                     <linearGradient id="derm-dermis-grad" x1="0%" y1="0%" x2="0%" y2="100%">
                       <stop offset="0%" stopColor="#7C3C39" stopOpacity="0.72" />
                       <stop offset="48%" stopColor="#42283A" stopOpacity="0.86" />
                       <stop offset="100%" stopColor="#142C48" stopOpacity="0.96" />
                     </linearGradient>
 
-                    {/* Follicle wall cylinder shading */}
                     <linearGradient id="derm-follicle-wall" x1="0%" y1="0%" x2="100%" y2="0%">
                       <stop offset="0%" stopColor="#C27664" />
                       <stop offset="32%" stopColor="#E6A998" />
@@ -346,7 +340,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       <stop offset="100%" stopColor="#7F3E34" />
                     </linearGradient>
 
-                    {/* Glossy hair shaft shading */}
                     <linearGradient id="derm-hair-shaft" x1="0%" y1="0%" x2="100%" y2="0%">
                       <stop offset="0%" stopColor="#261714" />
                       <stop offset="40%" stopColor="#6E4E43" />
@@ -354,7 +347,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       <stop offset="100%" stopColor="#1E1210" />
                     </linearGradient>
 
-                    {/* 3D Sebaceous acinus & adipose spherical shading */}
                     <radialGradient id="derm-sebaceous-lobe" cx="35%" cy="30%" r="70%">
                       <stop offset="0%" stopColor="#F7DFD0" />
                       <stop offset="55%" stopColor="#E29B84" />
@@ -367,7 +359,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       <stop offset="100%" stopColor="#7C4F2F" stopOpacity="0.85" />
                     </radialGradient>
 
-                    {/* Branch-specific glows */}
                     <radialGradient id="derm-erythema-glow" cx="50%" cy="48%" r="50%">
                       <stop offset="0%" stopColor="#EE6555" stopOpacity="0.72" />
                       <stop offset="50%" stopColor="#E29A86" stopOpacity="0.34" />
@@ -404,20 +395,17 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                   </defs>
 
                   <g clipPath="url(#derm-scene-clip)">
-                    {/* Ambient deep navy air space */}
+
                     <rect x="0" y="0" width="640" height="400" fill="url(#derm-air-bg)" />
 
-                    {/* Subtle optical depth ticks on far left */}
                     <g stroke="#F3D9C8" strokeOpacity="0.16" strokeWidth="1">
                       <line x1="12" y1="108" x2="22" y2="108" />
                       <line x1="12" y1="180" x2="22" y2="180" />
                       <line x1="12" y1="322" x2="22" y2="322" />
                     </g>
 
-                    {/* Dermis base */}
                     <rect x="0" y="170" width="640" height="156" fill="url(#derm-dermis-grad)" />
 
-                    {/* Interwoven collagen & elastin fiber ribbons */}
                     <g fill="none" strokeLinecap="round">
                       <path
                         d="M 10 218 C 90 198, 165 242, 248 214 M 345 212 C 430 238, 525 196, 630 222"
@@ -449,7 +437,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       )}
                     </g>
 
-                    {/* Subtle eccrine sweat coil on right */}
                     <path
                       d="M 548 112 L 548 228 C 548 248, 574 252, 568 272 C 562 288, 534 282, 538 264 C 542 250, 560 256, 554 274"
                       fill="none"
@@ -459,7 +446,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       strokeLinecap="round"
                     />
 
-                    {/* Hypodermis base & 3D shaded adipose lobules */}
                     <rect x="0" y="322" width="640" height="78" fill="#0D223B" />
                     <g>
                       {ADIPOSE_ROW_ONE.map((cx, i) => (
@@ -485,7 +471,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       ))}
                     </g>
 
-                    {/* Micro-capillary plexus rising into papillae & wrapping follicle bulb */}
                     <g fill="none" strokeLinecap="round">
                       <path
                         d="M 0 314 Q 140 310 286 306 Q 450 312 640 314"
@@ -505,7 +490,7 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                         strokeOpacity="0.34"
                         strokeWidth="1.3"
                       />
-                      {/* Follicular bulb vascular supply */}
+
                       <path
                         d="M 272 307 C 266 292, 274 272, 286 276 C 298 272, 306 292, 300 307"
                         stroke="#EB7B6B"
@@ -514,24 +499,21 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       />
                     </g>
 
-                    {/* Epidermis body with wavy dermal papillae (rete ridges) */}
                     <path
                       d="M 0 112 L 245 112 Q 268 112 280 132 L 292 132 Q 304 112 327 112 L 640 112 L 640 180 Q 610 192 580 178 Q 550 164 520 180 Q 490 194 460 178 Q 430 164 400 180 Q 370 194 340 178 Q 318 168 302 182 L 270 182 Q 254 168 232 178 Q 202 194 172 178 Q 142 164 112 180 Q 82 194 52 178 Q 26 166 0 180 Z"
                       fill="url(#derm-epidermis-grad)"
                     />
-                    {/* Cellular lattice inside epidermis */}
+
                     <path
                       d="M 0 112 L 245 112 Q 268 112 280 132 L 292 132 Q 304 112 327 112 L 640 112 L 640 180 Q 610 192 580 178 Q 550 164 520 180 Q 490 194 460 178 Q 430 164 400 180 Q 370 194 340 178 Q 318 168 302 182 L 270 182 Q 254 168 232 178 Q 202 194 172 178 Q 142 164 112 180 Q 82 194 52 178 Q 26 166 0 180 Z"
                       fill="url(#derm-epi-cells)"
                     />
 
-                    {/* Stratum corneum layered top band */}
                     <path
                       d="M 0 102 L 246 102 Q 270 102 286 125 Q 302 102 326 102 L 640 102 L 640 114 L 326 114 Q 302 114 286 135 Q 270 114 246 114 L 0 114 Z"
                       fill="url(#derm-corneum-grad)"
                     />
 
-                    {/* Basal membrane luminous line */}
                     <path
                       d="M 0 180 Q 26 166 52 178 Q 82 194 112 180 Q 142 164 172 178 Q 202 194 232 178 Q 254 168 270 182 M 302 182 Q 318 168 340 178 Q 370 194 400 180 Q 430 164 460 178 Q 490 194 520 180 Q 550 164 580 178 Q 610 192 640 180"
                       fill="none"
@@ -540,14 +522,12 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       strokeWidth="1.5"
                     />
 
-                    {/* Arrector pili muscle band */}
                     <path
                       d="M 301 232 C 325 212, 344 196, 368 184 L 376 190 C 352 204, 330 222, 304 244 Z"
                       fill="#C66358"
                       fillOpacity="0.62"
                     />
 
-                    {/* Anatomical Hair Follicle Sheath & Bulb */}
                     <path
                       d="M 271 124 L 265 248 C 261 286, 275 294, 286 284 C 297 294, 311 286, 307 248 L 301 124 Z"
                       fill="url(#derm-follicle-wall)"
@@ -560,13 +540,11 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       fill="#0E2036"
                     />
 
-                    {/* Glossy Hair Shaft */}
                     <path
                       d="M 281 273 C 281 215, 282 145, 283 44 L 289 44 C 290 145, 291 215, 291 273 Z"
                       fill="url(#derm-hair-shaft)"
                     />
 
-                    {/* Multi-lobed 3D Sebaceous Gland */}
                     <g stroke="#8E3E2E" strokeOpacity="0.35" strokeWidth="0.9">
                       <circle cx="310" cy="204" r="11" fill="url(#derm-sebaceous-lobe)" />
                       <circle cx="324" cy="195" r="12" fill="url(#derm-sebaceous-lobe)" />
@@ -575,7 +553,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       <circle cx="315" cy="218" r="10" fill="url(#derm-sebaceous-lobe)" />
                     </g>
 
-                    {/* Calm settled surface overlay (Stage 5) */}
                     <rect
                       ref={calmOverlayRef}
                       x="0"
@@ -586,16 +563,15 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       opacity={isReducedAfter ? 0.55 : 0}
                     />
 
-                    {/* Branch-specific anatomical visual (Stage 2) */}
                     <g
                       ref={concernGroupRef}
                       opacity={reducedMotion ? (isReducedAfter ? 0.14 : 1) : 0.14}
                     >
                       {branch === 'acne' && (
                         <>
-                          {/* Localized deep inflammation erythema halo */}
+
                           <circle cx="294" cy="176" r="56" fill="url(#derm-erythema-glow)" />
-                          {/* Sebum plug nestled inside widened follicular ostium */}
+
                           <path
                             d="M 271 124 Q 286 112 301 124 L 298 168 Q 286 178 274 168 Z"
                             fill="url(#derm-comedo-plug)"
@@ -627,7 +603,7 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
 
                       {branch === 'dryness' && (
                         <>
-                          {/* Compromised lifting stratum corneum tiles */}
+
                           <g fill="#E29A86" stroke="#7F3E34" strokeWidth="1">
                             <rect x="116" y="95" width="32" height="8" rx="2" transform="rotate(-11 132 99)" />
                             <rect x="152" y="98" width="28" height="8" rx="2" transform="rotate(8 166 102)" />
@@ -635,7 +611,7 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                             <rect x="396" y="98" width="30" height="8" rx="2" transform="rotate(9 411 102)" />
                             <rect x="466" y="95" width="32" height="8" rx="2" transform="rotate(-9 482 99)" />
                           </g>
-                          {/* Gentle escaping hydration vapor wisps */}
+
                           <g stroke="#9ED7EA" strokeWidth="1.6" strokeLinecap="round" fill="none" strokeOpacity="0.82">
                             <path d="M 146 88 C 142 74, 152 64, 146 48" />
                             <path d="M 390 86 C 384 70, 396 58, 390 42" />
@@ -655,14 +631,14 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
 
                       {branch === 'pigmentation' && (
                         <>
-                          {/* Surface dark patch shadow + dendritic melanocyte clusters rising upward */}
+
                           <ellipse cx="444" cy="108" rx="52" ry="6" fill="#592218" fillOpacity="0.78" />
                           <g fill="#6B2B1E" fillOpacity="0.88">
-                            {/* Basal dendritic melanocytes */}
+
                             <path d="M 400 176 Q 406 164 416 176 Q 408 184 400 176 Z" />
                             <path d="M 442 174 Q 448 160 458 174 Q 450 184 442 174 Z" />
                             <path d="M 476 176 Q 482 164 492 176 Q 484 184 476 176 Z" />
-                            {/* Migrating melanin granules */}
+
                             <circle cx="408" cy="156" r="4.5" />
                             <circle cx="422" cy="144" r="5" />
                             <circle cx="434" cy="128" r="4" />
@@ -686,7 +662,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       )}
                     </g>
 
-                    {/* Stage 3: Two translucent therapeutic diffusion bands */}
                     <rect
                       ref={careBandOneRef}
                       x="64"
@@ -708,7 +683,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       opacity={isReducedAfter ? 0.28 : 0}
                     />
 
-                    {/* Stage 4: Sealed Stratum Corneum barrier glow + deflected UV arcs */}
                     <path
                       ref={barrierLineRef}
                       d="M 24 98 L 246 98 Q 270 98 286 121 Q 302 98 326 98 L 616 98"
@@ -732,7 +706,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       <path d="M 508 32 L 546 90 L 582 42" strokeOpacity="0.78" />
                     </g>
 
-                    {/* Stage 1: Optical consultation scan beam */}
                     <g ref={scanBeamRef} opacity={reducedMotion ? 0 : 0.9}>
                       <rect x="28" y="64" width="584" height="24" fill="url(#derm-scan-beam)" />
                       <line
@@ -746,7 +719,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                       />
                     </g>
 
-                    {/* Stage 5: Single restrained champagne light sweep */}
                     <rect
                       ref={champagneSweepRef}
                       x="0"
@@ -761,7 +733,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
               </div>
             </div>
 
-            {/* Active Stage Caption + Responsive Step Rail */}
             <div className="lg:col-span-5 shrink-0 space-y-2 sm:space-y-3">
               {!reducedMotion ? (
                 <>
@@ -782,7 +753,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                     </p>
                   </div>
 
-                  {/* Mobile & Tablet Compact 5-Step Progress Strip (prevents vertical overflow) */}
                   <div
                     className="grid grid-cols-5 gap-1.5 lg:hidden"
                     aria-label={t(config.journey.headlineKey)}
@@ -828,7 +798,6 @@ export function DermatologyScene({ config }: DermatologySceneProps) {
                     })}
                   </div>
 
-                  {/* Desktop Full 5-Step Vertical Rail */}
                   <ol
                     className="hidden lg:block space-y-1.5"
                     aria-label={t(config.journey.headlineKey)}

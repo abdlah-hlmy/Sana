@@ -25,7 +25,7 @@ export async function DermatologySafetyStrip({
       className="relative z-20 shrink-0 bg-[#F6F9FB] border-b border-[#0A2540]/8 py-14 md:py-20"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-6">
-        {/* Main When-to-See-a-Doctor Block */}
+
         <RevealOnScroll className="rounded-3xl border border-[#E29A86]/45 bg-[#FFFFFF] p-6 sm:p-10 space-y-8">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div className="space-y-2.5 max-w-2xl">
@@ -91,7 +91,6 @@ export async function DermatologySafetyStrip({
           </p>
         </RevealOnScroll>
 
-        {/* Sun-Smart Habits Row */}
         <RevealOnScroll
           delay={0.08}
           className="rounded-2xl border border-[#0A2540]/10 bg-[#FBF0EC]/65 p-5 sm:p-7 space-y-4"

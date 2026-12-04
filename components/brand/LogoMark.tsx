@@ -74,8 +74,7 @@ export function LogoMark({
     >
       {!isDecorative && accessibleLabel && <title>{accessibleLabel}</title>}
 
-      {/* The three teeth of the Arabic letter س (Seen) / rays of radiance */}
-      {/* Right tooth */}
+
       <line
         x1="33"
         y1="13"
@@ -86,7 +85,6 @@ export function LogoMark({
         strokeLinecap="round"
       />
 
-      {/* Center tooth — subtle architectural elevation (10.5px height) */}
       <line
         x1="24"
         y1="11"
@@ -97,7 +95,6 @@ export function LogoMark({
         strokeLinecap="round"
       />
 
-      {/* Left tooth */}
       <line
         x1="15"
         y1="13"
@@ -108,7 +105,6 @@ export function LogoMark({
         strokeLinecap="round"
       />
 
-      {/* The open smile curve — the wide bowl (كاسة) of the isolated س */}
       <path
         d="M 9 24.5 C 13.5 33.5, 18.5 37, 24 37 C 29.5 37, 34.5 33.5, 39 24.5"
         stroke="currentColor"
@@ -116,7 +112,6 @@ export function LogoMark({
         strokeLinecap="round"
       />
 
-      {/* Optional tiny accent dot at the termination of the curve (radiance / light) */}
       {showAccentDot && (
         <circle
           cx="6.5"

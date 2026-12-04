@@ -43,7 +43,7 @@ export function TestimonialsCarousel() {
     const track = trackRef.current;
     if (!track) return;
 
-    const handleScroll = () => {
+    const syncCarouselPosition = () => {
       const slides = Array.from(
         track.querySelectorAll<HTMLElement>('[data-carousel-slide]')
       );
@@ -68,12 +68,12 @@ export function TestimonialsCarousel() {
       setActiveIndex(closestIdx);
     };
 
-    track.addEventListener('scroll', handleScroll, { passive: true });
-    return () => track.removeEventListener('scroll', handleScroll);
+    track.addEventListener('scroll', syncCarouselPosition, { passive: true });
+    return () => track.removeEventListener('scroll', syncCarouselPosition);
   }, []);
 
   // Desktop pointer drag support
-  const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+  const startCarouselDrag = (e: React.PointerEvent<HTMLDivElement>) => {
     if (e.pointerType === 'touch') return;
     const track = trackRef.current;
     if (!track) return;
@@ -86,7 +86,7 @@ export function TestimonialsCarousel() {
     track.setPointerCapture(e.pointerId);
   };
 
-  const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+  const moveCarousel = (e: React.PointerEvent<HTMLDivElement>) => {
     if (!dragStateRef.current.active) return;
     const track = trackRef.current;
     if (!track) return;
@@ -94,14 +94,14 @@ export function TestimonialsCarousel() {
     track.scrollLeft = dragStateRef.current.scrollLeft - dx;
   };
 
-  const handlePointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
+  const endCarouselDrag = (e: React.PointerEvent<HTMLDivElement>) => {
     if (!dragStateRef.current.active) return;
     dragStateRef.current.active = false;
     setIsDragging(false);
     trackRef.current?.releasePointerCapture(e.pointerId);
   };
 
-  const handleKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+  const moveCarouselWithKeyboard = (e: React.KeyboardEvent<HTMLDivElement>) => {
     if (e.key === 'ArrowRight') {
       e.preventDefault();
       scrollToSlide(isRtl ? activeIndex - 1 : activeIndex + 1);
@@ -119,7 +119,7 @@ export function TestimonialsCarousel() {
       role="region"
       aria-roledescription="carousel"
       aria-label={t('headline')}
-      onKeyDown={handleKeyDown}
+      onKeyDown={moveCarouselWithKeyboard}
       className="rounded-2xl border border-[#0A2540]/10 bg-[#EDF3F7]/75 p-6 sm:p-10 space-y-8"
     >
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#0A2540]/10 pb-6">
@@ -159,15 +159,14 @@ export function TestimonialsCarousel() {
         </div>
       </div>
 
-      {/* Horizontal Scroll-Snap Carousel with Soft Edge Fade */}
       <div className="sana-edge-fade -mx-2 sm:-mx-4 px-2 sm:px-4">
         <div
           ref={trackRef}
           tabIndex={0}
-          onPointerDown={handlePointerDown}
-          onPointerMove={handlePointerMove}
-          onPointerUp={handlePointerUp}
-          onPointerCancel={handlePointerUp}
+          onPointerDown={startCarouselDrag}
+          onPointerMove={moveCarousel}
+          onPointerUp={endCarouselDrag}
+          onPointerCancel={endCarouselDrag}
           className={`sana-no-scrollbar flex gap-5 sm:gap-7 overflow-x-auto snap-x snap-mandatory py-2 px-1 select-none focus-visible:rounded-xl ${
             isDragging ? 'cursor-grabbing' : 'cursor-grab'
           }`}
@@ -198,7 +197,6 @@ export function TestimonialsCarousel() {
         </div>
       </div>
 
-      {/* Interactive slide indicators */}
       <div className="flex items-center justify-center gap-2">
         {storyKeys.map((key, idx) => {
           const active = idx === activeIndex;

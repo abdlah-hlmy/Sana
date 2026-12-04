@@ -42,12 +42,11 @@ export async function ImplantsDoctorSection({
         </div>
       </div>
 
-      {/* Full-Width Slim Ribbon with Overlapping Circular Avatar */}
       <RevealOnScroll delay={0.08} className="mt-14">
         <div className="border-y border-[#8DB4E2]/45 bg-[#EAF1FA]/50">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              {/* Start Side: Overlapping Circular Avatar + Doctor Identity */}
+
               <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-row items-start sm:items-center gap-5">
                 <div className="-mt-14 sm:-mt-16 relative h-28 w-28 sm:h-32 sm:w-32 shrink-0 overflow-hidden rounded-full border-4 border-[#FFFFFF] bg-[#EAF1FA] shadow-[0_18px_38px_-16px_rgba(10,37,64,0.35)]">
                   <Image
@@ -69,7 +68,6 @@ export async function ImplantsDoctorSection({
                 </div>
               </div>
 
-              {/* Opposite Side: Large Intro Quote + Bio */}
               <div className="lg:col-span-7 space-y-3 border-t lg:border-t-0 lg:border-s border-[#0A2540]/10 pt-5 lg:pt-0 lg:ps-8">
                 <blockquote className="font-heading text-lg sm:text-xl lg:text-2xl font-bold leading-snug text-[#0A2540] text-balance">
                   {t(config.doctor.quoteKey)}
@@ -80,7 +78,6 @@ export async function ImplantsDoctorSection({
               </div>
             </div>
 
-            {/* Horizontal Plain-Text Focus Areas Separated by Thin Lines + Soft CTA */}
             <div className="mt-8 border-t border-[#0A2540]/12 pt-5 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
               <ul className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-0 divide-y sm:divide-y-0 sm:divide-x rtl:sm:divide-x-reverse divide-[#0A2540]/14 flex-1">
                 {config.doctor.credentialsKeys.map((cKey) => (

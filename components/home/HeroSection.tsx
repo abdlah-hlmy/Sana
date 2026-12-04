@@ -104,14 +104,14 @@ export function HeroSection() {
       ref={containerRef}
       className="relative overflow-hidden bg-[#F6F9FB] sana-hairline-grid border-b border-[#0A2540]/8"
     >
-      {/* Subtle warm ambient radiance & wellness ripples behind hero */}
+
       <div
         ref={sparkLayerRef}
         aria-hidden="true"
         className="pointer-events-none absolute -top-24 end-[-6%] h-[480px] w-[480px] sm:h-[620px] sm:w-[620px] opacity-75 transform-gpu"
       >
         <div className="relative h-full w-full">
-          {/* Gentle warm aqua and daylight glow (radial gradient avoids heavy mobile GPU blur) */}
+
           <div
             className="absolute inset-0 rounded-full"
             style={{
@@ -124,7 +124,7 @@ export function HeroSection() {
             fill="none"
             className="h-full w-full sana-spark-drift opacity-35 will-change-transform"
           >
-            {/* Concentric gentle wellness arcs suggesting radiance and smile curves */}
+
             <circle
               cx="250"
               cy="250"
@@ -155,7 +155,7 @@ export function HeroSection() {
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-10 pb-14 md:pt-16 md:pb-20 lg:pt-20 lg:pb-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-          {/* Copy Column */}
+
           <div className="lg:col-span-6 flex flex-col justify-between gap-8 md:mt-10">
             <div className="space-y-6">
               <p className="hero-stagger text-xs sm:text-sm font-medium text-[#158C9B]">
@@ -199,7 +199,6 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Interactive Architectural Prism Visual Column */}
           <div className="lg:col-span-6 relative flex items-center">
             <div className="hero-visual-frame w-full">
               <HeroVisual />

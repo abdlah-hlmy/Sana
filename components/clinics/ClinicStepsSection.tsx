@@ -82,7 +82,7 @@ export function ClinicStepsSection({
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
-          {/* Sticky Editorial Header on Desktop */}
+
           <div className="lg:col-span-4 space-y-3 lg:sticky lg:top-36 lg:self-start">
             <RevealOnScroll>
               <p
@@ -104,9 +104,8 @@ export function ClinicStepsSection({
             </RevealOnScroll>
           </div>
 
-          {/* Vertical Timeline */}
           <div ref={timelineRef} className="lg:col-span-8 relative">
-            {/* Vertical SVG line aligned through step badges */}
+
             <svg
               className="pointer-events-none absolute top-6 bottom-6 start-[21px] w-4 h-[calc(100%-48px)]"
               viewBox="0 0 16 1000"

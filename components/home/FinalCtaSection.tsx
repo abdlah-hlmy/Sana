@@ -19,7 +19,7 @@ export async function FinalCtaSection({ locale }: FinalCtaSectionProps) {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <RevealOnScroll>
           <div className="relative overflow-hidden rounded-2xl border border-[#F6F9FB]/14 bg-[#133252] p-8 sm:p-12 lg:p-14">
-            {/* Very slow rotating geometric Sana spark in background */}
+
             <svg
               className="pointer-events-none absolute -top-16 end-[-40px] h-72 w-72 opacity-20 sana-slow-spin"
               viewBox="0 0 240 240"

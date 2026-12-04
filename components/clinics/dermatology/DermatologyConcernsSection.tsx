@@ -38,7 +38,7 @@ export function DermatologyConcernsSection({
 
   const activeItem = items.find((item) => item.id === selectedId) ?? items[0];
 
-  const handleKeyDown = (
+  const moveConcernWithKeyboard = (
     e: React.KeyboardEvent<HTMLButtonElement>,
     idx: number
   ) => {
@@ -89,7 +89,7 @@ export function DermatologyConcernsSection({
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          {/* Interactive Face & Scalp Map */}
+
           <RevealOnScroll direction="start" className="lg:col-span-5 space-y-4">
             <div className="relative mx-auto w-full max-w-[380px] aspect-square rounded-3xl border border-[#0A2540]/12 bg-[#FBF0EC]/65 p-4 overflow-hidden">
               <svg
@@ -97,13 +97,12 @@ export function DermatologyConcernsSection({
                 className="h-full w-full select-none"
                 aria-hidden="true"
               >
-                {/* Soft architectural crosshair lines */}
+
                 <g stroke="#0A2540" strokeOpacity="0.06" strokeWidth="1">
                   <line x1="170" y1="16" x2="170" y2="324" />
                   <line x1="20" y1="154" x2="320" y2="154" />
                 </g>
 
-                {/* Natural adult ears */}
                 <path
                   d="M 85 144 C 74 144 72 162 76 176 C 79 187 86 190 91 187 M 255 144 C 266 144 268 162 264 176 C 261 187 254 190 249 187"
                   fill="#FDF9F7"
@@ -113,7 +112,6 @@ export function DermatologyConcernsSection({
                   strokeLinecap="round"
                 />
 
-                {/* Neck & gentle shoulder contour */}
                 <path
                   d="M 136 244 L 132 282 C 102 292 68 306 50 326 M 204 244 L 208 282 C 238 292 272 306 290 326"
                   fill="none"
@@ -123,7 +121,6 @@ export function DermatologyConcernsSection({
                   strokeLinecap="round"
                 />
 
-                {/* Natural balanced human head & facial silhouette (~1 : 1.29 proportion) */}
                 <path
                   d="M 85 118 C 85 60 124 34 170 34 C 216 34 255 60 255 118 C 255 148 252 178 242 204 C 230 234 202 256 170 256 C 138 256 110 234 98 204 C 88 178 85 148 85 118 Z"
                   fill="#FDF9F7"
@@ -132,7 +129,6 @@ export function DermatologyConcernsSection({
                   strokeWidth="1.7"
                 />
 
-                {/* Natural hairline curve */}
                 <path
                   d="M 90 116 C 98 76 130 60 170 60 C 210 60 242 76 250 116"
                   fill="none"
@@ -142,25 +138,23 @@ export function DermatologyConcernsSection({
                   strokeDasharray="4 4"
                 />
 
-                {/* Proportional brow, eye, nose & lip guides */}
                 <g stroke="#0A2540" strokeOpacity="0.34" strokeWidth="1.4" fill="none" strokeLinecap="round">
-                  {/* Brows */}
+
                   <path d="M 114 136 Q 132 128 152 135" />
                   <path d="M 188 135 Q 208 128 226 136" />
-                  {/* Eyes */}
+
                   <path d="M 117 152 Q 134 143 151 152 Q 134 160 117 152 Z" />
                   <path d="M 189 152 Q 206 143 223 152 Q 206 160 189 152 Z" />
                   <circle cx="134" cy="152" r="3.5" fill="#0A2540" fillOpacity="0.28" stroke="none" />
                   <circle cx="206" cy="152" r="3.5" fill="#0A2540" fillOpacity="0.28" stroke="none" />
-                  {/* Nose */}
+
                   <path d="M 170 148 L 170 184 Q 161 192 170 194 Q 179 192 170 184" />
-                  {/* Lips */}
+
                   <path d="M 146 216 Q 158 211 170 215 Q 182 211 194 216" />
                   <path d="M 150 218 Q 170 227 190 218" strokeOpacity="0.24" />
                 </g>
               </svg>
 
-              {/* 5 Accessible Hotspot Buttons (>= 44x44px hit target) */}
               {items.map((item, idx) => {
                 const coords = HOTSPOT_COORDS[item.id];
                 const isSelected = item.id === selectedId;
@@ -175,7 +169,7 @@ export function DermatologyConcernsSection({
                     aria-controls="derm-concern-panel"
                     aria-label={t(item.titleKey)}
                     onClick={() => setSelectedId(item.id)}
-                    onKeyDown={(e) => handleKeyDown(e, idx)}
+                    onKeyDown={(e) => moveConcernWithKeyboard(e, idx)}
                     style={{
                       left: `${coords.leftPct}%`,
                       top: `${coords.topPct}%`,
@@ -200,7 +194,6 @@ export function DermatologyConcernsSection({
               })}
             </div>
 
-            {/* Compact Area Selector List (always reachable on touch & keyboard) */}
             <div className="flex flex-wrap justify-center gap-2">
               {items.map((item) => {
                 const active = item.id === selectedId;
@@ -223,7 +216,6 @@ export function DermatologyConcernsSection({
             </div>
           </RevealOnScroll>
 
-          {/* Swapping Detail Panel */}
           <div className="lg:col-span-7">
             <div
               id="derm-concern-panel"

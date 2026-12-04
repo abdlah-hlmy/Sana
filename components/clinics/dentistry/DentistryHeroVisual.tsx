@@ -69,7 +69,7 @@ export function DentistryHeroVisual({ ariaLabel }: DentistryHeroVisualProps) {
 
   return (
     <div ref={containerRef} className="relative mx-auto max-w-xl">
-      {/* Architectural offset border accent */}
+
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -inset-2 sm:-inset-3 rounded-[26px] border border-[#2BB8C9]/35"
@@ -86,13 +86,11 @@ export function DentistryHeroVisual({ ariaLabel }: DentistryHeroVisualProps) {
           className="object-cover object-center"
         />
 
-        {/* Subtle bottom & rim navy scrim for architectural framing */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0A2540]/55 via-[#0A2540]/15 to-transparent"
         />
 
-        {/* Single soft-gold & pearl light sweep on load */}
         <div
           ref={sweepRef}
           aria-hidden="true"
@@ -103,7 +101,6 @@ export function DentistryHeroVisual({ ariaLabel }: DentistryHeroVisualProps) {
           }}
         />
 
-        {/* Thin aqua-teal smile-line curve overlay */}
         <svg
           viewBox="0 0 400 72"
           fill="none"

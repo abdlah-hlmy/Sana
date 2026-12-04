@@ -27,7 +27,7 @@ export async function ClinicDoctorSection({
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="rounded-2xl border border-[#0A2540]/10 bg-[#EDF3F7]/55 p-6 sm:p-10 lg:p-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Specialist Portrait Frame */}
+
             <RevealOnScroll direction="start" className="lg:col-span-4">
               <div className="relative aspect-square w-full max-w-xs mx-auto lg:max-w-none overflow-hidden rounded-2xl border border-[#0A2540]/14 bg-[#FFFFFF] shadow-[0_24px_50px_-24px_rgba(10,37,64,0.2)]">
                 <Image
@@ -45,7 +45,6 @@ export async function ClinicDoctorSection({
               </div>
             </RevealOnScroll>
 
-            {/* Specialist Bio & Credentials */}
             <div className="lg:col-span-8 space-y-6">
               <div className="space-y-2.5">
                 <RevealOnScroll>

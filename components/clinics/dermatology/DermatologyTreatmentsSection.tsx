@@ -85,7 +85,7 @@ export function DermatologyTreatmentsSection({
     activeTab === 'medical' ? treatments.medical : treatments.aesthetic;
   const currentItem = activeList[activeIdx] ?? activeList[0];
 
-  const handleTabSwitch = (nextTab: 'medical' | 'aesthetic') => {
+  const selectTreatmentTab = (nextTab: 'medical' | 'aesthetic') => {
     setActiveTab(nextTab);
     setActiveIdx(0);
   };
@@ -96,7 +96,7 @@ export function DermatologyTreatmentsSection({
       className="relative z-20 shrink-0 scroll-mt-28 md:scroll-mt-32 bg-[#FFFFFF] border-b border-[#0A2540]/8 py-16 md:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-10">
-        {/* Top Row: Editorial Heading + Medical/Aesthetic Switcher */}
+
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div className="space-y-3 max-w-2xl">
             <RevealOnScroll>
@@ -119,7 +119,6 @@ export function DermatologyTreatmentsSection({
             </RevealOnScroll>
           </div>
 
-          {/* Two-tab switcher */}
           <div
             role="tablist"
             aria-label={t(treatments.headlineKey)}
@@ -133,7 +132,7 @@ export function DermatologyTreatmentsSection({
                   type="button"
                   role="tab"
                   aria-selected={selected}
-                  onClick={() => handleTabSwitch(tabId)}
+                  onClick={() => selectTreatmentTab(tabId)}
                   className={`min-h-[42px] rounded-lg px-4 py-2 text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap ${
                     selected
                       ? 'bg-[#0A2540] text-[#F6F9FB]'
@@ -151,7 +150,6 @@ export function DermatologyTreatmentsSection({
           </div>
         </div>
 
-        {/* Desktop: Horizontal Row of Expanding Vertical Strips */}
         <div className="hidden lg:flex items-stretch gap-2.5 h-[430px]">
           {activeList.map((item, idx) => {
             const expanded = idx === activeIdx;
@@ -276,7 +274,6 @@ export function DermatologyTreatmentsSection({
           })}
         </div>
 
-        {/* Mobile / Tablet: Vertical Tap-to-Expand Panels */}
         <div className="lg:hidden space-y-3">
           {activeList.map((item, idx) => {
             const expanded = idx === activeIdx;
@@ -369,7 +366,6 @@ export function DermatologyTreatmentsSection({
           })}
         </div>
 
-        {/* Restrained Bottom Consultation Note */}
         {currentItem && (
           <RevealOnScroll className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl border border-[#0A2540]/10 bg-[#EDF3F7]/65 px-6 py-5">
             <p className="text-sm text-[#0A2540]/82 max-w-2xl leading-relaxed">

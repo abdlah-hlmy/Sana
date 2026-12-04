@@ -28,7 +28,7 @@ export function ClinicSubNav({ items, accent, accentSoft }: ClinicSubNavProps) {
   useEffect(() => {
     const sectionIds = items.map((item) => item.id);
 
-    const updateActiveFromScroll = () => {
+    const updateSubnavFromScroll = () => {
       const offset = 180;
       let current = sectionIds[0] ?? 'overview';
 
@@ -43,12 +43,12 @@ export function ClinicSubNav({ items, accent, accentSoft }: ClinicSubNavProps) {
       setActiveId(current);
     };
 
-    updateActiveFromScroll();
-    window.addEventListener('scroll', updateActiveFromScroll, { passive: true });
-    window.addEventListener('resize', updateActiveFromScroll, { passive: true });
+    updateSubnavFromScroll();
+    window.addEventListener('scroll', updateSubnavFromScroll, { passive: true });
+    window.addEventListener('resize', updateSubnavFromScroll, { passive: true });
     return () => {
-      window.removeEventListener('scroll', updateActiveFromScroll);
-      window.removeEventListener('resize', updateActiveFromScroll);
+      window.removeEventListener('scroll', updateSubnavFromScroll);
+      window.removeEventListener('resize', updateSubnavFromScroll);
     };
   }, [items]);
 
@@ -69,7 +69,7 @@ export function ClinicSubNav({ items, accent, accentSoft }: ClinicSubNavProps) {
     }
   }, [activeId]);
 
-  const handleNavClick = (
+  const navigateToSection = (
     e: React.MouseEvent<HTMLAnchorElement>,
     id: string
   ) => {
@@ -102,7 +102,7 @@ export function ClinicSubNav({ items, accent, accentSoft }: ClinicSubNavProps) {
                 key={item.id}
                 href={`#${item.id}`}
                 data-subnav-id={item.id}
-                onClick={(e) => handleNavClick(e, item.id)}
+                onClick={(e) => navigateToSection(e, item.id)}
                 aria-current={isActive ? 'true' : undefined}
                 style={
                   isActive

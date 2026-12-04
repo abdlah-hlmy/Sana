@@ -109,14 +109,13 @@ export function ImplantsRoadmapSection({
           </RevealOnScroll>
         </div>
 
-        {/* Desktop Horizontal/Diagonal Winding S-Curve Roadmap */}
         <div className="hidden lg:block relative pt-6 pb-4">
           <svg
             viewBox="0 0 1120 220"
             className={`w-full h-auto block select-none ${isRtl ? '-scale-x-100' : ''}`}
             aria-hidden="true"
           >
-            {/* Subtle track path */}
+
             <path
               d="M 60 110 C 165 30, 240 30, 325 110 C 415 195, 505 195, 595 110 C 685 30, 775 30, 865 110 C 940 180, 1005 170, 1060 110"
               fill="none"
@@ -125,7 +124,7 @@ export function ImplantsRoadmapSection({
               strokeWidth="2.5"
               strokeDasharray="6 6"
             />
-            {/* Animated steel-blue winding S-curve */}
+
             <path
               ref={desktopPathRef}
               d="M 60 110 C 165 30, 240 30, 325 110 C 415 195, 505 195, 595 110 C 685 30, 775 30, 865 110 C 940 180, 1005 170, 1060 110"
@@ -134,7 +133,7 @@ export function ImplantsRoadmapSection({
               strokeWidth="3"
               strokeLinecap="round"
             />
-            {/* Milestone anchor circles along the path */}
+
             {[
               { x: 60, y: 110, waiting: false },
               { x: 248, y: 60, waiting: false },
@@ -196,7 +195,6 @@ export function ImplantsRoadmapSection({
           </div>
         </div>
 
-        {/* Mobile & Tablet Vertical Winding Path */}
         <div className="lg:hidden relative ps-10 space-y-5">
           <svg
             viewBox="0 0 40 600"

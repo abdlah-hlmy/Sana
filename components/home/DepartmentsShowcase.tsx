@@ -25,7 +25,7 @@ export function DepartmentsShowcase() {
   const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
   const CornerArrow = isRtl ? ArrowUpLeft : ArrowUpRight;
 
-  const renderDepartment = (dept: Department) => {
+  const buildDepartmentCard = (dept: Department) => {
     if (dept.layoutVariant === 'dental-showcase') {
       const focusedClinic =
         dept.clinics.find((c) => c.slug === selectedDentalSlug) ??
@@ -37,7 +37,7 @@ export function DepartmentsShowcase() {
           className="rounded-2xl border border-[#0A2540]/10 bg-[#EDF3F7]/70 p-5 sm:p-8 lg:p-10"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
-            {/* Start Column: Editorial Summary + Suite Image */}
+
             <div className="lg:col-span-5 flex flex-col justify-between gap-6">
               <div className="space-y-4">
                 <p className="text-xs sm:text-sm font-semibold text-[#158C9B]">
@@ -89,7 +89,6 @@ export function DepartmentsShowcase() {
               </div>
             </div>
 
-            {/* End Column: Staggered 3-Clinic Asymmetric List */}
             <Stagger
               direction="start"
               stagger={0.1}
@@ -186,7 +185,7 @@ export function DepartmentsShowcase() {
           className="rounded-2xl bg-[#0A2540] text-[#F6F9FB] p-5 sm:p-8 lg:p-10 border border-[#0A2540] transition-transform duration-200 hover:-translate-y-0.5 focus-within:-translate-y-0.5"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Interactive Skin / Body / Hair Copy Side */}
+
             <div className="lg:col-span-7 space-y-6 order-2 lg:order-1">
               <div className="space-y-3">
                 <p
@@ -203,7 +202,6 @@ export function DepartmentsShowcase() {
                 </p>
               </div>
 
-              {/* Interactive Pillar Switcher */}
               {pillars.length > 0 && (
                 <div className="space-y-4">
                   <div
@@ -276,7 +274,6 @@ export function DepartmentsShowcase() {
               )}
             </div>
 
-            {/* Dermatology Suite Visual */}
             <div className="lg:col-span-5 order-1 lg:order-2">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#F6F9FB]/14 bg-[#133252]">
                 {dept.imageSrc && (
@@ -347,7 +344,7 @@ export function DepartmentsShowcase() {
         </div>
 
         <div className="space-y-8 md:space-y-10">
-          {departments.map((dept) => renderDepartment(dept))}
+          {departments.map((dept) => buildDepartmentCard(dept))}
         </div>
       </div>
     </section>

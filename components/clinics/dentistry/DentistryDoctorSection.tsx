@@ -25,7 +25,7 @@ export async function DentistryDoctorSection({
       className="relative z-20 shrink-0 bg-[#FFFFFF] border-b border-[#0A2540]/8 py-16 md:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 space-y-10">
-        {/* Top Editorial Intro + Quote */}
+
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end border-b border-[#0A2540]/12 pb-10">
           <div className="lg:col-span-5 space-y-3">
             <RevealOnScroll>
@@ -50,7 +50,6 @@ export async function DentistryDoctorSection({
           </RevealOnScroll>
         </div>
 
-        {/* Bottom Split: Specialist Portrait Medallion + Hairline Credentials Table */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           <RevealOnScroll direction="start" className="lg:col-span-4 flex flex-col items-center lg:items-start">
             <div className="relative w-full max-w-[280px] aspect-square rounded-full border-2 border-[#2BB8C9]/35 bg-[#E1F6F8] shadow-[0_24px_50px_-24px_rgba(10,37,64,0.2)] overflow-hidden">
@@ -81,7 +80,6 @@ export async function DentistryDoctorSection({
               {t(config.doctor.bioKey)}
             </p>
 
-            {/* Hairline-divided credentials list (distinct from Braces boxed cards) */}
             <div className="space-y-2">
               <p className="text-xs font-bold text-[#0A2540]/60">
                 {t(config.doctor.credentialsTitleKey)}

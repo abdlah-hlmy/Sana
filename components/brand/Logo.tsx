@@ -72,7 +72,7 @@ export function Logo({
       }}
       dir={isArabic ? 'rtl' : 'ltr'}
     >
-      {/* 1. Mark is on the reading-start side (right in RTL, left in LTR) */}
+
       <LogoMark
         size={size}
         variant={markVariant}
@@ -80,7 +80,6 @@ export function Logo({
         aria-hidden={true}
       />
 
-      {/* 2. Wordmark — harmonious typographic weight with the 3.6px mark */}
       {isArabic ? (
         <span
           className="font-heading font-bold tracking-tight leading-none"

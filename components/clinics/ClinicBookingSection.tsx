@@ -31,7 +31,7 @@ export function ClinicBookingSection({ config }: ClinicBookingSectionProps) {
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
-    const handlePrefill = (event: Event) => {
+    const prefillBookingReason = (event: Event) => {
       const custom = event as CustomEvent<{ reason?: string; note?: string }>;
       if (!custom.detail) return;
       if (
@@ -46,11 +46,11 @@ export function ClinicBookingSection({ config }: ClinicBookingSectionProps) {
       setSubmitted(false);
     };
 
-    window.addEventListener('sana:prefill-booking', handlePrefill);
-    return () => window.removeEventListener('sana:prefill-booking', handlePrefill);
+    window.addEventListener('sana:prefill-booking', prefillBookingReason);
+    return () => window.removeEventListener('sana:prefill-booking', prefillBookingReason);
   }, [config.booking.reasons]);
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const submitBooking = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const trimmedName = name.trim();
     const digitsCount = phone.replace(/\D/g, '').length;
@@ -84,7 +84,7 @@ export function ClinicBookingSection({ config }: ClinicBookingSectionProps) {
       id="book"
       className="relative scroll-mt-28 md:scroll-mt-32 bg-[#0A2540] text-[#F6F9FB] py-16 md:py-24 border-b border-[#F6F9FB]/10"
     >
-      {/* Subtle breathing ambient background light */}
+
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 overflow-hidden"
@@ -97,7 +97,7 @@ export function ClinicBookingSection({ config }: ClinicBookingSectionProps) {
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          {/* Copy + WhatsApp Side */}
+
           <div className="lg:col-span-6 space-y-6">
             <RevealOnScroll>
               <p
@@ -133,7 +133,6 @@ export function ClinicBookingSection({ config }: ClinicBookingSectionProps) {
             </RevealOnScroll>
           </div>
 
-          {/* Short Booking Form UI */}
           <RevealOnScroll delay={0.1} className="lg:col-span-6">
             <div className="rounded-2xl border border-[#F6F9FB]/14 bg-[#133252]/90 p-6 sm:p-8">
               {submitted ? (
@@ -166,7 +165,7 @@ export function ClinicBookingSection({ config }: ClinicBookingSectionProps) {
                 </div>
               ) : (
                 <form
-                  onSubmit={handleSubmit}
+                  onSubmit={submitBooking}
                   noValidate
                   style={{ ['--clinic-accent' as string]: config.accent }}
                   className="space-y-5"

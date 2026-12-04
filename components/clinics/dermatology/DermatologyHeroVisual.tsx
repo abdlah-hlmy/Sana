@@ -89,7 +89,7 @@ export function DermatologyHeroVisual({ ariaLabel }: DermatologyHeroVisualProps)
 
   return (
     <div ref={containerRef} className="relative mx-auto max-w-xl">
-      {/* Warm rose-clay architectural frame offset */}
+
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -inset-2 sm:-inset-3 rounded-[26px] border border-[#E29A86]/40"
@@ -152,11 +152,9 @@ export function DermatologyHeroVisual({ ariaLabel }: DermatologyHeroVisualProps)
             </clipPath>
           </defs>
 
-          {/* Studio background + soft warm radial aura */}
           <rect width="560" height="420" fill="url(#derm-hero-bg)" />
           <circle cx="280" cy="200" r="220" fill="url(#derm-hero-halo)" />
 
-          {/* Architectural hairline horizon lines */}
           <g stroke="#0A2540" strokeOpacity="0.06" strokeWidth="1">
             <line x1="0" y1="120" x2="560" y2="120" />
             <line x1="0" y1="220" x2="560" y2="220" />
@@ -164,7 +162,6 @@ export function DermatologyHeroVisual({ ariaLabel }: DermatologyHeroVisualProps)
             <line x1="420" y1="0" x2="420" y2="420" />
           </g>
 
-          {/* Smooth skin-toned horizon curve */}
           <path
             d="M -20 318 Q 280 276 580 318 L 580 430 L -20 430 Z"
             fill="url(#derm-skin-curve)"
@@ -179,7 +176,6 @@ export function DermatologyHeroVisual({ ariaLabel }: DermatologyHeroVisualProps)
             strokeLinecap="round"
           />
 
-          {/* Subtle expanding moisture rings on the surface */}
           <ellipse
             ref={ringOneRef}
             cx="280"
@@ -204,7 +200,6 @@ export function DermatologyHeroVisual({ ariaLabel }: DermatologyHeroVisualProps)
             strokeDasharray="5 7"
           />
 
-          {/* Soft surface contact shadow underneath droplet */}
           <ellipse
             cx="280"
             cy="322"
@@ -213,9 +208,8 @@ export function DermatologyHeroVisual({ ariaLabel }: DermatologyHeroVisualProps)
             fill="url(#derm-contact-shadow)"
           />
 
-          {/* Single translucent dew droplet with internal refraction & champagne highlight */}
           <g ref={dropletGroupRef}>
-            {/* Subtle base caustic glow cast into skin curve */}
+
             <ellipse
               cx="280"
               cy="316"
@@ -225,7 +219,6 @@ export function DermatologyHeroVisual({ ariaLabel }: DermatologyHeroVisualProps)
               fillOpacity="0.58"
             />
 
-            {/* Main droplet silhouette */}
             <path
               d="M 280 86 C 324 146 376 196 376 244 C 376 294 334 326 280 326 C 226 326 184 294 184 244 C 184 196 236 146 280 86 Z"
               fill="url(#derm-dew-body)"
@@ -233,7 +226,6 @@ export function DermatologyHeroVisual({ ariaLabel }: DermatologyHeroVisualProps)
               strokeWidth="1.6"
             />
 
-            {/* Internal light refraction arc near base */}
             <path
               d="M 218 264 C 234 296 270 308 318 296"
               fill="none"
@@ -243,7 +235,6 @@ export function DermatologyHeroVisual({ ariaLabel }: DermatologyHeroVisualProps)
               strokeOpacity="0.72"
             />
 
-            {/* Primary crisp specular highlight */}
             <path
               d="M 244 172 C 228 198 220 226 226 254"
               fill="none"
@@ -254,7 +245,6 @@ export function DermatologyHeroVisual({ ariaLabel }: DermatologyHeroVisualProps)
             />
             <circle cx="256" cy="150" r="4" fill="#FFFFFF" fillOpacity="0.92" />
 
-            {/* Soft champagne dew sweep clipped inside droplet (plays once) */}
             <g clipPath="url(#derm-drop-clip)">
               <path
                 ref={dewSweepRef}
