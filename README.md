@@ -82,7 +82,7 @@ This is a design and front-end concept. Phone numbers, WhatsApp number, doctor n
 ## Author
 
 Built by **Abdullah Helmy**, web developer from Egypt.
-[GitHub](https://github.com/abdlah-hlmy) · [LinkedIn](https://www.linkedin.com/in/abdlah-hlmy-640324256) · [Portfolio](https://abdullah-helmy.vercel.app/)
+[GitHub](https://github.com/abdlah-hlmy) · [LinkedIn](https://www.linkedin.com/in/abdullah-helmy-640324256) · [Portfolio](https://abdullah-helmy.vercel.app/)
 
 ---
 
